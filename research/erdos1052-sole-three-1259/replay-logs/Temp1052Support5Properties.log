@@ -1,0 +1,1 @@
+'Erdos1052.Support5.potential_props' depends on axioms: [propext, Classical.choice, Quot.sound]

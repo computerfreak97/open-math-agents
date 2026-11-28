@@ -1,0 +1,1 @@
+Original elliptic curve affine point and reduction checks by Kim Morrison, Lean FRO, Apache 2.0. https://github.com/kim-em/hex-dev/tree/3a1b9813b1d1876ae0c89f5cfc20da05547bd854/HexECPPTheory . The local primality implication uses the elementary cardinality inequality #E(F_p)<=2p+1 and the stricter verified size condition (q-1)^2>4n.

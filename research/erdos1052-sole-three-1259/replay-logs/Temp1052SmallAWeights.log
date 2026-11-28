@@ -1,0 +1,1 @@
+'Erdos1052.SmallABudget.small_a_kill' depends on axioms: [propext, Classical.choice, Quot.sound]

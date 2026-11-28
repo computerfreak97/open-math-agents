@@ -1,0 +1,1 @@
+'Erdos1052.Support7.total' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,2 @@
+physbuzz previously proved a=292 mod 584 impossible for all ternary exponents in this class. This is one of the 420 certified periods. https://github.com/physbuzz/open-math-agents/blob/fd29bbfa28/research/erdos1052-residue292/exclude.lean
+The e=4 mod 8 edge 41-to-7 appears in heavydawson, merged PR 40682. https://github.com/lefttosolve2/open-math-agents/pull/40682

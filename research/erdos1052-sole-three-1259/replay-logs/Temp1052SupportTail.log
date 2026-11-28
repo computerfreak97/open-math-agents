@@ -1,0 +1,2 @@
+'Erdos1052.SupportTail.large_weight_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos1052.SupportTail.product_bound' depends on axioms: [propext, Classical.choice, Quot.sound]

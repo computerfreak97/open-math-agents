@@ -1,0 +1,1 @@
+'Erdos1052.BinarySieve.interval_four_mod_eight' depends on axioms: [propext, Classical.choice, Quot.sound]

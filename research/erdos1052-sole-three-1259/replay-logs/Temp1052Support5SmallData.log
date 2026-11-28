@@ -1,0 +1,1 @@
+'Erdos1052.Support5.small_data' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,1 @@
+'Erdos1052.BinarySieve.Batch12.excludes_257' depends on axioms: [propext, Classical.choice, Quot.sound]

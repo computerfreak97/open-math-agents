@@ -1,0 +1,1 @@
+'Erdos1052.Support7.root_data' depends on axioms: [propext, Classical.choice, Quot.sound]

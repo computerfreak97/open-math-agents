@@ -1,0 +1,1 @@
+C104 was split on this machine by CADO-NFS commit 692ecb7e62f0f3bdab88ee44cc60b8ded0ea1a1b. The only factor needed is 4414636418083008054354656879112855407. The final Lean proof verifies its primality, divisibility into P+1, and square divisibility 17^2 | Q+1, without using CADO or the factor database as an oracle.

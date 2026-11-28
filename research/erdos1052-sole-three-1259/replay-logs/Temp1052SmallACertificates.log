@@ -1,0 +1,31 @@
+Temp1052SmallACertificates.lean:25:17: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [F, Finset.mem_singleton] at hq
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Temp1052SmallACertificates.lean:26:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Temp1052SmallACertificates.lean:48:17: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [F, Finset.mem_singleton] at hq
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Temp1052SmallACertificates.lean:49:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Temp1052SmallACertificates.lean:61:17: warning: This simp argument is unused:
+  Finset.mem_insert
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [F, Finset.mem_singleton] at hq
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Temp1052SmallACertificates.lean:62:23: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+'Erdos1052.SmallABudget.low_a_23' depends on axioms: [propext, Classical.choice, Quot.sound]
