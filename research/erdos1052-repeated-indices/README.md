@@ -246,3 +246,9 @@ Four independent exact Python replays cover 131 cohorts and imply Ω(e) ≥ 13 r
 ## Mixed ternary exponents at ranks twelve through sixteen
 
 Let the odd exponent e = v₃(n) have at least two distinct prime factors, still with 3 the only repeated odd prime of unitary-perfect n. For Ω(e) at least 12, 13, 14, 15, 16, respectively, Lean proves binary exponent lower bounds **1,441, 1,717, 1,993, 2,269, 2,545**. The corresponding binary terminal-three supply lower bounds are 910, 1,084, 1,258, 1,432, 1,606. The proof charges a repeated prime on each successive divisor layer and uses the nontrivial complementary factor to duplicate those costs. The archive gives all 863 local dependency modules and their verification order. [Download the checked proof](five-sharp-mixed-supply-windows-replay.zip).
+
+## Twelve layers and the complementary forest
+
+For a unitary-perfect integer with 3 as its only repeated odd prime, let e = v₃(n) be odd and s the terminal-three supply of the binary seed. The Lean kernel proves **Ω(e) ≥ 12 implies s ≥ 624** for every binary exponent. It also rules out joint ternary ownership of 107, 127, 191 and 383 at s = 624, using the exact abundance required of the complementary binary forest. The Lean archive includes similar obstructions at s = 677 and s = 689 and a shared terminal-gain bound across an arbitrary partition into factors. [Lean sources and replay](twelve-needs-624-and-complementary-forest-prices-replay.zip)
+
+Independent exact finite certificates extend the rank-twelve conclusion to **s ≥ 665**. The complete replay checks 27 cohorts through 664. The four-prime obstruction eliminates the last eight ordinary supports at s = 624. [Data, verifier and expected outputs](rank-twelve-through-664-two-forest-computation.zip)
