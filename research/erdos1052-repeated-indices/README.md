@@ -1,5 +1,13 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+## Fifteenth powers require at least 1447 terminal twos
+
+Let n be unitary perfect with 3 its sole repeated odd prime, and suppose e = v₃(n) is odd. Let s be the number of terminal threes from the binary seed 2ᵃ+1, where a = v₂(n), and put t = bitlength(3ˢ). For any prime p, **p¹⁵ dividing e implies t ≥ 1447**. If s ≤ 898, **Ω(e) ≤ 14**. The four upper bounds at a = 1259, 1268, 1412, 1433 are respectively 14, 11, 14, 14.
+
+For e = p¹⁵, split 3ᵉ+1 into fifteen factors indexed by successive powers of p, beginning with 3ᵖ+1. The ordinary abundance of each layer is below two. Its normalized dyadic/ternary ratio therefore determines the adjacent integral power of three. Together with the mandatory primes 5 and 7, the resulting exact integer comparisons bound the sum of the terminal twos and 1430 times the reciprocal abundance deficits. When both primes lie in the ternary tree, the lower bound is 2438. Placing either prime in the binary tree reduces the available logarithmic budget. All four placements require t ≥ 1447. For a general multiple of p¹⁵, a mixed divisor of profile (15,1) or a sixteenth power covers the remaining cases.
+
+The 798-module replay contains `Temp1052NearestPhase`, `Temp1052BandedSum`, `Temp1052PureFifteenFloor` and `Temp1052FifteenthDivisorFloor`. It includes the preceding 1268 result and the next modular interval. In 5924–7742 there are 204 prime bases. FactorDB first-layer records and higher-index witnesses exclude 197 at the tenth power. The additional sixth-power proof for 6121 uses a known factor of the successor of a primitive root and raises the total to 198. SHA-256 is `a7a84507bdf561f88d79cd774bd9ac5818224688da83455091340c1e1d939ee2`. [Download the Lean replay](nearest-phase-replay.zip).
+
 ## Only one binary supply remains in the eleven-factor case
 
 Let n be unitary perfect with 3 its only repeated odd prime, a = v₂(n) = 1268 and e = v₃(n) odd. If Ω(e) = 11, the terminal-three supply of the binary seed must be **exactly 750** and **e = p¹¹ for a prime 3881 ≤ p < 45301**. The unconditional upper bound is Ω(e) ≤ 11.
