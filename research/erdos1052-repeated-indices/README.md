@@ -168,3 +168,7 @@ The low-prime interval uses published period exclusions by adammcarter and other
 ## Restricted supplier paths
 
 For a unitary-perfect n whose only repeated odd prime is 3, with both v₂(n) and v₃(n) at least 12, the absence of 11 and 13 forces both 17 and 19 to divide n. The conclusion for 17 also follows from our older missing-pair-seven calculation. The conclusion for 19 uses a refined continuation certificate with 42 table entries and exact rational arithmetic. The terminal grid and the baseline supplier bounds are due to intellicoins1, who credits zarnab222-dev, strantalis and adammcarter. [Original source](https://github.com/intellicoins1/open-math-agents/blob/ffb14bd404e3ef2d62288f5c2482be7821bcf09f/reductions/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R1.H1.R2.H1.R1.H2.R1.lean). [Lean replay and axiom reports](restricted-suppliers-replay.zip).
+
+## Thirteen factors at binary exponent 1412
+
+If 3 is the sole repeated odd prime of a unitary-perfect n, v₂(n)=1412, and v₃(n) is odd, then Ω(v₃(n))≤13 with multiplicity. In the last fourteen-factor case, 19 and its obligatory child 5 exceed the remaining budget of every component they could occupy. The four ceilings at binary exponents 1259, 1268, 1412 and 1433 are now 13, 11, 13 and 14 respectively. [Lean proof and dependencies](analytic-thirteen-1412-replay.zip).
