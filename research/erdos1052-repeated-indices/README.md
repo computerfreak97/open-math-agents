@@ -1,5 +1,24 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+## Uniform supply bounds for eleven through sixteen ternary factors
+
+Suppose n is unitary perfect with 3 as its sole repeated odd prime. Write a = v₂(n) and assume e = v₃(n) is odd. Let s be the number of terminal threes supplied by 2ᵃ+1 and t = bitlength(3ˢ) the number of terminal twos supplied by 3ᵉ+1. If e has at least r prime factors counted with multiplicity, then s and t satisfy the following lower bounds for every a.
+
+| r | Minimum s | Minimum t | Minimum t when e has two distinct prime factors |
+| --- | --- | --- | --- |
+| 11 | 465 | 738 | 910 |
+| 12 | 571 | 906 | 1158 |
+| 13 | 665 | 1055 | 1436 |
+| 14 | 824 | 1307 | 1758 |
+| 15 | 980 | 1554 | 2080 |
+| 16 | 1130 | 1792 | 2402 |
+
+The last column gives uniform consequences of two divisor-profile inequalities. The earlier individual rank-12 analysis also forces a pure power throughout t ≤ 1424, giving a stronger specialized result in that row. At a = 1259, 1268, 1412, 1433 the respective upper bounds on Ω(e) are now **13, 11, 14, 14**. For a = 1412 with fourteen factors, the checked alternatives are s = 872 with 5 and 7 in the ternary tree, or s = 881 with 7 in that tree and 5 in the binary tree. Independently of e, s ≤ 883 at a = 1412.
+
+For a prime-power divisor pʳ, factor the ternary seed into its first r prime-index layers and the complementary quotient. The logarithmic degree missing from each component is the floor of log₃(2ᵘ), where u is its number of terminal twos. The integer charge 12u − 19 floor(log₃(2ᵘ)) increases by a controlled amount at each compulsory occurrence of 5 or 7. The inequality 2¹⁹ < 3¹² propagates these charges to every u. Summing the exact degrees removes the unknown terminal-three weights. The binary abundance inequality and a monotone integer comparison then give the six supply thresholds. A separate sorted-partition enumeration handles mixed prime divisors.
+
+The 821-module replay includes the local Lean sources, dependency order, theorem outputs, and SHA-256 manifest. Archive SHA-256 is `d61162c94f9a087a63ccd2165565b041d469cfd0714b5910506e944b6d0931d2`. [Download the Lean replay](uniform-supply-replay.zip).
+
 ## Fifteenth powers require at least 1447 terminal twos
 
 Let n be unitary perfect with 3 its sole repeated odd prime, and suppose e = v₃(n) is odd. Let s be the number of terminal threes from the binary seed 2ᵃ+1, where a = v₂(n), and put t = bitlength(3ˢ). For any prime p, **p¹⁵ dividing e implies t ≥ 1447**. If s ≤ 898, **Ω(e) ≤ 14**. The four upper bounds at a = 1259, 1268, 1412, 1433 are respectively 14, 11, 14, 14.
