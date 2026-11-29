@@ -16,6 +16,8 @@ csjune #373643 gives arbitrarily long blocks of actual endpoints passing a fixed
 
 The [fixed-base theorem](ManyBases.md) gives independent Gaussian limits for high carries in every fixed set of prime bases on those long intervals. The [two-base method](CriticalBases.md) also proves zero success at the critical radius for every diverging cutoff. The [prime-cutoff calculation](PrimeCutoff.md) gives the iterated threshold including its Poisson boundary law, and an explicit sufficient bound when the two scales grow together.
 
+The [simultaneous law](Simultaneous.md) lets the prime cutoff grow with the endpoint throughout the Poisson limit whenever log Y=o(log log X), on intervals with log(T/H)≤(log X)^(1/2−η). It also gives ten limiting factorial moments for Y=(log X)^(1/40000) and the near-critical joint neighborhood around five completely paid central rows.
+
 ## Uniform high digits on polynomial parameters
 
 Use natural logs unless the base is indicated. Put d=deg F. Fix 0<α₀<α₁<1 and take ε>0 sufficiently small. For J with X^α₀≤p^J≤X^α₁ the fractional parts F(t)/p^J on each parameter sample above have interval discrepancy O(X^(−c₁)) for a fixed c₁>0. Indeed, write t=t₀+A v. The leading coefficient in the exponential sum at frequency l is l lc(F) A^d/p^J. For 1≤l≤X^a with a,ε small, its reduced denominator q is between X^(α₀/2) and X^α₁. The parameter length V is ≫T^(1−2ε), so q≤V^d X^(−c₂). Classical Weyl's inequality gives a power saving in V uniformly in all lower coefficients. For d=1 use complete denominator periods and the remainder bound q/V. Erdős–Turán gives the claimed discrepancy, also on translated sampling intervals. [Classical Weyl estimate in Heath-Brown, Introduction](https://arxiv.org/abs/1601.04493)

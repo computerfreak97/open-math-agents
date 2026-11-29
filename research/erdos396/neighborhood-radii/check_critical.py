@@ -3,7 +3,7 @@
 from collections import Counter
 from fractions import Fraction
 from itertools import product
-from math import exp, log, pi, prod, sqrt
+from math import exp, factorial, log, pi, prod, sqrt
 
 from scipy.integrate import quad
 from scipy.special import log_ndtr
@@ -58,7 +58,33 @@ def critical_integral(ell, a, v):
     return proxy / predicted
 
 
-if __name__ == '__main__':
+def check_simultaneous_constants():
+    # Machin's formula and its monotone alternating-series brackets.
+    def atan_bounds(q, terms):
+        first = sum((-1)**j * Fraction(1, (2*j+1)*q**(2*j+1)) for j in range(terms))
+        next_term = (-1)**terms * Fraction(1, (2*terms+1)*q**(2*terms+1))
+        return min(first, first+next_term), max(first, first+next_term)
+    a,b = atan_bounds(5,14)
+    c,d = atan_bounds(239,6)
+    assert 16*a-4*d > Fraction(3141592653,10**9)
+    assert 16*b-4*c < Fraction(3141592654,10**9)
+    lam = Fraction(141048,10**6)
+    assert 16*lam**2 * Fraction(3141592653,10**9) > 1
+    assert lam**10 / factorial(10) < Fraction(86,10**17)
+    for v,central,claimed in [(1,Fraction(3073,100000),Fraction(118,10000)),
+                              (3,Fraction(277,100000),Fraction(24,10000))]:
+        lower_e = sum(Fraction((2*v)**j,factorial(j)) for j in range(21))
+        upper = lam/lower_e
+        assert central-(upper-upper**2/2+upper**3/6) > claimed
+    for k in range(1,11):
+        r = min(Fraction(1,200),Fraction(1,100*k))
+        assert Fraction(k,40000) < r/3
+        assert k*r < Fraction(1,13)
+    print('Certified ten logarithmic-cutoff moment exponents, two joint margins, '
+          'and the 8.6e-16 Bonferroni width')
+
+
+def check_fixed_base_models():
     pairs = sum(check_words([(p, (1, 3, 4)), (q, (1, 2, 3))])
                 for p, q in [(2, 3), (3, 5), (5, 7)])
     four = check_words([(2, (1, 3)), (3, (1, 2)), (5, (2,)), (7, (1,))])
@@ -68,3 +94,8 @@ if __name__ == '__main__':
             assert abs(critical_integral(500000, a, v) - 1) < 0.001
     print(f'{pairs} two-base and {four} four-base CRT states; '
           f'{chain} stationary-word cells; nine normalized prime-tail integrals passed')
+
+
+if __name__ == '__main__':
+    check_fixed_base_models()
+    check_simultaneous_constants()
