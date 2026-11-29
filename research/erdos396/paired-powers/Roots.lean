@@ -26,4 +26,6 @@ theorem cross_coincidences {a a' b b' c d d' h i j : ℤ}
 
 theorem trace_margin : (32:ℚ)/100 + 5*(1/1000 - 7/100) < 0 := by norm_num
 
+theorem eighth_trace_margin : (31:ℚ)/100 + 4*(1/10000 - 78/1000) = -1/625 := by norm_num
+
 end WindowTwoAnchors
