@@ -1,0 +1,20 @@
+# Repeated prime factors of the ternary exponent
+
+Let n be unitary-perfect and let 3 be its only repeated odd prime. Write a=v₂(n), e=v₃(n), and assume e is odd. Write Ω(e) for the number of prime factors counted with multiplicity.
+
+| a | Maximum Ω(e) allowed by the proof |
+|---:|---:|
+| 1259 | 15 |
+| 1268 | 15 |
+| 1412 | 16 |
+| 1433 | 16 |
+
+At any of these four values of a, if Ω(e)≥14 then e=p^Ω(e) for a single prime p≥877. The resulting upper bounds on p for each Ω(e) are in Temp1052FourPowerCaps.lean. At every binary exponent, p^16 dividing e implies p≥1681, and p^17 dividing e implies p≥1759.
+
+The ternary cyclotomic block at an index divisible by p^(j+1) is close to a power of three on a scale controlled by p^j. Lower bounds for the number of terminal twos in its prime expansion give the prime-power shape and upper bounds for p. Explicit prime divisors of 3^e+1 then force incompatible prime successors. For example, if 1223^4 divides e, then 2510144280896803 divides 3^e+1. Its shifted value has distinct prime divisors 2109959 and 297416239, and 5 divides both successors. The entire contradiction is independent of a. All 83 prime-base conditions and the previous period table are combined by a small-prime wheel.
+
+The 449-module archive contains the entire Lean source, dependency order, license notices, and kernel output for the standalone proof using Lean 4.33.1 and formal-conjectures commit 9097e2f90e66d2f6244209cb1c07f7120d17ec53. Its README gives the replay command. The printed axiom set of the four-exponent theorem is propext, Classical.choice and Quot.sound.
+
+The low-prime interval uses published period exclusions by adammcarter and other contributors, and our earlier range-801–1200 table. Existing FactorDB first-index records suggested several prime factors. The certificates check their primality and divisibility independently. Masselorc #214481 and mfmiami #50291 gave primitive-index roots. Futurum-dev #297204 used normalized binary Möbius truncation. ZenithRains #323681 independently identified the first binary index d/rad(d) and summed binary charges. The ternary component cost here uses ordered physical prefixes. The prime expansion and terminal supply build on IBaklanov, pwamsley2015, Masselorc, ZenithRains and proxical.
+
+[Earlier kernel-checked exponent bounds](https://github.com/computerfreak97/open-math-agents/tree/a07059722bfca60adaf8b5134b46468b03c1d4f6/research/erdos1052-odd-index) · [Erdős 1052 desk](https://lefttosolve.com/p/Erdos1052.erdos_1052)
