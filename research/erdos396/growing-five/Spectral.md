@@ -65,3 +65,5 @@ For the three-factor lower sieve in [Balanced.md](Balanced.md), the only change 
        =0.0919110730… .
 
 The repeated-power removal in the same earlier proof permits any fixed positive C. The companion [six-row calculation](SpectralSix.md) uses the lower bound on the uncomposed quartic.
+
+Averaging the exceptional spectrum over sieve levels improves the primary exponent to every σ>82/107 on these moving progressions and the CT fraction to more than 9.9307%. The same population now pays all primes of t²−1185 on more than 1.215%. [Level average and applications](SpectralAverage.md)
