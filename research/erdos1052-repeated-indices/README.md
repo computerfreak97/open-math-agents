@@ -172,3 +172,7 @@ For a unitary-perfect n whose only repeated odd prime is 3, with both v₂(n) an
 ## Thirteen factors at binary exponent 1412
 
 If 3 is the sole repeated odd prime of a unitary-perfect n, v₂(n)=1412, and v₃(n) is odd, then Ω(v₃(n))≤13 with multiplicity. In the last fourteen-factor case, 19 and its obligatory child 5 exceed the remaining budget of every component they could occupy. The four ceilings at binary exponents 1259, 1268, 1412 and 1433 are now 13, 11, 13 and 14 respectively. [Lean proof and dependencies](analytic-thirteen-1412-replay.zip).
+
+## Ten possible bases at fourteen factors
+
+With 3 the sole repeated odd prime of a unitary-perfect n, suppose e=v₃(n) is odd and the binary seed supplies at most 898 terminal threes. If Ω(e)≥14, then e=p¹⁴ for p in {3881,4201,4967,5351,5591,6113,6343,6359,6449,6793}. This applies in particular at v₂(n)=1433, where the terminal-three supply is at most 895. The same packet proves that when v₂(n),v₃(n)≥12 and neither 11 nor 13 divides n, the divisors include 17,19,23,31 and at least one of 47,53. [Proof sources, attribution and checked outputs](bounded-ten-bases-replay.zip).
