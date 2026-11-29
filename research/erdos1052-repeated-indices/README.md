@@ -188,3 +188,7 @@ Suppose n is unitary perfect, 3 is its sole repeated odd prime, and e=v₃(n) is
 ## Supply floors for eleven through sixteen factors
 
 Suppose 3 is the sole repeated odd prime of a unitary-perfect n and e=v₃(n) is odd. At Ω(e)≥11,12,13,14,15,16, the binary seed must supply at least 518,624,718,877,1024,1183 terminal threes respectively. The ternary seed must supply at least 822,990,1139,1391,1624,1876 terminal twos. The same bounds hold for the multiplicity of a single prime divisor of e. At v₂(n)=1433, Ω(e)≥14 forces the binary supply to be 877,881,886 or 889, with 19 in the binary forest if the supply is 881. [Lean proofs, complete dependencies and axiom reports](six-supply-floors-replay.zip).
+
+## An unrestricted bound for the total number of exponent factors
+
+If 3 is the only repeated odd prime of a unitary-perfect n and e=v₃(n) is odd, then 153Ω(e)<s+1275, where s is the terminal-three supply of the binary seed. This holds at every exponent and every supply. With a=v₂(n) and j=max(0,153Ω(e)−1274), it implies 3ʲ<2ᵃ⁺¹ and 19j<12(a+1). At Ω(e)≥17 through 24, respectively, the binary supply floors are 1330, 1489, 1640, 1795, 1954, 2101, 2260 and 2407. [Lean proofs, terminal-two floors and dependency reports](all-index-linear-supply-replay.zip).
