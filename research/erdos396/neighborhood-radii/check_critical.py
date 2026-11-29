@@ -80,7 +80,13 @@ def check_simultaneous_constants():
         r = min(Fraction(1,200),Fraction(1,100*k))
         assert Fraction(k,40000) < r/3
         assert k*r < Fraction(1,13)
-    print('Certified ten logarithmic-cutoff moment exponents, two joint margins, '
+        delta = Fraction(1,100000)
+        assert k*delta < r/3
+        assert 2*delta < Fraction(1,500)
+        assert Fraction(1,50) + 2*delta < Fraction(1,20)
+        assert delta < min(Fraction(1,800), Fraction(1,100))
+        assert Fraction(-1,4) + delta/2 + Fraction(4,100) < -Fraction(1,6)
+    print('Certified ten absolute and relative-tail moment exponents, two joint margins, '
           'and the 8.6e-16 Bonferroni width')
 
 
