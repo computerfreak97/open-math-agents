@@ -1,5 +1,13 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+## Only one binary supply remains in the eleven-factor case
+
+Let n be unitary perfect with 3 its only repeated odd prime, a = v₂(n) = 1268 and e = v₃(n) odd. If Ω(e) = 11, the terminal-three supply of the binary seed must be **exactly 750** and **e = p¹¹ for a prime 3881 ≤ p < 45301**. The unconditional upper bound is Ω(e) ≤ 11.
+
+All supplies through 774 pass through one finite test with two component budgets. The sum of eleven component costs is at least 3194 and rises to 4451 when the compulsory prime 11 lies in their union. Choosing 18000 as the coefficient of the reciprocal abundance deficit leaves one supply. At that supply 11 must lie in the ternary tree. If p ≥ 45301, the stronger individual terminal lower bounds give a charge of at least 1503 using coefficient 1510, exceeding the available supply and abundance.
+
+The archive contains 765 local Lean modules including `Temp1052Only750`, `Temp1052Upper750Sum` and the final `Temp1052ElevenFrontier`. SHA-256 is `e8b055df4ac339abc4dc9e9a8c72c4dd7e7d2e43a7737756abb788ff5c955dfc`. [Download the Lean replay](eleven-frontier-replay.zip).
+
 ## The compulsory prime 11 excludes twelve ternary prime factors at binary exponent 1268
 
 Suppose n is unitary perfect, 3 is the only odd prime dividing n more than once, a = v₂(n) is 1268 and e = v₃(n) is odd. Then **Ω(e) ≤ 11**. If Ω(e) = 11, then e = p¹¹ for a prime p ≥ 3881. Here Ω counts prime factors with multiplicity.
