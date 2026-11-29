@@ -208,3 +208,9 @@ Suppose n is unitary perfect, 3 is its only repeated odd prime, v₂(n)≤1500 a
 ## Binary root counts and replay conditions at exponent 1433
 
 In a sole-repeated-3 solution at binary exponent 1433, each prime divisor of C=(2¹⁴³³+1)/3 has a distinct ordinary child outside {5,19}. At supplies 877, 881, 886 and 889 the total prime factor count of C, with multiplicity, is at most 21, 18, 14 and 11, respectively. At least one prime divisor exceeds 2⁶⁸, 2⁷⁹, 2¹⁰² and 2¹³⁰, respectively. The packet also checks the membership conditions used by the numerical 881 and 886 replays, including the cutoff at 96. [Lean proofs, complete dependencies and axiom reports](1433-root-structure-replay.zip).
+
+## Exclusion of ternary supply 895 at every binary exponent
+
+Suppose 3 is the sole repeated odd prime of a unitary-perfect integer and its exponent e is odd with Ω(e)≥14. The binary seed cannot supply exactly 895 terminal threes. At that supply the ternary component would contain none of 5, 7 or 11, giving abundance below 34/25. Its normalized abundance must exceed 34/25. The proof adapts the terminal-grid argument of intellicoins1 and collaborators to one component. The packet also proves that terminal primes above 4500 have a combined continuation factor below 1.0017. [Lean source and replay logs](global-exclusion-895-replay.zip).
+
+For clarity about the earlier Williams computations, the 100-million bound concerns the product of the distinct prime factors above 101 of each successor. Its numerical certificate covers eleven cofactors, comprising three binary and eight ternary progressions. The earlier kernel-verified universal 101 bound covers the eight ternary cofactors.
