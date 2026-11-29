@@ -47,3 +47,6 @@ python3 check_seed.py
 python3 lift_seed.py
 ./check-lean.sh /path/to/formal-conjectures
 ```
+
+
+Umarsxlim #299257 treats an aligned scalar BW family with fixed reserves and growing-prime control. The companion Lean note #299825 proves injectivity on each unit fiber when the prime does not divide the exponent. The lifting argument above includes primes dividing the exponent by starting beyond its valuation. The explicit example #299834 has zero Kummer supply despite divisibility of the row by a high prime power, illustrating the need to prescribe the extra digits. [Root-board notes](https://lefttosolve.com/p/Erdos396.erdos_396)

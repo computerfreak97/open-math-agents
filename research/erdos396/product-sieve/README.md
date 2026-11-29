@@ -8,6 +8,8 @@ Let c=70020105129170771310930252 be Salofe's verified 18-row center, A=c−18, a
 
 A possible failure is confined to a fresh p>N^(1/14) in an old-position row. For comparison, the ordinary-parameter width-18 result #228708 tests through the larger exponent 13/40 on a different sample. Here the new bottom is a product of 128 prescribed-size factors, the other 18 rows are rough, and the count concerns distinct enlarged-window centers. The present estimates are on paper. [Prior seed arithmetic and progression](../seed-preserving-propagation/README.md) · [Salofe's merged proof](https://github.com/lefttosolve2/open-math-agents/pull/58665) · [Problem board](https://lefttosolve.com/p/Erdos396.erdos_396.R1.H2.R1.H3)
 
+A subsequent estimate on this same sample raises the endpoint cutoff to N^(1/4) with lower relative fraction above 13%, and to N^(253/1000) above 3%. [Two-block and square-modulus argument](QuarterPower.md)
+
 ## The sample and the fixed primes
 
 Use m=128 and write H=X^m. Thus N is between two positive constant multiples of H. Put the old primes, primes dividing A, and all primes through a sufficiently large fixed constant in S. At each p∈S begin with Z=1, so N=c. A sufficiently high fixed residue of Z retains every relevant row valuation and all the old carries. Raising selected higher digits of N adds any required surplus. This follows directly from the linear map Z↦AZ+18 near the unit Z=1, including at primes dividing A. Choose sufficient surplus to pay both the fixed-prime part of the whole new window and that of D₁₈(c)(N−18). The resulting unit class modulo K can be realized with x₂,…,xₘ≡1 mod K and x₁ in the specified class. This is the fixed-prime construction in the preceding reference.
