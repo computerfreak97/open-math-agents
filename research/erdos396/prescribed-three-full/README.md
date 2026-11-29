@@ -46,3 +46,5 @@ One thus obtains the following lower parameter proportion for all requested test
     ρ(6) [1−5 S(1/2)−(Σ_r θ_r−max_r θ_r) log 2−13/4096−R S(B)].
 
 The two previously published analytic inputs above are paper estimates. The signed root calculations, the gap coverage and the density bounds have separate finite checks. `Shapes.lean` verifies the square identities, integral residue and Σθ−maxθ≤1 for every gap pair, and proves that the list covers all ordered gap pairs. `python3 check.py` independently recomputes the exact signed counts, the nonzero discriminants of every extra row, the individual R and the four uniform lower bounds. It encloses the integral of the Dickman function using rational left and right sums and each logarithm using the atanh series with a geometric remainder. Finally, on a fixed parameter progression N is strictly increasing on its positive tail, so the lower parameter proportion gives ≫√X distinct endpoints through X for each J.
+
+The [sparse-offset extension](SparseOffsets.md) retains any of these three prescribed rows and the all-nineteen cutoff while appending arbitrarily many additional rows using one common parameter step.
