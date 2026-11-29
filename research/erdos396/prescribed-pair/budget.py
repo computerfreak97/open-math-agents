@@ -43,3 +43,28 @@ if __name__=='__main__':
         assert margin>bound
         print('varying',delta,B,'matrix-pair margin',format(margin,'.9f'),
               'count exponent',(1+delta)/(2+delta),'endpoint prime exponent',B/(2+delta))
+
+
+def cofactor_average(delta, beta):
+    """Lower pair density after averaging over complementary cofactor moduli."""
+    theta = D('.5001')
+    two_digit_end = (2 + delta) / 3
+    signed_start = (1 + delta) / 2
+    tail_loss = (2 * ln((1 + delta) / (1 + delta / 2))
+                 + 2 * theta * ln(1 + delta / 2))
+    return (1 - 4 * tail(F(1, 2)) - ln(1 + delta)
+            - theta * ln(two_digit_end / signed_start)
+            - 2 * theta * ln(1 / two_digit_end) - tail_loss
+            - 17 * (tail(beta) + tail(F(11, 10) * delta)) - D('1e-54'))
+
+
+if __name__ == '__main__':
+    for delta, beta, lower in [(F(1,50),F(7,20),D('.02')),
+                               (F(1,20),F(1,3),D('.02')),
+                               (F(1,10),F(3,10),D('.004')),
+                               (F(3,25),F(7,25),D('.004')),
+                               (F(7,50),F(1,4),D('.003'))]:
+        margin = cofactor_average(delta, beta)
+        assert margin > lower, (delta, beta, margin)
+        print('cofactor average', delta, beta, 'margin', format(margin,'.9f'),
+              'count exponent', (1 + delta)/(2 + delta), 'cutoff', beta/(2 + delta))
