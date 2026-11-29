@@ -1,5 +1,13 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+## The compulsory prime 11 excludes twelve ternary prime factors at binary exponent 1268
+
+Suppose n is unitary perfect, 3 is the only odd prime dividing n more than once, a = v₂(n) is 1268 and e = v₃(n) is odd. Then **Ω(e) ≤ 11**. If Ω(e) = 11, then e = p¹¹ for a prime p ≥ 3881. Here Ω counts prime factors with multiplicity.
+
+The twelve-factor case would give e = p¹². First, the phase 2ᵗ/3ˢ leaves three possible physical binary-seed supplies, s = 750, 762, 774, among all 775 values from 0 to 774. For each of the three, the residual binary tree has too little abundance to contain 11. The already required prime 11 therefore lies in the ternary tree. Split 3ᵉ+1 into twelve disjoint factors, grouping 3ᵖ+1 as the first. One factor contains 11 in its ordinary expansion, so its abundance is at least 12/11. Accounting for that particular factor increases the minimum joint physical and reciprocal-abundance charge to 1982. All three exact phases fall below this threshold.
+
+The 756-module archive includes `Temp1052Phase1268Twelve`, `Temp1052MarkedTwelve` and `Temp1052ElevenCap1268` with their dependencies and individual checker logs. SHA-256 is `26fbc4ea7df66ebc61cc31ffa71b6fc8e8bb918b0dfcaf93f03d8d12ffd99abd`. [Download the Lean replay](marked-eleven-replay.zip).
+
 ## At binary exponent 1268 the ternary exponent has at most twelve prime factors
 
 Let n be unitary perfect with 3 its only repeated odd prime. Assume that a = v₂(n) is 1268 and e = v₃(n) is odd. Write r = Ω(e), counting prime factors with multiplicity. Then r ≤ 12. If r is 11 or 12, then e = pʳ for a prime p ≥ 3881. For smaller r the following rows give every partition still compatible with the new inequalities.
