@@ -1,5 +1,23 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+## Divisor obstructions and the eleven-factor case
+
+Let n be unitary perfect, with 3 its only repeated odd prime, and assume e = v₃(n) is odd. Let a = v₂(n), let s count the terminal threes of the binary seed 2ᵃ+1, and put t = bitlength(3ˢ). Two inequalities bound the prime multiplicity partition of **every divisor of e**, even when e has further prime factors. The table gives examples, with p, q and r distinct primes.
+
+| Divisibility condition on e | Necessary bound on t |
+| --- | --- |
+| p⁹q² divides e | t ≥ 1430 |
+| p⁶q⁴ divides e | t ≥ 1590 |
+| p⁵q⁵ divides e | t ≥ 1670 |
+| p⁹qr divides e | t ≥ 1938 |
+| p³q³r² divides e | t ≥ 2250 |
+
+The ordinary abundances of disjoint components have product below two. Their reciprocal deficits sum to at most log 2. For each component, its repeated cyclotomic degree bounds the discrepancy from a dyadic rational. Summing this estimate with prices 377 and 1420 gives two exact inequalities. The divisor profile is computed by convolution over coprime factors, and the Lean proof checks twenty numerical obstructions.
+
+If Ω(e) = 11 and t ≤ 1424, then e is either p¹¹ or p¹⁰q. In the latter case, p belongs to {953, 2789, 2953, 3881, 3907, 4003, 4201, 4591} or p ≥ 4818. At a = 1259, 1268, 1412 and 1433 the corresponding strict upper bounds on p are 7743, 5924, 23713 and 33991. These are necessary conditions for hypothetical solutions. At Ω(e) = 10, the complete list of surviving partitions for t ≤ 1424 is (10), (9,1), (8,2), (7,3), (8,1,1). The last two require t > 1249. The archive contains all checked lists for Ω(e) between seven and eleven at both ceilings.
+
+[Download the 699-module Lean replay](divisor-profile-replay.zip). SHA-256 is `425ce93001442f7cf08d74cbc709ce4e251bc848d6bbfe8c4c562a714dfeedf0`. Entry modules are `Temp1052ObstructionProfiles`, `Temp1052ProfileWindows`, `Temp1052TenthCompanionCaps` and `Temp1052FourTwelvePure`. The earlier sections credit the binary packet, abundance and prime-period arguments used in the component estimates.
+
 ## Twelve prime factors force a prime power
 
 Suppose n is unitary perfect, 3 is its only repeated odd prime, and e = v₃(n) is odd. For any prime p with p¹¹ dividing e, either p is one of **3881, 3907, 4003, 4201**, or p ≥ 4818. Write a = v₂(n), s for the number of terminal threes in the expansion of 2ᵃ+1, and r = Ω(e) for the number of prime factors with multiplicity.
