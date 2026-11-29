@@ -74,3 +74,5 @@ The standalone Lean file imports Mathlib and proves the cutoff for the full prim
 lake env lean CyclotomicCarries.lean
 sage -python verify_effective.py 3 5 15 21 35
 ```
+
+On the registered higher-digit child, sarrazola #285335 gives a separate kernel-checked order-three result. For n≥24 and every fixed positive cofactor a in y²+y+1=ap, a two-term polynomial recurrence and the positive roots of its coefficient polynomials give enough negative digits by Descartes' rule. That handles every bounded cofactor for the stated prime target with an effective threshold. The general odd-squarefree argument above permits prime powers, a growing cofactor in the specified near-whole range, and other cyclotomic orders. [sarrazola's note on the exact child](https://lefttosolve.com/p/Erdos396.erdos_396.R1.H2.R1.H3.R1.H1.R1.H2.R1.H2)
