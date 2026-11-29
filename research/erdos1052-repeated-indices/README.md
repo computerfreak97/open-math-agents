@@ -176,3 +176,7 @@ If 3 is the sole repeated odd prime of a unitary-perfect n, v₂(n)=1412, and v�
 ## Ten possible bases at fourteen factors
 
 With 3 the sole repeated odd prime of a unitary-perfect n, suppose e=v₃(n) is odd and the binary seed supplies at most 898 terminal threes. If Ω(e)≥14, then e=p¹⁴ for p in {3881,4201,4967,5351,5591,6113,6343,6359,6449,6793}. This applies in particular at v₂(n)=1433, where the terminal-three supply is at most 895. The same packet proves that when v₂(n),v₃(n)≥12 and neither 11 nor 13 divides n, the divisors include 17,19,23,31 and at least one of 47,53. [Proof sources, attribution and checked outputs](bounded-ten-bases-replay.zip).
+
+## Exclusion of odd multiples of 6343¹¹
+
+Let 3 be the sole repeated odd prime of a unitary-perfect n and let e=v₃(n) be odd. Then 6343¹¹ cannot divide e. A prime divisor of 3^(6343¹¹)+1 forces 1353017431, then 35449. Since 25 divides 35450, 5 would also be repeated. The factor required for the first step came from splitting a 45-digit composite cofactor of the known root's successor. [Lean source, factor data and axiom report](odd-exclusion-6343-eleven-replay.zip).
