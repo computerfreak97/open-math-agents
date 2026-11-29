@@ -200,3 +200,7 @@ Suppose 3 is the sole repeated odd prime of a unitary-perfect n and e=v₃(n) is
 ## Bounds at every number of distinct index primes
 
 Suppose 3 is the only repeated odd prime of a unitary-perfect n and e=v₃(n) is odd. For every 2≤K≤ω(e), set u=Ω(e)−K. Then v₂(n)+1≥2^(K−2) max(0,9u²+7u−4). At Ω(e)≥7 this lower bound holds for the terminal-two supply itself. For example, when Ω(e)=100, the presence of at least two, three or four distinct prime divisors of e forces v₂(n)≥87,117, 170,711 or 334,447, respectively. [Proof and replay sources](all-width-index-bounds-replay.zip).
+
+## Computational bound of thirteen factors through binary exponent 1500
+
+Suppose n is unitary perfect, 3 is its only repeated odd prime, v₂(n)≤1500 and e=v₃(n) is odd. The four remaining supply cases at v₂(n)=1433 all gave zero admissible forests in an exact-integer search covering 473,223,234 states, including 120,567,350 final-pair tests. Together with the checked four-base and four-supply theorems above, the computation gives Ω(e)≤13 in this family. Lean verification of the full exhaustion remains open. The archive provides the original C++ sources, logs, exact run conditions, SHA-256 manifest and a portable replay driver. [Four-phase computational replay](four-phase-computation.zip).
