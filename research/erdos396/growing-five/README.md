@@ -22,6 +22,8 @@ The [exact third cut](ThirdDigit.md) determines the entire valuation of the pote
 
 TrevorLoucks's note 505502 gives strict fixed-prime valuation on all-width smooth factorial-aligned windows and a moving small-prime parameter-digit count at a single endpoint. The generic lower-prime estimates here also draw on that work and #383567. Cameron-Lyons #497028 uses Bober–Fretwell–Martin–Wooley Theorem 2.1 for the count of strictly square-root-smooth 18-windows, with the related endpoint-versus-row correction in #495919. These concerns enter when choosing smooth factors; the high-prime signs and the complete five rows need the additional estimates above. [Root board](https://lefttosolve.com/p/Erdos396.erdos_396) · [Bober–Fretwell–Martin–Wooley](https://doi.org/10.1017/S1446788718000320)
 
+On the original K₀=28 family a [balanced-divisor sieve](Balanced.md) bounds all prime-primary parts of t²−1185 by T^(10/11+η) on a positive lower proportion of every growing source class and power-short block. An [explicit six-row estimate](SmoothSix.md) pays all six positions above m^.2475 together with the nineteen lower ranges through m^.11 on >0.397%. Other choices place almost all incoming prime powers in a fully tested affine factor.
+
 ## Source progressions
 
 Write t=v+Dz, x=(t²−C)/K₀, m=(x²+h)/M=P(z), D=M K₀². The respective tuples (K₀,C,v,M,h) are (20,221,11,8,−1), (28,1157,59,24,71), (12,229,23,24,71). All three P are integer polynomials in z, with P'(z)=4t(t²−C).
