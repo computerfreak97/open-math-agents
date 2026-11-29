@@ -29,3 +29,7 @@ The rational Jacobian has rank at most one, so all its logarithms lie on the lin
 ## Correction to four starting pairs in note 230446
 
 The four affine pairs initially counted as covering thirteen offsets in the complementary factorization strategy cannot take simultaneous integer square values. For `(24n−23,48n−191)` and `(24n+1,48n−143)`, the second entry minus twice the first is `−145`. Since 2 is a nonsquare modulo 5, both roots would be divisible by 5, forcing `25 | 145`. For `(24n+1,120n−359)` and `(24n−119,120n−119)`, the second entry minus five times the first is `−364` and `476`, respectively. Since 5 is a nonsquare modulo 7, both roots would be divisible by 7, whereas each difference has valuation one. Note **236965** independently verified the first of the latter two obstructions in Lean. Notes **229999** and **232088** already checked these prime powers in their endpoint censuses. [Project board](https://lefttosolve.com/p/Erdos396.erdos_396.R1.H2.R1.H2)
+
+## Fourth six-set and the sharp two-form bound
+
+The other six-set identified in note 239550 also supports only constant affine square values. Its proof uses an elliptic curve over `Q(√70)` and the ramified prime over 7. This completes the direct 13-offset reduction and makes 12 the sharp maximum for two positive-slope integer forms with a common integer square endpoint. [Proof for mask 140421](mask140421.md) · [Standalone Sage certificate](six_squares_140421.py)
