@@ -1,5 +1,17 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+## Twelve prime factors force a prime power
+
+Suppose n is unitary perfect, 3 is its only repeated odd prime, and e = v₃(n) is odd. For any prime p with p¹¹ dividing e, either p is one of **3881, 3907, 4003, 4201**, or p ≥ 4818. Write a = v₂(n), s for the number of terminal threes in the expansion of 2ᵃ+1, and r = Ω(e) for the number of prime factors with multiplicity.
+
+If bitlength(3ˢ) ≤ 1424 and **r ≥ 12**, then **e = pʳ** for one of those primes. This applies at each of the four remaining binary exponents up through 1500 beyond n=90, namely 1259, 1268, 1412 and 1433. In the range r = 12 the last mixed pattern was p¹¹q, with p and q distinct primes. Its divisor components would require bitlength(3ˢ) ≥ 1442.
+
+The product of the ordinary abundances A over disjoint ternary components is less than two. Therefore the sum of 1−1/A is at most the sum of log A and is less than 7/10. Applying this budget to all cyclotomic divisors simultaneously combines exact dyadic residues with their terminal-two counts. The additional higher-order exclusions at 1301, 2293, 2741, 3533 and 4591 use prime and successor factors independently certified in Lean. FactorDB supplied candidate factorizations for several roots or successors.
+
+[Download the 672-module Lean replay](mixed-twelve-replay.zip). SHA-256 is `ae416bf2691026005908ec39c0bde19a465a8b375f9e2cb2ded9caf34e5ee2b0`. The entry modules are `Temp1052FourTwelvePure` and `Temp1052DyadicProfile`. The earlier companion sections give the prior binary block arguments, shared abundance estimates and prime-period work this result uses.
+
+## Earlier component abundance bounds
+
 Suppose n is unitary perfect, 3 is its only repeated odd prime, and e = v₃(n) is odd. Let s count the terminal threes in the expansion of the binary seed 2ᵃ+1, where a = v₂(n), and put t = bitlength(3ˢ). All bounds below are Lean-checked necessary conditions.
 
 | Condition | Consequence |
