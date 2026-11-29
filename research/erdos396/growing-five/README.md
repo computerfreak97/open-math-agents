@@ -16,6 +16,8 @@ There are also **consecutive centers** with the same five fully paid integers. O
 
 On K₀=20 there is moreover a fixed δ>0 and a positive relative proportion retaining the five complete rows, all nineteen through m^(4/25), and the extra row 1 at **all** p≤m^((1+δ)/4). Its two quadratic branches can still have larger unpaid primes. Iterating the triangular result starting at any n embeds the whole previous window power in one completely paid row at each stage, with a uniform polynomial bound for each next input.
 
+On the pentagonal K₀=28 line the [sixth-row refinement](Sixth.md) concentrates the entire six-row deficit in at most one simple prime of t²−1185, with uniform lower and upper size bounds. On the triangular line a [rank-zero four-square obstruction](TriangularLimit.md) caps the stated signed-square prescription at the five sites attained.
+
 ## Source progressions
 
 Write t=v+Dz, x=(t²−C)/K₀, m=(x²+h)/M=P(z), D=M K₀². The respective tuples (K₀,C,v,M,h) are (20,221,11,8,−1), (28,1157,59,24,71), (12,229,23,24,71). All three P are integer polynomials in z, with P'(z)=4t(t²−C).

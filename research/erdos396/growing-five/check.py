@@ -163,8 +163,26 @@ def neighbors():
         print('multi-center K',K,'cutoff',B/4,'margin',float(margin))
 
 
+def sixth_row():
+    U=lambda a,b: logs(F(a,b))[1]
+    S=sum((U(r+2,r+1)/2**r for r in range(7,150)),F(1,2**149))
+    quad=S+U(8,7)/64+U(7,6)/32+U(6,5)/8+U(5,4)/4
+    linear=6*S+2*(U(8,7)/32+U(7,6)/16)+U(9,8)/4+F(2,7)*(U(16,15)/2+U(5,4))
+    six=1-linear-9*quad
+    assert six>F('.075508')
+    for B,a,target in [(F(29,50),F('.003'),F('.0045')), (F(3,5),F('.00025'),F('.0004'))]:
+        residual=14*(S+U(8,7)/64+logs(B/F(4,7))[1]/32)
+        m=six-residual
+        # exp(Euler gamma)<1.782; the remaining slack covers shrinking the strip.
+        assert m-2*F('1.782')*a>target
+        if B==F(29,50):assert m-F(1,240)-F(2,249)>F('.0041')
+        print('sixth row all-window cutoff',B/4,'margin before extra restrictions',float(m))
+    assert six-2*F('1.782')*F('.015')>F('.018')
+
+
 if __name__=='__main__':
     triangular()
     neighbors()
+    sixth_row()
     for case in CASES:
         print('K, stride bits, source primes',case[0],*check_seed(case))
