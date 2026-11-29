@@ -180,3 +180,7 @@ With 3 the sole repeated odd prime of a unitary-perfect n, suppose e=v₃(n) is 
 ## Exclusion of odd multiples of 6343¹¹
 
 Let 3 be the sole repeated odd prime of a unitary-perfect n and let e=v₃(n) be odd. Then 6343¹¹ cannot divide e. A prime divisor of 3^(6343¹¹)+1 forces 1353017431, then 35449. Since 25 divides 35450, 5 would also be repeated. The factor required for the first step came from splitting a 45-digit composite cofactor of the known root's successor. [Lean source, factor data and axiom report](odd-exclusion-6343-eleven-replay.zip).
+
+## Four remaining fourteen-factor exponents
+
+Suppose n is unitary perfect, 3 is its sole repeated odd prime, and e=v₃(n) is odd. If v₂(n)≤1500 and e has at least fourteen prime factors counted with multiplicity, then v₂(n)=1433 and e=p¹⁴ for p in {3881,5351,6113,6793}. The same four possibilities for e hold at every binary exponent whose seed supplies at most 898 terminal threes. At v₂(n)=1433, the presence of 19 in the binary forest also excludes the individual terminal-three supplies 893 and 895. [Full Lean proofs and axiom reports](four-global-bases-replay.zip).
