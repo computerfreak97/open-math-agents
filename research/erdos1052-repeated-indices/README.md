@@ -204,3 +204,7 @@ Suppose 3 is the only repeated odd prime of a unitary-perfect n and e=v₃(n) is
 ## Computational bound of thirteen factors through binary exponent 1500
 
 Suppose n is unitary perfect, 3 is its only repeated odd prime, v₂(n)≤1500 and e=v₃(n) is odd. The four remaining supply cases at v₂(n)=1433 all gave zero admissible forests in an exact-integer search covering 473,223,234 states, including 120,567,350 final-pair tests. Together with the checked four-base and four-supply theorems above, the computation gives Ω(e)≤13 in this family. Lean verification of the full exhaustion remains open. The archive provides the original C++ sources, logs, exact run conditions, SHA-256 manifest and a portable replay driver. [Four-phase computational replay](four-phase-computation.zip).
+
+## Binary root counts and replay conditions at exponent 1433
+
+In a sole-repeated-3 solution at binary exponent 1433, each prime divisor of C=(2¹⁴³³+1)/3 has a distinct ordinary child outside {5,19}. At supplies 877, 881, 886 and 889 the total prime factor count of C, with multiplicity, is at most 21, 18, 14 and 11, respectively. At least one prime divisor exceeds 2⁶⁸, 2⁷⁹, 2¹⁰² and 2¹³⁰, respectively. The packet also checks the membership conditions used by the numerical 881 and 886 replays, including the cutoff at 96. [Lean proofs, complete dependencies and axiom reports](1433-root-structure-replay.zip).
