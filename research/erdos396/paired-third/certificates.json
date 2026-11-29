@@ -1,0 +1,474 @@
+[
+  {
+    "forms": [
+      [
+        24,
+        -47
+      ],
+      [
+        8,
+        1
+      ]
+    ],
+    "missing": [
+      5,
+      8,
+      11,
+      12,
+      13,
+      16
+    ],
+    "branches": [
+      {
+        "anchor_form": 0,
+        "prime": 13,
+        "curves": [
+          {
+            "offset_sets": [
+              [
+                5,
+                8,
+                12,
+                13
+              ],
+              [
+                5,
+                11,
+                12,
+                13
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              10,
+              9
+            ]
+          },
+          {
+            "offset_sets": [
+              [
+                5,
+                8,
+                12,
+                13
+              ],
+              [
+                5,
+                12,
+                13,
+                16
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              0,
+              9
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_form": 1,
+        "prime": 17,
+        "curves": [
+          {
+            "offset_sets": [
+              [
+                5,
+                8,
+                12,
+                16
+              ],
+              [
+                8,
+                11,
+                12,
+                16
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              3,
+              7
+            ]
+          },
+          {
+            "offset_sets": [
+              [
+                5,
+                8,
+                12,
+                16
+              ],
+              [
+                8,
+                12,
+                13,
+                16
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              5,
+              12
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "forms": [
+      [
+        24,
+        -23
+      ],
+      [
+        120,
+        -1079
+      ]
+    ],
+    "missing": [
+      0,
+      4,
+      5,
+      7,
+      14,
+      15
+    ],
+    "branches": [
+      {
+        "anchor_form": 0,
+        "prime": 13,
+        "curves": [
+          {
+            "offset_sets": [
+              [
+                0,
+                4,
+                5,
+                15
+              ],
+              [
+                4,
+                5,
+                14,
+                15
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              0,
+              3
+            ]
+          },
+          {
+            "offset_sets": [
+              [
+                4,
+                5,
+                7,
+                14
+              ],
+              [
+                4,
+                5,
+                14,
+                15
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              3,
+              6
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_form": 1,
+        "prime": 23,
+        "curves": [
+          {
+            "offset_sets": [
+              [
+                0,
+                4,
+                5,
+                14
+              ],
+              [
+                0,
+                4,
+                5,
+                15
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              9,
+              13
+            ]
+          },
+          {
+            "offset_sets": [
+              [
+                0,
+                4,
+                5,
+                14
+              ],
+              [
+                0,
+                5,
+                14,
+                15
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              5,
+              18
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "forms": [
+      [
+        24,
+        1
+      ],
+      [
+        120,
+        -191
+      ]
+    ],
+    "missing": [
+      8,
+      9,
+      10,
+      11,
+      14,
+      16
+    ],
+    "branches": [
+      {
+        "anchor_form": 0,
+        "prime": 13,
+        "curves": [
+          {
+            "offset_sets": [
+              [
+                8,
+                9,
+                11,
+                14
+              ],
+              [
+                8,
+                9,
+                14,
+                16
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              9,
+              3
+            ]
+          },
+          {
+            "offset_sets": [
+              [
+                8,
+                9,
+                11,
+                14
+              ],
+              [
+                9,
+                10,
+                11,
+                14
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              11,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_form": 1,
+        "prime": 17,
+        "curves": [
+          {
+            "offset_sets": [
+              [
+                8,
+                9,
+                10,
+                14
+              ],
+              [
+                8,
+                9,
+                11,
+                14
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              8,
+              13
+            ]
+          },
+          {
+            "offset_sets": [
+              [
+                8,
+                9,
+                10,
+                14
+              ],
+              [
+                9,
+                10,
+                11,
+                14
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              5,
+              14
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "forms": [
+      [
+        24,
+        1
+      ],
+      [
+        120,
+        -959
+      ]
+    ],
+    "missing": [
+      3,
+      4,
+      6,
+      13,
+      14,
+      17
+    ],
+    "branches": [
+      {
+        "anchor_form": 0,
+        "prime": 13,
+        "curves": [
+          {
+            "offset_sets": [
+              [
+                3,
+                4,
+                6,
+                13
+              ],
+              [
+                3,
+                4,
+                13,
+                14
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              3,
+              6
+            ]
+          },
+          {
+            "offset_sets": [
+              [
+                3,
+                4,
+                6,
+                13
+              ],
+              [
+                3,
+                6,
+                13,
+                14
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              11,
+              4
+            ]
+          }
+        ]
+      },
+      {
+        "anchor_form": 1,
+        "prime": 19,
+        "curves": [
+          {
+            "offset_sets": [
+              [
+                3,
+                4,
+                13,
+                17
+              ],
+              [
+                3,
+                4,
+                14,
+                17
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              8,
+              8
+            ]
+          },
+          {
+            "offset_sets": [
+              [
+                3,
+                4,
+                13,
+                17
+              ],
+              [
+                3,
+                13,
+                14,
+                17
+              ]
+            ],
+            "height_coefficients": [
+              0,
+              8,
+              2
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
