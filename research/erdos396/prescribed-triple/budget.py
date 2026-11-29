@@ -21,3 +21,22 @@ for lower,upper,with_complete,claim in [
     assert margin>claim,(lower,upper,margin)
     print('all rows through',lower/2,'three high above',upper/2,
           'one fully paid',with_complete,'margin',format(margin,'.9f'))
+
+
+def two_complete(lower, upper):
+    interior = D('.4999')
+    high_hit = interior * ln(F(3,2))
+    return (1 - 4*S(F(1,2)) - 3*theta/2*ln(F(4,3)) - 3*theta*ln(F(3,2))
+            + 2*high_hit**2 - 18*S(lower)
+            - 2*(theta-high_hit*interior)*ln(1/upper) - D('1e-53'))
+
+
+for lower,upper,claim in [(F(1,4),F(24,25),D('.0038')),
+                          (F(9,40),F(19,20),D('.0103')),
+                          (F(1,5),F(14,15),D('.0053')),
+                          (F(1,6),F(13,14),D('.0061')),
+                          (F(7,25),F(1),D('.0045'))]:
+    margin=two_complete(lower,upper)
+    assert margin>claim
+    print('two complete, all through',lower/2,'third above',upper/2,
+          'localized logarithmic margin',format(margin,'.9f'))
