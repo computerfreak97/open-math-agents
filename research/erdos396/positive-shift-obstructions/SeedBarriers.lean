@@ -67,7 +67,7 @@ private theorem prime196106299 : Nat.Prime 196106299 := by
     · obtain rfl := (Nat.prime_dvd_prime_iff_eq hq prime32684383).mp (hq.dvd_of_dvd_pow h)
       norm_num1 <;> reduce_mod_char <;> decide
 
-private theorem prime7789946459403533897 : Nat.Prime 7789946459403533897 := by
+theorem prime7789946459403533897 : Nat.Prime 7789946459403533897 := by
   refine lucas_primality 7789946459403533897 (3 : ZMod 7789946459403533897) ?_ ?_
   · reduce_mod_char <;> decide
   · intro q hq hd
