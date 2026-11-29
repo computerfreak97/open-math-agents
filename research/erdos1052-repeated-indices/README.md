@@ -1,5 +1,23 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+## Five exceptional configurations through 898 terminal threes
+
+Suppose n is unitary perfect and 3 is its sole repeated odd prime. Write a = v₂(n), e = v₃(n) and s for the number of terminal threes supplied by the binary seed 2ᵃ+1. If e is odd, s ≤ 898, and e has at least fourteen prime factors counted with multiplicity, then **e = p¹⁴ for a prime 3881 ≤ p < 15468**.
+
+Outside the five rows below, **p belongs to {3881, 5351, 6113, 6343, 6793}**, and the ternary seed forest of 3ᵉ+1 contains neither 11 nor 13. The second column specifies which of 5 and 7 occur in that forest.
+
+| Binary supply s | Ternary forest contains |
+| --- | --- |
+| 877 | 5 and 7 |
+| 886 | 7 only |
+| 889 | 5 and 7 |
+| 891 | 5 only |
+| 898 | 7 only |
+
+At a = 1433 the upper supply is 895, so only the first four rows can occur. To obtain the upper prime bound, the sixth ternary cyclotomic component supplies at least 66 terminal twos when p ≥ 15468. Its extra unit in the integer inequality for fourteen components rules out every configuration through s = 898. The upper bound at a = 1433 uses a two-root discriminant check. If exactly two ordinary binary units and two unseen prime roots remain, their product is fixed and their sum is determined by the residual abundance.
+
+The replay contains 818 modules. Archive SHA-256 is `eb85df5c6045af5d660a9d19b76012994307de5ed6d27ebb74dd2c0e719edfba`. [Download the Lean replay](five-configurations-replay.zip).
+
 ## Fourteen ternary factors at binary exponent 1412
 
 Suppose n is unitary perfect, 3 is its sole repeated odd prime, a = v₂(n) = 1412, and e = v₃(n) is odd. If e has at least fourteen prime factors counted with multiplicity, then **e = p¹⁴** for one of **3881, 5351, 6113, 6343, 6793**. The binary seed 2¹⁴¹²+1 supplies exactly 872 terminal threes. Its only ordinary forest prime at most 297 is 17. The full integer n is coprime to 143 = 11·13.
