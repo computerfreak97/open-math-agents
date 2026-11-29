@@ -51,3 +51,5 @@ At t=Qℓ the five-row identity still gives the primary bound because φ(Qℓ)/(
 ## Finite check of the residue projection
 
 The Python replay uses Salofe's original seed and its linked-Pell orbit. It examines q≤20000 with a small-prime cutoff 85, computes the exact period of 2+√3 in each quadratic algebra and enumerates the actual roots before projecting. It finds 1,279 nonconstant prime tests, including one period with two different prime factors exceeding 85. Among the first 10,000 free indices, 20 avoid all 456 projected prime moduli; every survivor was checked directly against all the original moving primes. The largest observed forbidden fraction was 25/113. This finite run is independent of the asymptotic upper and lower sieve estimates. Run `python3 check_periods.py` in this directory.
+
+A resultant bound for singleton displacement orders and exact two-factor residue classes improve this entire-window cutoff to a constant times (log₂N · log₃N)² on the same two orbit types. [Proof and finite replay](Resultants.md)
