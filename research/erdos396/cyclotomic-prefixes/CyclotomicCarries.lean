@@ -192,5 +192,44 @@ theorem prime_power_paid {p e c x n : ℕ} (hp : p.Prime) (hc : 0<c) (hx : 0<x)
   · intro j hj; exact power_cut hp.pos scale (size4 hx hc) (by omega)
   · intro j hj; exact power_cut hp.pos scale (size5 hx hc) (by omega)
 
+/-- Distinct phase positions j for a prime power give distinct Kummer cuts j*v. -/
+theorem multiple_grid_cuts {n p v b : ℕ} (hp : p.Prime) (hv : 0 < v) (J : Finset ℕ)
+    (hs : b*v ≤ J.card)
+    (hc : ∀ j ∈ J, 0 < j ∧ p^(j*v) ≤ 2*(n % p^(j*v))) :
+    b*v ≤ n.centralBinom.factorization p := by
+  let F : ℕ → ℕ := fun i => i*v
+  have hf : Function.Injective F := by
+    intro a b hab
+    dsimp [F] at hab
+    exact Nat.eq_of_mul_eq_mul_right hv hab
+  let bound := J.sup id*v+Nat.log p (n+n)+1
+  rw [Nat.centralBinom_eq_two_mul_choose, two_mul, Nat.factorization_choose' (n:=n) (k:=n)
+    hp (show Nat.log p (n+n)<bound by dsimp[bound];omega)]
+  apply hs.trans
+  rw [←Finset.card_image_of_injective J hf]
+  apply Finset.card_le_card
+  intro j hj
+  obtain ⟨r,hr,rfl⟩ := Finset.mem_image.mp hj
+  obtain ⟨hr0,hhalf⟩ := hc r hr
+  have hupper : r*v ≤ J.sup id*v := Nat.mul_le_mul_right v (Finset.le_sup (f:=id) hr)
+  have hlow := Nat.mul_pos hr0 hv
+  exact Finset.mem_filter.mpr ⟨Finset.mem_Ico.mpr ⟨hlow,by dsimp[F,bound];omega⟩,
+    by dsimp[F];omega⟩
+
+/-- A single prime dividing the order-three factor is paid already at the third cut. -/
+theorem first_prefix_prime {n c x p : ℕ} (hp : p.Prime) (hc : 0 < c) (hx : 0 < x)
+    (hn : n+1=c*x^12) (hdiv : p∣G x) (hscale : (4096*c*x)^5≤p^3) :
+    1 ≤ n.centralBinom.factorization p := by
+  have hd : p^3 ∣ n+(c*B2 x+1) := by
+    simpa using multiple2 (e:=1) (p:=p) (by simpa using hdiv) hn
+  have card := covered_levels (n:=n) (b:=3) hp {3} (by
+    intro j hj
+    have hj' : j=3 := by simpa using hj
+    subst j
+    exact ⟨by decide,le_rfl,c*B2 x+1,by positivity,(size2 hx hc).trans hscale,hd⟩)
+  simpa using card
+
+#print axioms multiple_grid_cuts
+#print axioms first_prefix_prime
 #print axioms prime_power_paid
 end OMA.Erdos396.CyclotomicCarries
