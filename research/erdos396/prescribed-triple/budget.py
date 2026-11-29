@@ -40,3 +40,26 @@ for lower,upper,claim in [(F(1,4),F(24,25),D('.0038')),
     assert margin>claim
     print('two complete, all through',lower/2,'third above',upper/2,
           'localized logarithmic margin',format(margin,'.9f'))
+
+
+def quadratic_moment(lower, upper, logarithmic):
+    interior = D('.4999')
+    q = interior * ln(F(3,2))
+    correction = q*(3*S(F(1,2))+2*S(lower))
+    margin = two_complete(lower,upper)+correction-D('1e-52')
+    if not logarithmic:
+        margin -= 2*q**2+2*q*interior*ln(1/upper)
+    return margin
+
+
+for lower,upper,logarithmic,claim in [
+    (F(1,6),F(99,100),False,D('.0021')),
+    (F(1,5),F(1),False,D('.0074')),
+    (F(1,4),F(13,14),True,D('.0070')),
+    (F(1,5),F(9,10),True,D('.0055')),
+    (F(3,10),F(1),True,D('.0026')),
+]:
+    margin=quadratic_moment(lower,upper,logarithmic)
+    assert margin>claim
+    print('quadratic marked digits', 'localized' if logarithmic else 'ordinary',
+          'all through',lower/2,'third above',upper/2,'margin',format(margin,'.9f'))

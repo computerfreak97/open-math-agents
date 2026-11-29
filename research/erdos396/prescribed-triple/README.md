@@ -78,3 +78,5 @@ Its two factors give a finite divisor list for every fixed B, with no bound on A
 CurveIdentity.lean checks the diagonal point identity, duplication-coordinate algebra and the squared-branch distance product. It compiled against the project Mathlib.
 
 A binary correlation estimate pays **any two** of the three prescribed sites completely on the same exact-seed type of curve. For example all nineteen simultaneously pay through N^(1/8) and the third site also pays above N^(12/25) on a positive lower ordinary parameter proportion. [Two complete sites, fixed-progression proof and further cutoffs](TwoComplete.md)
+
+Joint quadratic carry coordinates on several affine factors give an explicit **ordinary** lower parameter proportion above 0.74% with the two chosen sites completely paid and all nineteen through N^(1/10). They also improve the additional upper bands at the third site. [Quadratic carry moments and ordinary fractions](QuadraticCarryMoments.md)
