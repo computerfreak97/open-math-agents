@@ -18,6 +18,10 @@ On K₀=20 there is moreover a fixed δ>0 and a positive relative proportion ret
 
 On the pentagonal K₀=28 line the [sixth-row refinement](Sixth.md) concentrates the entire six-row deficit in at most one simple prime of t²−1185, with uniform lower and upper size bounds. On the triangular line a [rank-zero four-square obstruction](TriangularLimit.md) caps the stated signed-square prescription at the five sites attained.
 
+The [exact third cut](ThirdDigit.md) determines the entire valuation of the potential sixth-row prime when p⁴>2m. The [source octics](../growing-seven/README.md) include a different population on which the sixth row is always paid above a constant times m^(1/4).
+
+TrevorLoucks's note 505502 gives strict fixed-prime valuation on all-width smooth factorial-aligned windows and a moving small-prime parameter-digit count at a single endpoint. The generic lower-prime estimates here also draw on that work and #383567. Cameron-Lyons #497028 uses Bober–Fretwell–Martin–Wooley Theorem 2.1 for the count of strictly square-root-smooth 18-windows, with the related endpoint-versus-row correction in #495919. These concerns enter when choosing smooth factors; the high-prime signs and the complete five rows need the additional estimates above. [Root board](https://lefttosolve.com/p/Erdos396.erdos_396) · [Bober–Fretwell–Martin–Wooley](https://doi.org/10.1017/S1446788718000320)
+
 ## Source progressions
 
 Write t=v+Dz, x=(t²−C)/K₀, m=(x²+h)/M=P(z), D=M K₀². The respective tuples (K₀,C,v,M,h) are (20,221,11,8,−1), (28,1157,59,24,71), (12,229,23,24,71). All three P are integer polynomials in z, with P'(z)=4t(t²−C).

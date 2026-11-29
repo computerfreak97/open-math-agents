@@ -1,0 +1,18 @@
+# A source-preserving split of the K₀=28 sixth row
+
+At the previously isolated sixth row of the K₀=28 quartic, the only possible unbounded high-prime deficiency is on t²−1185. Put
+
+    t=g(z)=84z²+149z+25,   z=4490+18816 y,
+    x=(t²−1157)/28,         m=(x²+71)/24.
+
+Then t≡59 mod 18816 and
+
+    g(z)²−1185=(28z²+31z−2)(252z²+615z+280).
+
+Both factors have size O(t) for large positive z. All six positions {3,4,5,10,15,18} thus pay every prime above C m^(1/4) at every sufficiently large parameter. The other five upper ranges and the second, negative-root branch at 3 use exactly the [earlier signed proof](../growing-five/Sixth.md). The original five-complete population and this new population have different parameters.
+
+The composition was chosen by g=u+s(u²−1185) at u=31+56z and s=3/112. Indeed g(0)=25. For every p∤18816 this rational z=0 gives the original row-18 root in the p-adic closure of the chosen progression. The derivative in y is the old 4t(t²−1157) multiplied by g'(z). At that root g'(0)=149, so the additional derivative prime may be absorbed exactly as the original fixed derivative primes. For each p|18816, g'(4490) is a unit at p. The map of z=4490+18816y into (g(z)−59)/18816 has an integral unit linear coefficient and all higher coefficients are divisible by p. Thus it is a bijection at every p|18816. The previous p-adic roots there lift with exactly the previous derivative valuations: p=2,3 place the source in row 18 and p=7 in row 10. The Taylor/CRT construction gives the exact exponent b v_p(W(n)) for every source prime, with b≥5 and source stride ≤W(n)^(b+1). Arbitrary inputs are permitted.
+
+On every sufficiently long power-short output interval at polynomial scale in the input, all 19 additionally pay through m^θ on a relative proportion at least 1−δ, for any prescribed δ>0 and some θ>0 depending on δ. Apply the small-prime part of the [growing source argument](../growing-five/README.md) to this fixed integral degree-eight polynomial. Away from fixed discriminant primes the 19 fibers have boundedly many disjoint simple roots for p>18. They are separable: the 19 original t-fibers are separable; the value of g at its sole critical point is a nonintegral rational number, while all rational roots of the original monic integral fiber numerators are integers. Conditional complete periods at a root give a carry lower tail exponentially small in log_p Z up to p≤Z^ε. Repeated non-source primes have vanishing incidence after a fixed lower cutoff. At the finitely many critical primes the fixed polynomial is locally invertible outside its finitely many critical points, up to a fixed power of p at each ordinary point. The old-prime estimates and exponent margins are unchanged with the additional fixed derivative 149. Excepting a proportion δ leaves all six upper ranges intact.
+
+Teräväinen’s Proposition 2.10 supplies a different route on each fixed class of the original quartic: t²−1185 is t-smooth on a positive lower natural parameter proportion, uniformly as a lower constant across fixed classes. Choosing the all-row small-prime loss below that constant gives a six-row two-band population there too. The polynomial identity above eliminates the exceptional branch deterministically at the upper scale, and retains a single explicit degree and source threshold. The reciprocal placement at the finitely many local primes matters because a dense source progression may have zero ambient density as the input changes. [Teräväinen, Proposition 2.10](https://preprint.press.jhu.edu/ajm/sites/default/files/AJM-teravainen-FINAL.pdf) · [Single-prime exact test](../growing-five/ThirdDigit.md)
