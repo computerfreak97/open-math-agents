@@ -20,6 +20,8 @@ The [simultaneous law](Simultaneous.md) lets the prime cutoff grow with the endp
 
 A [relative joint-tail bound](ModerateTails.md) extends the full law to log Y=(log X)^o(1), including every fixed power of log X as a prime cutoff. Ten limiting factorial moments hold even at Y=exp((log X)^(1/100000)).
 
+On [every power-short parameter interval](ShortBlocks.md) the image-length critical radius passes all bases on a fraction at least exp(−λ)−o(1), with individual upper digit counts giving the conditional Poisson means. On [almost every equal-length short interval](TypicalBlocks.md) the entire Poisson law holds at the larger ambient radius. At v=0 the first bound leaves more than 20.04% on the degree-twelve construction with complete incoming row 18.
+
 ## Uniform high digits on polynomial parameters
 
 Use natural logs unless the base is indicated. Put d=deg F. Fix 0<α₀<α₁<1 and take ε>0 sufficiently small. For J with X^α₀≤p^J≤X^α₁ the fractional parts F(t)/p^J on each parameter sample above have interval discrepancy O(X^(−c₁)) for a fixed c₁>0. Indeed, write t=t₀+A v. The leading coefficient in the exponential sum at frequency l is l lc(F) A^d/p^J. For 1≤l≤X^a with a,ε small, its reduced denominator q is between X^(α₀/2) and X^α₁. The parameter length V is ≫T^(1−2ε), so q≤V^d X^(−c₂). Classical Weyl's inequality gives a power saving in V uniformly in all lower coefficients. For d=1 use complete denominator periods and the remainder bound q/V. Erdős–Turán gives the claimed discrepancy, also on translated sampling intervals. [Classical Weyl estimate in Heath-Brown, Introduction](https://arxiv.org/abs/1601.04493)
