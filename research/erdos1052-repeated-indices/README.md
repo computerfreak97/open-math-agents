@@ -196,3 +196,7 @@ If 3 is the only repeated odd prime of a unitary-perfect n and e=v₃(n) is odd,
 ## A quadratic bound for exponents with two or more distinct prime factors
 
 Suppose 3 is the sole repeated odd prime of a unitary-perfect n and e=v₃(n) is odd. Set r=Ω(e) and w=ω(e). At every w≥2, the binary exponent a=v₂(n) satisfies a+29r≥9r²+17. For r≥6 the actual terminal-two supply t satisfies t+29r≥9r²+18. The proof also gives a width-dependent bound when any prime index is repeated at least three times, and a separate closed bound when e is cubefree. [Lean proof, formulas and axiom reports](mixed-index-concentration-replay.zip).
+
+## Bounds at every number of distinct index primes
+
+Suppose 3 is the only repeated odd prime of a unitary-perfect n and e=v₃(n) is odd. For every 2≤K≤ω(e), set u=Ω(e)−K. Then v₂(n)+1≥2^(K−2) max(0,9u²+7u−4). At Ω(e)≥7 this lower bound holds for the terminal-two supply itself. For example, when Ω(e)=100, the presence of at least two, three or four distinct prime divisors of e forces v₂(n)≥87,117, 170,711 or 334,447, respectively. [Proof and replay sources](all-width-index-bounds-replay.zip).
