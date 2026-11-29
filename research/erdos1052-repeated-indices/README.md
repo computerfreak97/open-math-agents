@@ -192,3 +192,7 @@ Suppose 3 is the sole repeated odd prime of a unitary-perfect n and e=v₃(n) is
 ## An unrestricted bound for the total number of exponent factors
 
 If 3 is the only repeated odd prime of a unitary-perfect n and e=v₃(n) is odd, then 153Ω(e)<s+1275, where s is the terminal-three supply of the binary seed. This holds at every exponent and every supply. With a=v₂(n) and j=max(0,153Ω(e)−1274), it implies 3ʲ<2ᵃ⁺¹ and 19j<12(a+1). At Ω(e)≥17 through 24, respectively, the binary supply floors are 1330, 1489, 1640, 1795, 1954, 2101, 2260 and 2407. [Lean proofs, terminal-two floors and dependency reports](all-index-linear-supply-replay.zip).
+
+## A quadratic bound for exponents with two or more distinct prime factors
+
+Suppose 3 is the sole repeated odd prime of a unitary-perfect n and e=v₃(n) is odd. Set r=Ω(e) and w=ω(e). At every w≥2, the binary exponent a=v₂(n) satisfies a+29r≥9r²+17. For r≥6 the actual terminal-two supply t satisfies t+29r≥9r²+18. The proof also gives a width-dependent bound when any prime index is repeated at least three times, and a separate closed bound when e is cubefree. [Lean proof, formulas and axiom reports](mixed-index-concentration-replay.zip).
