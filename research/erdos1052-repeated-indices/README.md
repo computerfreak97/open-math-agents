@@ -1,4 +1,22 @@
-# Repeated prime factors of the ternary exponent
+# Prime multiplicity and ternary component abundance in Erdős 1052
+
+Suppose n is unitary perfect, 3 is its only repeated odd prime, and e = v₃(n) is odd. Let s count the terminal threes in the expansion of the binary seed 2ᵃ+1, where a = v₂(n), and put t = bitlength(3ˢ). All bounds below are Lean-checked necessary conditions.
+
+| Condition | Consequence |
+| --- | --- |
+| p¹⁵ divides e, p prime | t ≥ 1275 |
+| p¹⁶ divides e, p prime | t ≥ 1452 |
+| t ≤ 1424 and Ω(e) ≥ 13 | e = p^Ω(e) for a single prime p ≥ 2229 |
+| t ≤ 1274 | Ω(e) ≤ 14 |
+| t ≤ 1424 | Ω(e) ≤ 15 |
+
+For the four binary exponents that remain possible between 1 and 1500 beyond n=90, the bounds on Ω(e) are respectively 14, 14, 15, 15 at a = 1259, 1268, 1412, 1433. The a = 1268 binary seed has s ≤ 774. For arbitrary a, p¹² dividing e forces p ≥ 2229. If p¹⁵ divides e, then p = 3881 or p ≥ 4818.
+
+Each proper prime-power layer C in the ternary seed consumes u terminal twos. If u is small relative to the preceding index, its ordinary prime expansion has abundance A at least 2ᵘ/3ᴱ > 1 for an integer E. The product of the component abundances is below two, so the sum of their excesses A−1 is below one. Exact finite arithmetic gives layer lower bounds for u + 26(A−1). Summing across fifteen or sixteen powers yields the first two bounds. The term Ω(e) counts prime factors with multiplicity.
+
+The [633-module replay](component-abundance-replay.zip) contains all local Lean sources in dependency order, result logs, checksums and replay instructions. Its SHA-256 is a46a231b34bde20f591ffd820f192cb9ee056e77b8f96cffe860d8943a0a5e79. All final outputs use propext, Classical.choice and Quot.sound. The finite base exclusions use earlier all-author period results and candidate factors from FactorDB with independently checked modular and primality certificates. The component decomposition and previous index bounds draw on Masselorc, mfmiami, IBaklanov, pwamsley2015, ZenithRains, proxical and the binary normalized-product work credited below.
+
+## Earlier repeated-index bounds
 
 Let n be unitary-perfect and let 3 be its only repeated odd prime. Write a=v₂(n), e=v₃(n), and assume e is odd. Write Ω(e) for the number of prime factors counted with multiplicity.
 
