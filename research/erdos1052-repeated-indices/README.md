@@ -184,3 +184,7 @@ Let 3 be the sole repeated odd prime of a unitary-perfect n and let e=v₃(n) be
 ## Four remaining fourteen-factor exponents
 
 Suppose n is unitary perfect, 3 is its sole repeated odd prime, and e=v₃(n) is odd. If v₂(n)≤1500 and e has at least fourteen prime factors counted with multiplicity, then v₂(n)=1433 and e=p¹⁴ for p in {3881,5351,6113,6793}. The same four possibilities for e hold at every binary exponent whose seed supplies at most 898 terminal threes. At v₂(n)=1433, the presence of 19 in the binary forest also excludes the individual terminal-three supplies 893 and 895. [Full Lean proofs and axiom reports](four-global-bases-replay.zip).
+
+## Supply floors for eleven through sixteen factors
+
+Suppose 3 is the sole repeated odd prime of a unitary-perfect n and e=v₃(n) is odd. At Ω(e)≥11,12,13,14,15,16, the binary seed must supply at least 518,624,718,877,1024,1183 terminal threes respectively. The ternary seed must supply at least 822,990,1139,1391,1624,1876 terminal twos. The same bounds hold for the multiplicity of a single prime divisor of e. At v₂(n)=1433, Ω(e)≥14 forces the binary supply to be 877,881,886 or 889, with 19 in the binary forest if the supply is 881. [Lean proofs, complete dependencies and axiom reports](six-supply-floors-replay.zip).
