@@ -229,6 +229,29 @@ theorem first_prefix_prime {n c x p : ℕ} (hp : p.Prime) (hc : 0 < c) (hx : 0 <
     exact ⟨by decide,le_rfl,c*B2 x+1,by positivity,(size2 hx hc).trans hscale,hd⟩)
   simpa using card
 
+/-- The final `b*v` cuts of a reflected block, applied to an earlier row at offset `i`. -/
+theorem reflected_window_block {n prior i p b v j : ℕ} (hp : p.Prime)
+    (hprior : 2 * i < prior) (hb : b ≤ j)
+    (hmod : p ^ (j * v) ∣ n + (prior - 2 * i))
+    (hsize : 2 * (prior - 2 * i) ≤ p ^ ((j - b) * v)) :
+    b * v ≤ n.centralBinom.factorization p := by
+  let start := (j - b) * v
+  have hsplit : start + b * v = j * v := by
+    dsimp [start]
+    rw [← Nat.add_mul, Nat.sub_add_cancel hb]
+  let levels := Finset.Ico (start + 1) (j * v + 1)
+  have hcount : levels.card = b * v := by
+    simp only [levels, Nat.card_Ico]
+    omega
+  rw [← hcount]
+  apply covered_levels (b := j * v) hp levels
+  intro k hk
+  obtain ⟨hlo, hhi⟩ := Finset.mem_Ico.mp hk
+  refine ⟨by omega, by omega, prior - 2 * i, by omega, ?_, ?_⟩
+  · exact hsize.trans (Nat.pow_le_pow_right hp.pos (by change start ≤ k; omega))
+  · exact (pow_dvd_pow p (by omega : k ≤ j * v)).trans hmod
+
+#print axioms reflected_window_block
 #print axioms multiple_grid_cuts
 #print axioms first_prefix_prime
 #print axioms prime_power_paid
