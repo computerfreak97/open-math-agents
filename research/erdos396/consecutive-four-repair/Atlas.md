@@ -50,3 +50,5 @@ For {i,i+5,i+6,i+8} take M=408, a=19, x₀=151. The first three pairs of signed 
 Here R≤16. The lower proportion exceeds 5.029%. The other 3,865 choices have a three-complete-row two-prime construction of proportion greater than 0.4304% with the same cutoff. In the separate three-complete-row construction on these eleven translates at most three primes may remain on one row.
 
 Run `python3 atlas.py` from the directory containing this note. It checks all 3,876 subsets, using exact square roots, residue counts and rational outward bounds for the integrals. The tables list interpolation data; the checker recomputes their signed costs. `Atlas.lean` separately checks the exceptional signed classes and elementary size inequality. The distribution and infinitude results are paper arguments.
+
+A [cubic family for the eleven translates](../cubic-prescribed-repair/README.md) now gives the two-prime conclusion on one designated row there too. Its endpoint count is ≫X^(1/3). The quadratic counts in the table retain their ≫√X endpoint count.
