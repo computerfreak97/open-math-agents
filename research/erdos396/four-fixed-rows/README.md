@@ -19,6 +19,8 @@ Minho1511 #348727 gives a kernel-checked large-prime result at seven fixed posit
 
 The [marked-divisor argument](MarkedDivisor.md) gives explicit ordinary proportions. At all-row cutoff N^(1/10) the lower proportions exceed 0.230% for modulus 264 and 0.0367% for modulus 840. At cutoff N^(1/8) they exceed 0.0686% and 0.00139%, respectively. These are fractions of the fixed parameter class.
 
+The later [one-factor marked law](../marked-affine/README.md) gives explicit ordinary fractions at the stronger cutoffs from the table, including >0.5602% at N^(3/20) on the two R=15 families. Those same families reach N^(641/4000) with ordinary lower proportion >0.000817%. The localized estimates below describe the earlier proof.
+
 ## Exact high-prime classes
 
 A row splits when r_j²=r²+M(j−s) is a rational square, necessarily an integer square. Its two affine factors in the numerator are x−r_j and x+r_j. At a large prime p dividing the branch x−a with signed root a=±r_j, put x−a=pk. The second cut is
