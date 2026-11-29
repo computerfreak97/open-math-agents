@@ -33,3 +33,5 @@ The four affine pairs initially counted as covering thirteen offsets in the comp
 ## Fourth six-set and the sharp two-form bound
 
 The other six-set identified in note 239550 also supports only constant affine square values. Its proof uses an elliptic curve over `Q(√70)` and the ramified prime over 7. This completes the direct 13-offset reduction and makes 12 the sharp maximum for two positive-slope integer forms with a common integer square endpoint. [Proof for mask 140421](mask140421.md) · [Standalone Sage certificate](six_squares_140421.py)
+
+An independent replay of the published mask tables extends this sharp bound to two rational nonconstant forms with **either sign of slope**, when their common integer square endpoint is at least 18. [Finite reduction and data inputs](mask140421.md#slopes-of-either-sign-at-an-endpoint-of-at-least-18)
