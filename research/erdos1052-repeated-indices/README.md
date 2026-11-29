@@ -1,5 +1,13 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+## Fourteen ternary factors at binary exponent 1412
+
+Suppose n is unitary perfect, 3 is its sole repeated odd prime, a = v₂(n) = 1412, and e = v₃(n) is odd. If e has at least fourteen prime factors counted with multiplicity, then **e = p¹⁴** for one of **3881, 5351, 6113, 6343, 6793**. The binary seed 2¹⁴¹²+1 supplies exactly 872 terminal threes. Its only ordinary forest prime at most 297 is 17. The full integer n is coprime to 143 = 11·13.
+
+The proof uses the marked integer cost of fourteen ternary cyclotomic components, the distinct ordinary primes forced in five competing bases, and a complete binary first-root certificate that rules out the alternate supply 881. The status of supply 872 itself is open in this Lean packet.
+
+The replay contains 836 modules in dependency order. Archive SHA-256 is `40e380dbacb75f7530caad8c7194875fedb1c5d3d9c3ea1b176c1589bb814dc7`. [Download the Lean replay](five-bases-1412-replay.zip).
+
 ## Uniform supply bounds for eleven through sixteen ternary factors
 
 Suppose n is unitary perfect with 3 as its sole repeated odd prime. Write a = v₂(n) and assume e = v₃(n) is odd. Let s be the number of terminal threes supplied by 2ᵃ+1 and t = bitlength(3ˢ) the number of terminal twos supplied by 3ᵉ+1. If e has at least r prime factors counted with multiplicity, then s and t satisfy the following lower bounds for every a.
