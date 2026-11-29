@@ -1,5 +1,22 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+## At binary exponent 1268 the ternary exponent has at most twelve prime factors
+
+Let n be unitary perfect with 3 its only repeated odd prime. Assume that a = v₂(n) is 1268 and e = v₃(n) is odd. Write r = Ω(e), counting prime factors with multiplicity. Then r ≤ 12. If r is 11 or 12, then e = pʳ for a prime p ≥ 3881. For smaller r the following rows give every partition still compatible with the new inequalities.
+
+| r | Possible prime multiplicities |
+| --- | --- |
+| 10 | (10), (9,1) |
+| 9 | (9), (8,1) |
+| 8 | (8), (7,1), (6,2) |
+| 7 | (7), (6,1), (5,2), (5,1,1), (4,3), (1,1,1,1,1,1,1) |
+
+Nine forced ordinary vertices in the binary expansion have abundance product 46438023168/28193354353. For every a congruent to 1268 modulo 2536, this bounds the logarithm of the product of disjoint ternary component abundances by 1/5. At a = 1268, t ≤ 1227. Applying the smaller common budget to each divisor of e gives the partition restrictions. A prime power p¹³ with p ≥ 3881 would require t ≥ 1263. Without any congruence on a, p¹⁵ dividing e forces t ≥ 1297, and p¹⁶ dividing e forces t ≥ 1481.
+
+All first-layer factors used in the interval 4818–5923 were already listed by FactorDB. For example, the first layer at p = 4877 includes 87705032047 and 246379440486606751561. The replay checks the relevant prime and successor witnesses and keeps higher-power witnesses separate. [FactorDB record](https://factordb.com/api?query=3%5E4877%2B1)
+
+The checked entry modules are `Temp1052Resolved1268Counts`, `Temp1052Binary1268Windows` and `Temp1052PureWindowCaps`. The archive includes 724 local dependency modules, sources, the build order and individual checker outputs. SHA-256 is `23b7274ff0bf1847e9174dddb195d682a7c0f8bd6c90c3d0aad5b1e9060d372e`. [Download the Lean replay](discounted-1268-replay.zip).
+
 ## Divisor obstructions and the eleven-factor case
 
 Let n be unitary perfect, with 3 its only repeated odd prime, and assume e = v₃(n) is odd. Let a = v₂(n), let s count the terminal threes of the binary seed 2ᵃ+1, and put t = bitlength(3ˢ). Two inequalities bound the prime multiplicity partition of **every divisor of e**, even when e has further prime factors. The table gives examples, with p, q and r distinct primes.
