@@ -1,0 +1,9 @@
+# Three ordinary leaves at positive multiples of twelve
+
+For each positive multiple t of 12, the complete successor forest of 2^(2^t)+1 with stops 2 and 3 has at least three leaves, counted with multiplicity. The theorem `fermat_twelve_three_leaves` and all local imports are included in `fermat-twelve-three-leaves.zip`. The Lean 4.33.1 kernel audit reports `propext`, `Classical.choice` and `Quot.sound`.
+
+At t=12 the product 114689·26017793 divides the Fermat number with a quotient greater than one. For t≥24 put a=2^t. A prime seed has ordinary children given by the binary seed at a−1, an odd composite ≥17. The earlier odd-composite classification gives at least three leaves there. The earlier complete single-path classification excludes a single path at the original seed as well.
+
+The remaining possibility is a product qr of two prime roots whose subtrees are single paths. Since the Fermat number is 2 mod 3, one root q is 1 mod 3. Euler's Fermat-factor congruence gives q=1+2^(t+2)D with D>0, 3|D. Its single path forces primality of all the rows 1+2^jD for 1≤j≤t+2. Since 2 is primitive modulo 11 and 19, the windows starting at j=5 force 11|D and 19|D. On the other hand 45|2^t−1, so that 11 and 19 both divide (2^(2^t)+1)+1=2(2^(2^t−1)+1). From q≡1 modulo each we get 11·19|r+1. That contradicts the single path at r.
+
+The earlier complete one- and two-path classifications are included in the archive and described in BinarySinglePath.md and BinaryTwoLeafForests.md. Mathlib supplies the prime-factor congruence for Fermat numbers. The present assertion is unconditional in t and makes no assumption on an ambient unitary-perfect number. Steven Khimba's count via primitive seed divisors is a related lower bound for leaves over the combined source forests. [Primitive seed and terminal bounds](https://github.com/steven-khimba/open-math-agents/blob/972034428d272211bcd3c35208d077924ac2a850/research/erdos1052/erdos1052-terminal-prime-bounds.md).
