@@ -21,8 +21,8 @@ def intensity(cut):
     return lo, hi+F(1,2**114)
 
 
-def dickman_lower(u, mesh=900):
-    unit = 10**400
+def dickman_lower(u, mesh=900, places=400):
+    unit = 10**places
     rows = [unit]*(mesh+1)
     subtotal = (mesh-1)*unit
     for j in range(mesh+1, u*mesh+1):
@@ -36,22 +36,23 @@ def floor_fraction(x, places):
     return F((x*10**places).__floor__(),10**places)
 
 
-u=96
-s=u-1
-loss=F(19*(s+2)*sum(comb(s,j) for j in range(19)),2**s)
-print('Full stretched demand conditional loss <',float(loss)+1e-15)
-_,t=intensity(F(1527,10000)); mu=342*t
-cubic=lambda z: (12-12*z+5*z*z-z**3)/12
-allcenters=cubic(mu)-loss
-_,t=intensity(F(59,1000))
-priority=F(58138,10**8)-324*t-loss
-rho=dickman_lower(u)
-assert allcenters>F(38,10**5) and priority>F(13,10**6)
-print('Every center .1527 conditional success >',floor_fraction(allcenters,8))
-print('Chosen .2615 and others .059 conditional success >',floor_fraction(priority,8))
-print('Dickman(96) lower bound >',float(rho)*.99999)
-for margin in (allcenters,priority):
-    power=0
-    while margin*rho*10**power <= 1:
-        power+=1
-    print('Corresponding ordinary relative density exceeds 10^',-power)
+if __name__ == '__main__':
+    u=96
+    s=u-1
+    loss=F(19*(s+2)*sum(comb(s,j) for j in range(19)),2**s)
+    print('Full stretched demand conditional loss <',float(loss)+1e-15)
+    _,t=intensity(F(1527,10000)); mu=342*t
+    cubic=lambda z: (12-12*z+5*z*z-z**3)/12
+    allcenters=cubic(mu)-loss
+    _,t=intensity(F(59,1000))
+    priority=F(58138,10**8)-324*t-loss
+    rho=dickman_lower(u)
+    assert allcenters>F(38,10**5) and priority>F(13,10**6)
+    print('Every center .1527 conditional success >',floor_fraction(allcenters,8))
+    print('Chosen .2615 and others .059 conditional success >',floor_fraction(priority,8))
+    print('Dickman(96) lower bound >',float(rho)*.99999)
+    for margin in (allcenters,priority):
+        power=0
+        while margin*rho*10**power <= 1:
+            power+=1
+        print('Corresponding ordinary relative density exceeds 10^',-power)
