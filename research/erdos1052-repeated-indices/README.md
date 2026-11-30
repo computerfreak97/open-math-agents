@@ -354,3 +354,5 @@ For v₂(n)≤1500 in the same family, fourteen divisors of the odd part of v₃
 [Six odd exponents leave at least 25 on a charged path](SixOddChargedCofactors.md), with independent arithmetic and coverage checks.
 
 [First returning roots under exponent multiplication](FirstReturningRootForests.md) proves weighted subforest invariance, full prime-power order for sufficiently charged paths and an injection for cubic recipients.
+
+[Complete halving components of the ternary seed](PureHalvingTernaryRoots.md) classifies the three possible roots at a≤2047 and 3∤e and resolves every exponent at a=1268.
