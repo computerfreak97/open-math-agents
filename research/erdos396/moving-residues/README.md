@@ -47,3 +47,5 @@ For p|W(u) put E=v_p(W(u)) and prescribe n modulo p^((b+2)E+1) as the least resi
 For changing moduli D=X^o(1) there is also an [exact complete one-row law and a lower bound for three paid positions](Complete.md); its proof uses a size-biased prime-factor ordering to control the unobserved boundary.
 
 The [two designated positions calculation](Prescribed.md) gives the entire two chosen rows together with all nineteen through n^.14725 on arbitrary subpower moduli, and one designated complete row together with the power n^.2548.
+
+A [re-evaluation of the five-bin minorant and the single-row triple integral](Residual.md) further pays all nineteen through n^.319 with at most two primes above that cutoff in every row, on relative fraction >.0000483. At the larger .31932 cutoff every row's missing factor has at most two primes on >.00002194.
