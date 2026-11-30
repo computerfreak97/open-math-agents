@@ -1,0 +1,10 @@
+1 [(Fraction(1, 1), 0.9442515489044621), (Fraction(99, 100), 0.9468426511166929)]
+2 [(Fraction(1, 1), 0.494728304061139), (Fraction(99, 100), 0.5156141582566967)]
+3 [(Fraction(4, 5), 0.322836374586618), (Fraction(7, 10), 0.7003650663566658)]
+4 [(Fraction(3, 5), 0.6010983594552982), (Fraction(1, 2), 0.9092784773104139)]
+5 [(Fraction(1, 2), 0.666163009442952)]
+6 [(Fraction(1, 2), 0.05669077829045561)]
+7 []
+complete 10 and 2 copies of every low demand through 3/32 0.0021740526223435626
+complete 10 and 3 copies of every low demand through 11/160 0.049910015463550686
+complete 10 and 4 copies of every low demand through 1/16 0.006188851537512274

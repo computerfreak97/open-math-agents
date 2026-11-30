@@ -1,0 +1,2 @@
+Exact derivative tests: 626
+Third-lift example remainders L3, L2, L1: [800, 2400*x, 2400*x + 8000]
