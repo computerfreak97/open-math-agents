@@ -1,0 +1,6 @@
+width, power, delta, allowed loss: 19 1 9/10 1/100
+multiplicity limit, required cuts, chosen K, J: 10 10 1673 11195721
+sieve loss <= 4696454/ 10^9
+width, power, delta, allowed loss: 19 2 3/4 1/1000
+multiplicity limit, required cuts, chosen K, J: 4 8 1639 10745289
+sieve loss <= 496234/ 10^9
