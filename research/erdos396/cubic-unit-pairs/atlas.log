@@ -1,0 +1,774 @@
+shape 0 1 2 3
+support 53 offsets 0 1 2/1 3/1 input 1663449 candidate_slots 16602375453606 active_first 26 four_prime_join 1881 survivors 0 sieve_primes 32
+shape 0 1 2 4
+support 53 offsets 0 1 2/1 4/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 3 4
+support 53 offsets 0 1 3/1 4/1 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 273 survivors 0 sieve_primes 32
+shape 0 1 2 5
+support 53 offsets 0 1 2/1 5/1 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 237 survivors 0 sieve_primes 32
+shape 0 1 3 5
+support 53 offsets 0 1 3/1 5/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 129 survivors 0 sieve_primes 32
+shape 0 1 4 5
+support 53 offsets 0 1 4/1 5/1 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 348 survivors 0 sieve_primes 32
+shape 0 2 3 5
+support 53 offsets 0 1 3/2 5/2 input 1663449 candidate_slots 16602375453606 active_first 90 four_prime_join 7647 survivors 0 sieve_primes 32
+shape 0 1 2 6
+support 53 offsets 0 1 2/1 6/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 309 survivors 0 sieve_primes 32
+shape 0 1 3 6
+support 53 offsets 0 1 3/1 6/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 4 6
+support 53 offsets 0 1 4/1 6/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 5 6
+support 53 offsets 0 1 5/1 6/1 input 1663449 candidate_slots 16602375453606 active_first 17 four_prime_join 1131 survivors 0 sieve_primes 32
+shape 0 2 3 6
+support 53 offsets 0 1 3/2 6/2 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 123 survivors 0 sieve_primes 32
+shape 0 1 2 7
+support 53 offsets 0 1 2/1 7/1 input 1663449 candidate_slots 16602375453606 active_first 11 four_prime_join 1119 survivors 0 sieve_primes 32
+shape 0 1 3 7
+support 53 offsets 0 1 3/1 7/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 4 7
+support 53 offsets 0 1 4/1 7/1 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 129 survivors 0 sieve_primes 32
+shape 0 1 5 7
+support 53 offsets 0 1 5/1 7/1 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 150 survivors 0 sieve_primes 32
+shape 0 1 6 7
+support 53 offsets 0 1 6/1 7/1 input 1663449 candidate_slots 16602375453606 active_first 25 four_prime_join 1524 survivors 0 sieve_primes 32
+shape 0 2 3 7
+support 53 offsets 0 1 3/2 7/2 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 24 survivors 0 sieve_primes 32
+shape 0 2 4 7
+support 53 offsets 0 1 4/2 7/2 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 159 survivors 0 sieve_primes 32
+shape 0 2 5 7
+support 53 offsets 0 1 5/2 7/2 input 1663449 candidate_slots 16602375453606 active_first 41 four_prime_join 2202 survivors 0 sieve_primes 32
+shape 0 3 4 7
+support 53 offsets 0 1 4/3 7/3 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 234 survivors 0 sieve_primes 32
+shape 0 1 2 8
+support 53 offsets 0 1 2/1 8/1 input 1663449 candidate_slots 16602375453606 active_first 27 four_prime_join 3372 survivors 0 sieve_primes 32
+shape 0 1 3 8
+support 53 offsets 0 1 3/1 8/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 42 survivors 0 sieve_primes 32
+shape 0 1 4 8
+support 53 offsets 0 1 4/1 8/1 input 1663449 candidate_slots 16602375453606 active_first 13 four_prime_join 1158 survivors 0 sieve_primes 32
+shape 0 1 5 8
+support 53 offsets 0 1 5/1 8/1 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 246 survivors 0 sieve_primes 32
+shape 0 1 6 8
+support 53 offsets 0 1 6/1 8/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 7 8
+support 53 offsets 0 1 7/1 8/1 input 1663449 candidate_slots 16602375453606 active_first 16 four_prime_join 1482 survivors 0 sieve_primes 32
+shape 0 2 3 8
+support 53 offsets 0 1 3/2 8/2 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 216 survivors 0 sieve_primes 32
+shape 0 2 5 8
+support 53 offsets 0 1 5/2 8/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 3 4 8
+support 53 offsets 0 1 4/3 8/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 54 survivors 0 sieve_primes 32
+shape 0 3 5 8
+support 53 offsets 0 1 5/3 8/3 input 1663449 candidate_slots 16602375453606 active_first 269 four_prime_join 12309 survivors 0 sieve_primes 32
+shape 0 1 2 9
+support 53 offsets 0 1 2/1 9/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 3 9
+support 53 offsets 0 1 3/1 9/1 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 1380 survivors 0 sieve_primes 32
+shape 0 1 4 9
+support 53 offsets 0 1 4/1 9/1 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 519 survivors 0 sieve_primes 32
+shape 0 1 5 9
+support 53 offsets 0 1 5/1 9/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 27 survivors 0 sieve_primes 32
+shape 0 1 6 9
+support 53 offsets 0 1 6/1 9/1 input 1663449 candidate_slots 16602375453606 active_first 9 four_prime_join 159 survivors 0 sieve_primes 32
+shape 0 1 7 9
+support 53 offsets 0 1 7/1 9/1 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 789 survivors 0 sieve_primes 32
+shape 0 1 8 9
+support 53 offsets 0 1 8/1 9/1 input 1663449 candidate_slots 16602375453606 active_first 26 four_prime_join 1368 survivors 0 sieve_primes 32
+shape 0 2 3 9
+support 53 offsets 0 1 3/2 9/2 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 69 survivors 0 sieve_primes 32
+shape 0 2 4 9
+support 53 offsets 0 1 4/2 9/2 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 111 survivors 0 sieve_primes 32
+shape 0 2 5 9
+support 53 offsets 0 1 5/2 9/2 input 1663449 candidate_slots 16602375453606 active_first 10 four_prime_join 1953 survivors 0 sieve_primes 32
+shape 0 2 6 9
+support 53 offsets 0 1 6/2 9/2 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 96 survivors 0 sieve_primes 32
+shape 0 2 7 9
+support 53 offsets 0 1 7/2 9/2 input 1663449 candidate_slots 16602375453606 active_first 9 four_prime_join 855 survivors 0 sieve_primes 32
+shape 0 3 4 9
+support 53 offsets 0 1 4/3 9/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 120 survivors 0 sieve_primes 32
+shape 0 3 5 9
+support 53 offsets 0 1 5/3 9/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 5 9
+support 53 offsets 0 1 5/4 9/4 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 147 survivors 0 sieve_primes 32
+shape 0 1 2 10
+support 53 offsets 0 1 2/1 10/1 input 1663449 candidate_slots 16602375453606 active_first 12 four_prime_join 1962 survivors 0 sieve_primes 32
+shape 0 1 3 10
+support 53 offsets 0 1 3/1 10/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 4 10
+support 53 offsets 0 1 4/1 10/1 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 303 survivors 0 sieve_primes 32
+shape 0 1 5 10
+support 53 offsets 0 1 5/1 10/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 87 survivors 0 sieve_primes 32
+shape 0 1 6 10
+support 53 offsets 0 1 6/1 10/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 7 10
+support 53 offsets 0 1 7/1 10/1 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 300 survivors 0 sieve_primes 32
+shape 0 1 8 10
+support 53 offsets 0 1 8/1 10/1 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 222 survivors 0 sieve_primes 32
+shape 0 1 9 10
+support 53 offsets 0 1 9/1 10/1 input 1663449 candidate_slots 16602375453606 active_first 40 four_prime_join 2085 survivors 0 sieve_primes 32
+shape 0 2 3 10
+support 53 offsets 0 1 3/2 10/2 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 42 survivors 0 sieve_primes 32
+shape 0 2 5 10
+support 53 offsets 0 1 5/2 10/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 7 10
+support 53 offsets 0 1 7/2 10/2 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 327 survivors 0 sieve_primes 32
+shape 0 3 4 10
+support 53 offsets 0 1 4/3 10/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 3 5 10
+support 53 offsets 0 1 5/3 10/3 input 1663449 candidate_slots 16602375453606 active_first 9 four_prime_join 672 survivors 0 sieve_primes 32
+shape 0 3 6 10
+support 53 offsets 0 1 6/3 10/3 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 216 survivors 0 sieve_primes 32
+shape 0 3 7 10
+support 53 offsets 0 1 7/3 10/3 input 1663449 candidate_slots 16602375453606 active_first 27 four_prime_join 1833 survivors 0 sieve_primes 32
+shape 0 4 5 10
+support 53 offsets 0 1 5/4 10/4 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 9 survivors 0 sieve_primes 32
+shape 0 1 2 11
+support 53 offsets 0 1 2/1 11/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 159 survivors 0 sieve_primes 32
+shape 0 1 3 11
+support 53 offsets 0 1 3/1 11/1 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 174 survivors 0 sieve_primes 32
+shape 0 1 4 11
+support 53 offsets 0 1 4/1 11/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 5 11
+support 53 offsets 0 1 5/1 11/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 96 survivors 0 sieve_primes 32
+shape 0 1 6 11
+support 53 offsets 0 1 6/1 11/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 144 survivors 0 sieve_primes 32
+shape 0 1 7 11
+support 53 offsets 0 1 7/1 11/1 input 1663449 candidate_slots 16602375453606 active_first 25 four_prime_join 1464 survivors 0 sieve_primes 32
+shape 0 1 8 11
+support 53 offsets 0 1 8/1 11/1 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 384 survivors 0 sieve_primes 32
+shape 0 1 9 11
+support 53 offsets 0 1 9/1 11/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 252 survivors 0 sieve_primes 32
+shape 0 1 10 11
+support 53 offsets 0 1 10/1 11/1 input 1663449 candidate_slots 16602375453606 active_first 30 four_prime_join 2778 survivors 0 sieve_primes 32
+shape 0 2 3 11
+support 53 offsets 0 1 3/2 11/2 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 987 survivors 0 sieve_primes 32
+shape 0 2 4 11
+support 53 offsets 0 1 4/2 11/2 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 264 survivors 0 sieve_primes 32
+shape 0 2 5 11
+support 53 offsets 0 1 5/2 11/2 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 504 survivors 0 sieve_primes 32
+shape 0 2 6 11
+support 53 offsets 0 1 6/2 11/2 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 9 survivors 0 sieve_primes 32
+shape 0 2 7 11
+support 53 offsets 0 1 7/2 11/2 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 45 survivors 0 sieve_primes 32
+shape 0 2 8 11
+support 53 offsets 0 1 8/2 11/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 9 11
+support 53 offsets 0 1 9/2 11/2 input 1663449 candidate_slots 16602375453606 active_first 19 four_prime_join 1512 survivors 0 sieve_primes 32
+shape 0 3 4 11
+support 53 offsets 0 1 4/3 11/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 75 survivors 0 sieve_primes 32
+shape 0 3 5 11
+support 53 offsets 0 1 5/3 11/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 183 survivors 0 sieve_primes 32
+shape 0 3 6 11
+support 53 offsets 0 1 6/3 11/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 3 7 11
+support 53 offsets 0 1 7/3 11/3 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 489 survivors 0 sieve_primes 32
+shape 0 3 8 11
+support 53 offsets 0 1 8/3 11/3 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 414 survivors 0 sieve_primes 32
+shape 0 4 5 11
+support 53 offsets 0 1 5/4 11/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 6 11
+support 53 offsets 0 1 6/4 11/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 7 11
+survivor 1/4 1/5 symmetry 2
+survivor 1/4 1/5 symmetry 5
+survivor 1/4 1/5 symmetry 1
+survivor 1/5 1/4 symmetry 2
+survivor 1/5 1/4 symmetry 5
+survivor 1/5 1/4 symmetry 1
+support 53 offsets 0 1 7/4 11/4 input 1663449 candidate_slots 16602375453606 active_first 13 four_prime_join 633 survivors 6 sieve_primes 32
+shape 0 5 6 11
+support 53 offsets 0 1 6/5 11/5 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 48 survivors 0 sieve_primes 32
+shape 0 1 2 12
+support 53 offsets 0 1 2/1 12/1 input 1663449 candidate_slots 16602375453606 active_first 9 four_prime_join 684 survivors 0 sieve_primes 32
+shape 0 1 3 12
+support 53 offsets 0 1 3/1 12/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 720 survivors 0 sieve_primes 32
+shape 0 1 4 12
+support 53 offsets 0 1 4/1 12/1 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 738 survivors 0 sieve_primes 32
+shape 0 1 5 12
+support 53 offsets 0 1 5/1 12/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 6 12
+support 53 offsets 0 1 6/1 12/1 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 543 survivors 0 sieve_primes 32
+shape 0 1 7 12
+support 53 offsets 0 1 7/1 12/1 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 78 survivors 0 sieve_primes 32
+shape 0 1 8 12
+support 53 offsets 0 1 8/1 12/1 input 1663449 candidate_slots 16602375453606 active_first 9 four_prime_join 348 survivors 0 sieve_primes 32
+shape 0 1 9 12
+support 53 offsets 0 1 9/1 12/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 36 survivors 0 sieve_primes 32
+shape 0 1 10 12
+support 53 offsets 0 1 10/1 12/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 15 survivors 0 sieve_primes 32
+shape 0 1 11 12
+support 53 offsets 0 1 11/1 12/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 15 survivors 0 sieve_primes 32
+shape 0 2 3 12
+support 53 offsets 0 1 3/2 12/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 5 12
+support 53 offsets 0 1 5/2 12/2 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 303 survivors 0 sieve_primes 32
+shape 0 2 7 12
+support 53 offsets 0 1 7/2 12/2 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 21 survivors 0 sieve_primes 32
+shape 0 2 9 12
+support 53 offsets 0 1 9/2 12/2 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 30 survivors 0 sieve_primes 32
+shape 0 3 4 12
+support 53 offsets 0 1 4/3 12/3 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 180 survivors 0 sieve_primes 32
+shape 0 3 5 12
+support 53 offsets 0 1 5/3 12/3 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 165 survivors 0 sieve_primes 32
+shape 0 3 7 12
+support 53 offsets 0 1 7/3 12/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 66 survivors 0 sieve_primes 32
+shape 0 3 8 12
+support 53 offsets 0 1 8/3 12/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 5 12
+support 53 offsets 0 1 5/4 12/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 7 12
+support 53 offsets 0 1 7/4 12/4 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 417 survivors 0 sieve_primes 32
+shape 0 5 6 12
+support 53 offsets 0 1 6/5 12/5 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 72 survivors 0 sieve_primes 32
+shape 0 5 7 12
+support 53 offsets 0 1 7/5 12/5 input 1663449 candidate_slots 16602375453606 active_first 39 four_prime_join 2733 survivors 0 sieve_primes 32
+shape 0 1 2 13
+support 53 offsets 0 1 2/1 13/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 39 survivors 0 sieve_primes 32
+shape 0 1 3 13
+support 53 offsets 0 1 3/1 13/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 324 survivors 0 sieve_primes 32
+shape 0 1 4 13
+support 53 offsets 0 1 4/1 13/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 30 survivors 0 sieve_primes 32
+shape 0 1 5 13
+support 53 offsets 0 1 5/1 13/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 111 survivors 0 sieve_primes 32
+shape 0 1 6 13
+support 53 offsets 0 1 6/1 13/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 7 13
+support 53 offsets 0 1 7/1 13/1 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 234 survivors 0 sieve_primes 32
+shape 0 1 8 13
+support 53 offsets 0 1 8/1 13/1 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 369 survivors 0 sieve_primes 32
+shape 0 1 9 13
+support 53 offsets 0 1 9/1 13/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 285 survivors 0 sieve_primes 32
+shape 0 1 10 13
+support 53 offsets 0 1 10/1 13/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 48 survivors 0 sieve_primes 32
+shape 0 1 11 13
+support 53 offsets 0 1 11/1 13/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 12 13
+support 53 offsets 0 1 12/1 13/1 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 159 survivors 0 sieve_primes 32
+shape 0 2 3 13
+support 53 offsets 0 1 3/2 13/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 4 13
+support 53 offsets 0 1 4/2 13/2 input 1663449 candidate_slots 16602375453606 active_first 19 four_prime_join 1956 survivors 0 sieve_primes 32
+shape 0 2 5 13
+support 53 offsets 0 1 5/2 13/2 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 312 survivors 0 sieve_primes 32
+shape 0 2 6 13
+support 53 offsets 0 1 6/2 13/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 7 13
+support 53 offsets 0 1 7/2 13/2 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 330 survivors 0 sieve_primes 32
+shape 0 2 8 13
+support 53 offsets 0 1 8/2 13/2 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 612 survivors 0 sieve_primes 32
+shape 0 2 9 13
+support 53 offsets 0 1 9/2 13/2 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 219 survivors 0 sieve_primes 32
+shape 0 2 10 13
+support 53 offsets 0 1 10/2 13/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 11 13
+survivor 1/8 1/6 symmetry 2
+survivor 1/8 1/6 symmetry 5
+survivor 1/8 1/6 symmetry 1
+survivor 1/6 1/8 symmetry 2
+survivor 1/6 1/8 symmetry 1
+survivor 1/6 1/8 symmetry 5
+support 53 offsets 0 1 11/2 13/2 input 1663449 candidate_slots 16602375453606 active_first 62 four_prime_join 3525 survivors 6 sieve_primes 32
+shape 0 3 4 13
+support 53 offsets 0 1 4/3 13/3 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 240 survivors 0 sieve_primes 32
+shape 0 3 5 13
+support 53 offsets 0 1 5/3 13/3 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 78 survivors 0 sieve_primes 32
+shape 0 3 6 13
+support 53 offsets 0 1 6/3 13/3 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 471 survivors 0 sieve_primes 32
+shape 0 3 7 13
+support 53 offsets 0 1 7/3 13/3 input 1663449 candidate_slots 16602375453606 active_first 12 four_prime_join 498 survivors 0 sieve_primes 32
+shape 0 3 8 13
+support 53 offsets 0 1 8/3 13/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 24 survivors 0 sieve_primes 32
+shape 0 3 9 13
+support 53 offsets 0 1 9/3 13/3 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 366 survivors 0 sieve_primes 32
+shape 0 3 10 13
+support 53 offsets 0 1 10/3 13/3 input 1663449 candidate_slots 16602375453606 active_first 11 four_prime_join 639 survivors 0 sieve_primes 32
+shape 0 4 5 13
+support 53 offsets 0 1 5/4 13/4 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 36 survivors 0 sieve_primes 32
+shape 0 4 6 13
+support 53 offsets 0 1 6/4 13/4 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 15 survivors 0 sieve_primes 32
+shape 0 4 7 13
+support 53 offsets 0 1 7/4 13/4 input 1663449 candidate_slots 16602375453606 active_first 9 four_prime_join 735 survivors 0 sieve_primes 32
+shape 0 4 8 13
+support 53 offsets 0 1 8/4 13/4 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 276 survivors 0 sieve_primes 32
+shape 0 4 9 13
+support 53 offsets 0 1 9/4 13/4 input 1663449 candidate_slots 16602375453606 active_first 16 four_prime_join 1500 survivors 0 sieve_primes 32
+shape 0 5 6 13
+support 53 offsets 0 1 6/5 13/5 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 5 7 13
+support 53 offsets 0 1 7/5 13/5 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 5 8 13
+support 53 offsets 0 1 8/5 13/5 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 6 7 13
+support 53 offsets 0 1 7/6 13/6 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 132 survivors 0 sieve_primes 32
+shape 0 1 2 14
+support 53 offsets 0 1 2/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 84 survivors 0 sieve_primes 32
+shape 0 1 3 14
+support 53 offsets 0 1 3/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 105 survivors 0 sieve_primes 32
+shape 0 1 4 14
+support 53 offsets 0 1 4/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 5 14
+support 53 offsets 0 1 5/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 270 survivors 0 sieve_primes 32
+shape 0 1 6 14
+support 53 offsets 0 1 6/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 7 14
+support 53 offsets 0 1 7/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 555 survivors 0 sieve_primes 32
+shape 0 1 8 14
+support 53 offsets 0 1 8/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 33 survivors 0 sieve_primes 32
+shape 0 1 9 14
+support 53 offsets 0 1 9/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 6 survivors 0 sieve_primes 32
+shape 0 1 10 14
+support 53 offsets 0 1 10/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 11 14
+support 53 offsets 0 1 11/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 36 survivors 0 sieve_primes 32
+shape 0 1 12 14
+support 53 offsets 0 1 12/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 9 four_prime_join 438 survivors 0 sieve_primes 32
+shape 0 1 13 14
+support 53 offsets 0 1 13/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 234 survivors 0 sieve_primes 32
+shape 0 2 3 14
+support 53 offsets 0 1 3/2 14/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 5 14
+support 53 offsets 0 1 5/2 14/2 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 111 survivors 0 sieve_primes 32
+shape 0 2 7 14
+support 53 offsets 0 1 7/2 14/2 input 1663449 candidate_slots 16602375453606 active_first 29 four_prime_join 1083 survivors 0 sieve_primes 32
+shape 0 2 9 14
+support 53 offsets 0 1 9/2 14/2 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 18 survivors 0 sieve_primes 32
+shape 0 2 11 14
+support 53 offsets 0 1 11/2 14/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 3 4 14
+support 53 offsets 0 1 4/3 14/3 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 69 survivors 0 sieve_primes 32
+shape 0 3 5 14
+support 53 offsets 0 1 5/3 14/3 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 192 survivors 0 sieve_primes 32
+shape 0 3 6 14
+support 53 offsets 0 1 6/3 14/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 3 7 14
+support 53 offsets 0 1 7/3 14/3 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 606 survivors 0 sieve_primes 32
+shape 0 3 8 14
+support 53 offsets 0 1 8/3 14/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 3 9 14
+support 53 offsets 0 1 9/3 14/3 input 1663449 candidate_slots 16602375453606 active_first 12 four_prime_join 696 survivors 0 sieve_primes 32
+shape 0 3 10 14
+support 53 offsets 0 1 10/3 14/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 15 survivors 0 sieve_primes 32
+shape 0 3 11 14
+support 53 offsets 0 1 11/3 14/3 input 1663449 candidate_slots 16602375453606 active_first 17 four_prime_join 1590 survivors 0 sieve_primes 32
+shape 0 4 5 14
+support 53 offsets 0 1 5/4 14/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 7 14
+support 53 offsets 0 1 7/4 14/4 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 315 survivors 0 sieve_primes 32
+shape 0 4 9 14
+support 53 offsets 0 1 9/4 14/4 input 1663449 candidate_slots 16602375453606 active_first 10 four_prime_join 582 survivors 0 sieve_primes 32
+shape 0 5 6 14
+support 53 offsets 0 1 6/5 14/5 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 195 survivors 0 sieve_primes 32
+shape 0 5 7 14
+support 53 offsets 0 1 7/5 14/5 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 354 survivors 0 sieve_primes 32
+shape 0 5 8 14
+support 53 offsets 0 1 8/5 14/5 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 639 survivors 0 sieve_primes 32
+shape 0 5 9 14
+support 53 offsets 0 1 9/5 14/5 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 417 survivors 0 sieve_primes 32
+shape 0 6 7 14
+support 53 offsets 0 1 7/6 14/6 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 447 survivors 0 sieve_primes 32
+shape 0 1 2 15
+support 53 offsets 0 1 2/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 3 15
+support 53 offsets 0 1 3/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 9 four_prime_join 375 survivors 0 sieve_primes 32
+shape 0 1 4 15
+support 53 offsets 0 1 4/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 13 four_prime_join 1200 survivors 0 sieve_primes 32
+shape 0 1 5 15
+support 53 offsets 0 1 5/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 192 survivors 0 sieve_primes 32
+shape 0 1 6 15
+support 53 offsets 0 1 6/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 9 survivors 0 sieve_primes 32
+shape 0 1 7 15
+support 53 offsets 0 1 7/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 54 survivors 0 sieve_primes 32
+shape 0 1 8 15
+support 53 offsets 0 1 8/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 9 15
+support 53 offsets 0 1 9/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 108 survivors 0 sieve_primes 32
+shape 0 1 10 15
+support 53 offsets 0 1 10/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 11 15
+support 53 offsets 0 1 11/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 234 survivors 0 sieve_primes 32
+shape 0 1 12 15
+support 53 offsets 0 1 12/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 555 survivors 0 sieve_primes 32
+shape 0 1 13 15
+support 53 offsets 0 1 13/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 768 survivors 0 sieve_primes 32
+shape 0 1 14 15
+support 53 offsets 0 1 14/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 20 four_prime_join 1137 survivors 0 sieve_primes 32
+shape 0 2 3 15
+support 53 offsets 0 1 3/2 15/2 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 105 survivors 0 sieve_primes 32
+shape 0 2 4 15
+support 53 offsets 0 1 4/2 15/2 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 633 survivors 0 sieve_primes 32
+shape 0 2 5 15
+support 53 offsets 0 1 5/2 15/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 6 15
+support 53 offsets 0 1 6/2 15/2 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 378 survivors 0 sieve_primes 32
+shape 0 2 7 15
+support 53 offsets 0 1 7/2 15/2 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 246 survivors 0 sieve_primes 32
+shape 0 2 8 15
+support 53 offsets 0 1 8/2 15/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 9 15
+support 53 offsets 0 1 9/2 15/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 10 15
+support 53 offsets 0 1 10/2 15/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 11 15
+support 53 offsets 0 1 11/2 15/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 12 15
+support 53 offsets 0 1 12/2 15/2 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 135 survivors 0 sieve_primes 32
+shape 0 2 13 15
+support 53 offsets 0 1 13/2 15/2 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 1254 survivors 0 sieve_primes 32
+shape 0 3 4 15
+support 53 offsets 0 1 4/3 15/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 36 survivors 0 sieve_primes 32
+shape 0 3 5 15
+support 53 offsets 0 1 5/3 15/3 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 162 survivors 0 sieve_primes 32
+shape 0 3 7 15
+support 53 offsets 0 1 7/3 15/3 input 1663449 candidate_slots 16602375453606 active_first 31 four_prime_join 1986 survivors 0 sieve_primes 32
+shape 0 3 8 15
+support 53 offsets 0 1 8/3 15/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 834 survivors 0 sieve_primes 32
+shape 0 3 10 15
+support 53 offsets 0 1 10/3 15/3 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 63 survivors 0 sieve_primes 32
+shape 0 3 11 15
+support 53 offsets 0 1 11/3 15/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 96 survivors 0 sieve_primes 32
+shape 0 4 5 15
+support 53 offsets 0 1 5/4 15/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 6 15
+support 53 offsets 0 1 6/4 15/4 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 249 survivors 0 sieve_primes 32
+shape 0 4 7 15
+support 53 offsets 0 1 7/4 15/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 8 15
+support 53 offsets 0 1 8/4 15/4 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 54 survivors 0 sieve_primes 32
+shape 0 4 9 15
+support 53 offsets 0 1 9/4 15/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 10 15
+support 53 offsets 0 1 10/4 15/4 input 1663449 candidate_slots 16602375453606 active_first 10 four_prime_join 285 survivors 0 sieve_primes 32
+shape 0 4 11 15
+support 53 offsets 0 1 11/4 15/4 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 5 6 15
+support 53 offsets 0 1 6/5 15/5 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 12 survivors 0 sieve_primes 32
+shape 0 5 7 15
+support 53 offsets 0 1 7/5 15/5 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 546 survivors 0 sieve_primes 32
+shape 0 5 8 15
+support 53 offsets 0 1 8/5 15/5 input 1663449 candidate_slots 16602375453606 active_first 11 four_prime_join 210 survivors 0 sieve_primes 32
+shape 0 5 9 15
+support 53 offsets 0 1 9/5 15/5 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 399 survivors 0 sieve_primes 32
+shape 0 6 7 15
+support 53 offsets 0 1 7/6 15/6 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 156 survivors 0 sieve_primes 32
+shape 0 6 8 15
+support 53 offsets 0 1 8/6 15/6 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 228 survivors 0 sieve_primes 32
+shape 0 7 8 15
+support 53 offsets 0 1 8/7 15/7 input 1663449 candidate_slots 16602375453606 active_first 26 four_prime_join 1953 survivors 0 sieve_primes 32
+shape 0 1 2 16
+support 53 offsets 0 1 2/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 387 survivors 0 sieve_primes 32
+shape 0 1 3 16
+support 53 offsets 0 1 3/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 54 survivors 0 sieve_primes 32
+shape 0 1 4 16
+support 53 offsets 0 1 4/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 243 survivors 0 sieve_primes 32
+shape 0 1 5 16
+support 53 offsets 0 1 5/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 6 16
+support 53 offsets 0 1 6/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 156 survivors 0 sieve_primes 32
+shape 0 1 7 16
+support 53 offsets 0 1 7/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 8 16
+support 53 offsets 0 1 8/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 24 four_prime_join 2517 survivors 0 sieve_primes 32
+shape 0 1 9 16
+support 53 offsets 0 1 9/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 123 survivors 0 sieve_primes 32
+shape 0 1 10 16
+support 53 offsets 0 1 10/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 534 survivors 0 sieve_primes 32
+shape 0 1 11 16
+support 53 offsets 0 1 11/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 1146 survivors 0 sieve_primes 32
+shape 0 1 12 16
+support 53 offsets 0 1 12/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 111 survivors 0 sieve_primes 32
+shape 0 1 13 16
+support 53 offsets 0 1 13/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 27 survivors 0 sieve_primes 32
+shape 0 1 14 16
+support 53 offsets 0 1 14/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 23 four_prime_join 801 survivors 0 sieve_primes 32
+shape 0 1 15 16
+support 53 offsets 0 1 15/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 62 four_prime_join 6249 survivors 0 sieve_primes 32
+shape 0 2 3 16
+support 53 offsets 0 1 3/2 16/2 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 36 survivors 0 sieve_primes 32
+shape 0 2 5 16
+support 53 offsets 0 1 5/2 16/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 7 16
+support 53 offsets 0 1 7/2 16/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 9 16
+support 53 offsets 0 1 9/2 16/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 11 16
+support 53 offsets 0 1 11/2 16/2 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 390 survivors 0 sieve_primes 32
+shape 0 2 13 16
+support 53 offsets 0 1 13/2 16/2 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 513 survivors 0 sieve_primes 32
+shape 0 3 4 16
+support 53 offsets 0 1 4/3 16/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 51 survivors 0 sieve_primes 32
+shape 0 3 5 16
+support 53 offsets 0 1 5/3 16/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 57 survivors 0 sieve_primes 32
+shape 0 3 6 16
+support 53 offsets 0 1 6/3 16/3 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 381 survivors 0 sieve_primes 32
+shape 0 3 7 16
+support 53 offsets 0 1 7/3 16/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 3 8 16
+support 53 offsets 0 1 8/3 16/3 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 186 survivors 0 sieve_primes 32
+shape 0 3 9 16
+support 53 offsets 0 1 9/3 16/3 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 1953 survivors 0 sieve_primes 32
+shape 0 3 10 16
+support 53 offsets 0 1 10/3 16/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 270 survivors 0 sieve_primes 32
+shape 0 3 11 16
+support 53 offsets 0 1 11/3 16/3 input 1663449 candidate_slots 16602375453606 active_first 9 four_prime_join 1197 survivors 0 sieve_primes 32
+shape 0 3 12 16
+support 53 offsets 0 1 12/3 16/3 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 1131 survivors 0 sieve_primes 32
+shape 0 3 13 16
+support 53 offsets 0 1 13/3 16/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 5 16
+support 53 offsets 0 1 5/4 16/4 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 123 survivors 0 sieve_primes 32
+shape 0 4 7 16
+support 53 offsets 0 1 7/4 16/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 9 16
+support 53 offsets 0 1 9/4 16/4 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 21 survivors 0 sieve_primes 32
+shape 0 4 11 16
+support 53 offsets 0 1 11/4 16/4 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 132 survivors 0 sieve_primes 32
+shape 0 5 6 16
+support 53 offsets 0 1 6/5 16/5 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 618 survivors 0 sieve_primes 32
+shape 0 5 7 16
+support 53 offsets 0 1 7/5 16/5 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 174 survivors 0 sieve_primes 32
+shape 0 5 8 16
+support 53 offsets 0 1 8/5 16/5 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 87 survivors 0 sieve_primes 32
+shape 0 5 9 16
+support 53 offsets 0 1 9/5 16/5 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 5 10 16
+support 53 offsets 0 1 10/5 16/5 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 90 survivors 0 sieve_primes 32
+shape 0 5 11 16
+support 53 offsets 0 1 11/5 16/5 input 1663449 candidate_slots 16602375453606 active_first 105 four_prime_join 8466 survivors 0 sieve_primes 32
+shape 0 6 7 16
+support 53 offsets 0 1 7/6 16/6 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 21 survivors 0 sieve_primes 32
+shape 0 6 9 16
+support 53 offsets 0 1 9/6 16/6 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 279 survivors 0 sieve_primes 32
+shape 0 7 8 16
+support 53 offsets 0 1 8/7 16/7 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 18 survivors 0 sieve_primes 32
+shape 0 7 9 16
+support 53 offsets 0 1 9/7 16/7 input 1663449 candidate_slots 16602375453606 active_first 10 four_prime_join 1191 survivors 0 sieve_primes 32
+shape 0 1 2 17
+support 53 offsets 0 1 2/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 3 17
+support 53 offsets 0 1 3/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 219 survivors 0 sieve_primes 32
+shape 0 1 4 17
+support 53 offsets 0 1 4/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 5 17
+support 53 offsets 0 1 5/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 303 survivors 0 sieve_primes 32
+shape 0 1 6 17
+support 53 offsets 0 1 6/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 15 survivors 0 sieve_primes 32
+shape 0 1 7 17
+support 53 offsets 0 1 7/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 387 survivors 0 sieve_primes 32
+shape 0 1 8 17
+support 53 offsets 0 1 8/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 9 17
+support 53 offsets 0 1 9/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 10 17
+support 53 offsets 0 1 10/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 18 survivors 0 sieve_primes 32
+shape 0 1 11 17
+support 53 offsets 0 1 11/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 840 survivors 0 sieve_primes 32
+shape 0 1 12 17
+support 53 offsets 0 1 12/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 408 survivors 0 sieve_primes 32
+shape 0 1 13 17
+support 53 offsets 0 1 13/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 14 17
+support 53 offsets 0 1 14/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 60 survivors 0 sieve_primes 32
+shape 0 1 15 17
+support 53 offsets 0 1 15/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 225 survivors 0 sieve_primes 32
+shape 0 1 16 17
+support 53 offsets 0 1 16/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 171 survivors 0 sieve_primes 32
+shape 0 2 3 17
+support 53 offsets 0 1 3/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 465 survivors 0 sieve_primes 32
+shape 0 2 4 17
+support 53 offsets 0 1 4/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 5 17
+support 53 offsets 0 1 5/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 6 17
+support 53 offsets 0 1 6/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 13 four_prime_join 1026 survivors 0 sieve_primes 32
+shape 0 2 7 17
+support 53 offsets 0 1 7/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 60 survivors 0 sieve_primes 32
+shape 0 2 8 17
+support 53 offsets 0 1 8/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 9 17
+support 53 offsets 0 1 9/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 603 survivors 0 sieve_primes 32
+shape 0 2 10 17
+support 53 offsets 0 1 10/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 96 survivors 0 sieve_primes 32
+shape 0 2 11 17
+support 53 offsets 0 1 11/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 477 survivors 0 sieve_primes 32
+shape 0 2 12 17
+support 53 offsets 0 1 12/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 2 13 17
+support 53 offsets 0 1 13/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 99 survivors 0 sieve_primes 32
+shape 0 2 14 17
+support 53 offsets 0 1 14/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 513 survivors 0 sieve_primes 32
+shape 0 2 15 17
+support 53 offsets 0 1 15/2 17/2 input 1663449 candidate_slots 16602375453606 active_first 110 four_prime_join 8217 survivors 0 sieve_primes 32
+shape 0 3 4 17
+support 53 offsets 0 1 4/3 17/3 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 738 survivors 0 sieve_primes 32
+shape 0 3 5 17
+support 53 offsets 0 1 5/3 17/3 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 141 survivors 0 sieve_primes 32
+shape 0 3 6 17
+support 53 offsets 0 1 6/3 17/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 3 7 17
+support 53 offsets 0 1 7/3 17/3 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 357 survivors 0 sieve_primes 32
+shape 0 3 8 17
+support 53 offsets 0 1 8/3 17/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 3 9 17
+support 53 offsets 0 1 9/3 17/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 108 survivors 0 sieve_primes 32
+shape 0 3 10 17
+support 53 offsets 0 1 10/3 17/3 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 1962 survivors 0 sieve_primes 32
+shape 0 3 11 17
+support 53 offsets 0 1 11/3 17/3 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 159 survivors 0 sieve_primes 32
+shape 0 3 12 17
+support 53 offsets 0 1 12/3 17/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 33 survivors 0 sieve_primes 32
+shape 0 3 13 17
+support 53 offsets 0 1 13/3 17/3 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 45 survivors 0 sieve_primes 32
+shape 0 3 14 17
+support 53 offsets 0 1 14/3 17/3 input 1663449 candidate_slots 16602375453606 active_first 20 four_prime_join 2370 survivors 0 sieve_primes 32
+shape 0 4 5 17
+support 53 offsets 0 1 5/4 17/4 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 135 survivors 0 sieve_primes 32
+shape 0 4 6 17
+support 53 offsets 0 1 6/4 17/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 7 17
+support 53 offsets 0 1 7/4 17/4 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 36 survivors 0 sieve_primes 32
+shape 0 4 8 17
+support 53 offsets 0 1 8/4 17/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 9 17
+support 53 offsets 0 1 9/4 17/4 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 249 survivors 0 sieve_primes 32
+shape 0 4 10 17
+support 53 offsets 0 1 10/4 17/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 11 17
+support 53 offsets 0 1 11/4 17/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 12 17
+support 53 offsets 0 1 12/4 17/4 input 1663449 candidate_slots 16602375453606 active_first 11 four_prime_join 1416 survivors 0 sieve_primes 32
+shape 0 4 13 17
+support 53 offsets 0 1 13/4 17/4 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 186 survivors 0 sieve_primes 32
+shape 0 5 6 17
+support 53 offsets 0 1 6/5 17/5 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 5 7 17
+support 53 offsets 0 1 7/5 17/5 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 15 survivors 0 sieve_primes 32
+shape 0 5 8 17
+support 53 offsets 0 1 8/5 17/5 input 1663449 candidate_slots 16602375453606 active_first 8 four_prime_join 876 survivors 0 sieve_primes 32
+shape 0 5 9 17
+support 53 offsets 0 1 9/5 17/5 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 5 10 17
+support 53 offsets 0 1 10/5 17/5 input 1663449 candidate_slots 16602375453606 active_first 23 four_prime_join 2547 survivors 0 sieve_primes 32
+shape 0 5 11 17
+support 53 offsets 0 1 11/5 17/5 input 1663449 candidate_slots 16602375453606 active_first 13 four_prime_join 879 survivors 0 sieve_primes 32
+shape 0 5 12 17
+support 53 offsets 0 1 12/5 17/5 input 1663449 candidate_slots 16602375453606 active_first 22 four_prime_join 1242 survivors 0 sieve_primes 32
+shape 0 6 7 17
+support 53 offsets 0 1 7/6 17/6 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 1338 survivors 0 sieve_primes 32
+shape 0 6 8 17
+support 53 offsets 0 1 8/6 17/6 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 582 survivors 0 sieve_primes 32
+shape 0 6 9 17
+support 53 offsets 0 1 9/6 17/6 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 60 survivors 0 sieve_primes 32
+shape 0 6 10 17
+support 53 offsets 0 1 10/6 17/6 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 6 11 17
+support 53 offsets 0 1 11/6 17/6 input 1663449 candidate_slots 16602375453606 active_first 44 four_prime_join 3885 survivors 0 sieve_primes 32
+shape 0 7 8 17
+support 53 offsets 0 1 8/7 17/7 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 129 survivors 0 sieve_primes 32
+shape 0 7 9 17
+support 53 offsets 0 1 9/7 17/7 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 9 survivors 0 sieve_primes 32
+shape 0 7 10 17
+support 53 offsets 0 1 10/7 17/7 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 60 survivors 0 sieve_primes 32
+shape 0 8 9 17
+support 53 offsets 0 1 9/8 17/8 input 1663449 candidate_slots 16602375453606 active_first 20 four_prime_join 1323 survivors 0 sieve_primes 32
+shape 0 1 2 18
+support 53 offsets 0 1 2/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 630 survivors 0 sieve_primes 32
+shape 0 1 3 18
+support 53 offsets 0 1 3/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 123 survivors 0 sieve_primes 32
+shape 0 1 4 18
+support 53 offsets 0 1 4/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 318 survivors 0 sieve_primes 32
+shape 0 1 5 18
+support 53 offsets 0 1 5/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 6 18
+support 53 offsets 0 1 6/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 42 survivors 0 sieve_primes 32
+shape 0 1 7 18
+support 53 offsets 0 1 7/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 8 18
+support 53 offsets 0 1 8/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 14 four_prime_join 960 survivors 0 sieve_primes 32
+shape 0 1 9 18
+support 53 offsets 0 1 9/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 13 four_prime_join 951 survivors 0 sieve_primes 32
+shape 0 1 10 18
+support 53 offsets 0 1 10/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 492 survivors 0 sieve_primes 32
+shape 0 1 11 18
+support 53 offsets 0 1 11/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 510 survivors 0 sieve_primes 32
+shape 0 1 12 18
+support 53 offsets 0 1 12/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 39 survivors 0 sieve_primes 32
+shape 0 1 13 18
+support 53 offsets 0 1 13/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 14 18
+support 53 offsets 0 1 14/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 57 survivors 0 sieve_primes 32
+shape 0 1 15 18
+support 53 offsets 0 1 15/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 1 16 18
+support 53 offsets 0 1 16/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 72 survivors 0 sieve_primes 32
+shape 0 1 17 18
+support 53 offsets 0 1 17/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 21 four_prime_join 990 survivors 0 sieve_primes 32
+shape 0 2 3 18
+support 53 offsets 0 1 3/2 18/2 input 1663449 candidate_slots 16602375453606 active_first 64 four_prime_join 8757 survivors 0 sieve_primes 32
+shape 0 2 5 18
+support 53 offsets 0 1 5/2 18/2 input 1663449 candidate_slots 16602375453606 active_first 10 four_prime_join 438 survivors 0 sieve_primes 32
+shape 0 2 7 18
+support 53 offsets 0 1 7/2 18/2 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 201 survivors 0 sieve_primes 32
+shape 0 2 9 18
+support 53 offsets 0 1 9/2 18/2 input 1663449 candidate_slots 16602375453606 active_first 12 four_prime_join 1125 survivors 0 sieve_primes 32
+shape 0 2 11 18
+support 53 offsets 0 1 11/2 18/2 input 1663449 candidate_slots 16602375453606 active_first 17 four_prime_join 1254 survivors 0 sieve_primes 32
+shape 0 2 13 18
+support 53 offsets 0 1 13/2 18/2 input 1663449 candidate_slots 16602375453606 active_first 27 four_prime_join 696 survivors 0 sieve_primes 32
+shape 0 2 15 18
+support 53 offsets 0 1 15/2 18/2 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 132 survivors 0 sieve_primes 32
+shape 0 3 4 18
+support 53 offsets 0 1 4/3 18/3 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 306 survivors 0 sieve_primes 32
+shape 0 3 5 18
+support 53 offsets 0 1 5/3 18/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 3 7 18
+support 53 offsets 0 1 7/3 18/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 3 8 18
+support 53 offsets 0 1 8/3 18/3 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 186 survivors 0 sieve_primes 32
+shape 0 3 10 18
+support 53 offsets 0 1 10/3 18/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 3 11 18
+support 53 offsets 0 1 11/3 18/3 input 1663449 candidate_slots 16602375453606 active_first 11 four_prime_join 990 survivors 0 sieve_primes 32
+shape 0 3 13 18
+support 53 offsets 0 1 13/3 18/3 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 717 survivors 0 sieve_primes 32
+shape 0 3 14 18
+support 53 offsets 0 1 14/3 18/3 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 5 18
+support 53 offsets 0 1 5/4 18/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 4 7 18
+support 53 offsets 0 1 7/4 18/4 input 1663449 candidate_slots 16602375453606 active_first 10 four_prime_join 525 survivors 0 sieve_primes 32
+shape 0 4 9 18
+support 53 offsets 0 1 9/4 18/4 input 1663449 candidate_slots 16602375453606 active_first 15 four_prime_join 1857 survivors 0 sieve_primes 32
+shape 0 4 11 18
+support 53 offsets 0 1 11/4 18/4 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 1386 survivors 0 sieve_primes 32
+shape 0 4 13 18
+support 53 offsets 0 1 13/4 18/4 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 5 6 18
+support 53 offsets 0 1 6/5 18/5 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+shape 0 5 7 18
+support 53 offsets 0 1 7/5 18/5 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 552 survivors 0 sieve_primes 32
+shape 0 5 8 18
+support 53 offsets 0 1 8/5 18/5 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 135 survivors 0 sieve_primes 32
+shape 0 5 9 18
+support 53 offsets 0 1 9/5 18/5 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 246 survivors 0 sieve_primes 32
+shape 0 5 10 18
+support 53 offsets 0 1 10/5 18/5 input 1663449 candidate_slots 16602375453606 active_first 10 four_prime_join 1044 survivors 0 sieve_primes 32
+shape 0 5 11 18
+support 53 offsets 0 1 11/5 18/5 input 1663449 candidate_slots 16602375453606 active_first 7 four_prime_join 228 survivors 0 sieve_primes 32
+shape 0 5 12 18
+support 53 offsets 0 1 12/5 18/5 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 552 survivors 0 sieve_primes 32
+shape 0 5 13 18
+support 53 offsets 0 1 13/5 18/5 input 1663449 candidate_slots 16602375453606 active_first 10 four_prime_join 513 survivors 0 sieve_primes 32
+shape 0 6 7 18
+support 53 offsets 0 1 7/6 18/6 input 1663449 candidate_slots 16602375453606 active_first 5 four_prime_join 258 survivors 0 sieve_primes 32
+shape 0 6 11 18
+support 53 offsets 0 1 11/6 18/6 input 1663449 candidate_slots 16602375453606 active_first 16 four_prime_join 1215 survivors 0 sieve_primes 32
+shape 0 7 8 18
+support 53 offsets 0 1 8/7 18/7 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 39 survivors 0 sieve_primes 32
+shape 0 7 9 18
+support 53 offsets 0 1 9/7 18/7 input 1663449 candidate_slots 16602375453606 active_first 13 four_prime_join 3699 survivors 0 sieve_primes 32
+shape 0 7 10 18
+support 53 offsets 0 1 10/7 18/7 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 129 survivors 0 sieve_primes 32
+shape 0 7 11 18
+support 53 offsets 0 1 11/7 18/7 input 1663449 candidate_slots 16602375453606 active_first 16 four_prime_join 690 survivors 0 sieve_primes 32
+shape 0 8 9 18
+support 53 offsets 0 1 9/8 18/8 input 1663449 candidate_slots 16602375453606 active_first 15 four_prime_join 519 survivors 0 sieve_primes 32

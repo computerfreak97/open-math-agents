@@ -5,6 +5,7 @@
 #include <gmpxx.h>
 #include <iostream>
 #include <limits>
+#include <numeric>
 #include <sstream>
 #include <string>
 #include <vector>
@@ -63,12 +64,27 @@ bool prime(int p) {
 }
 
 int main(int argc, char **argv) {
-  if (argc != 6) {
-    cerr << "usage: sieve table largest_support_prime n2 n3 denominator\n";
+  bool atlas = argc == 4 && string(argv[3]) == "--atlas";
+  if (argc != 6 && !atlas) {
+    cerr << "usage: sieve table largest_support_prime n2 n3 denominator, or "
+            "--atlas\n";
     return 1;
   }
-  int cutoff = stoi(argv[2]), n2 = stoi(argv[3]), n3 = stoi(argv[4]),
-      den = stoi(argv[5]);
+  int cutoff = stoi(argv[2]);
+  vector<array<int, 3>> shapes;
+  if (atlas) {
+    if (cutoff < 19)
+      return 1;
+    for (int last = 3; last <= 18; ++last)
+      for (int first = 1; first < last; ++first)
+        for (int middle = first + 1; middle < last; ++middle)
+          if (gcd(last, gcd(first, middle)) == 1 &&
+              pair(first, middle) <= pair(last - middle, last - first))
+            shapes.push_back({middle, last, first});
+  } else {
+    shapes.push_back({stoi(argv[3]), stoi(argv[4]), stoi(argv[5])});
+  }
+  auto [n2, n3, den] = shapes.front();
   vector<LocalTest> tests;
   for (int p = max(cutoff + 1, 5); p <= 223; ++p)
     if (prime(p) && den % p != 0)
@@ -116,46 +132,60 @@ int main(int argc, char **argv) {
       next[id] = heads[key];
       heads[key] = id;
     }
-  uint64_t active = 0, joined = 0, survivors = 0;
-  for (size_t i = 0; i < n; ++i) {
-    bool viable = true;
-    for (auto &test : tests)
-      if (test.compatible[test.residues[i]].empty()) {
-        viable = false;
-        break;
+  for (auto shape : shapes) {
+    n2 = shape[0];
+    n3 = shape[1];
+    den = shape[2];
+    if (shape != shapes.front()) {
+      for (auto &test : tests) {
+        LocalTest replacement(test.p, n2, n3, den);
+        test.allowed.swap(replacement.allowed);
+        test.compatible.swap(replacement.compatible);
       }
-    if (!viable)
-      continue;
-    ++active;
-    for (auto a : tests[0].compatible[tests[0].residues[i]])
-      for (auto b : tests[1].compatible[tests[1].residues[i]])
-        for (auto c : tests[2].compatible[tests[2].residues[i]])
-          for (auto d : tests[3].compatible[tests[3].residues[i]])
-            for (Index idx = heads[bucket(a, b, c, d)]; idx >= 0;
-                 idx = next[idx]) {
-              ++joined;
-              size_t j = idx / 6;
-              int v = idx % 6;
-              bool passes = true;
-              for (size_t k = 4; k < tests.size(); ++k) {
-                auto &test = tests[k];
-                if (!test.allowed[test.residues[i]]
-                                 [test.orbit[test.residues[j]][v]]) {
-                  passes = false;
-                  break;
+    }
+    cout << "shape 0 " << den << " " << n2 << " " << n3 << "\n";
+    uint64_t active = 0, joined = 0, survivors = 0;
+    for (size_t i = 0; i < n; ++i) {
+      bool viable = true;
+      for (auto &test : tests)
+        if (test.compatible[test.residues[i]].empty()) {
+          viable = false;
+          break;
+        }
+      if (!viable)
+        continue;
+      ++active;
+      for (auto a : tests[0].compatible[tests[0].residues[i]])
+        for (auto b : tests[1].compatible[tests[1].residues[i]])
+          for (auto c : tests[2].compatible[tests[2].residues[i]])
+            for (auto d : tests[3].compatible[tests[3].residues[i]])
+              for (Index idx = heads[bucket(a, b, c, d)]; idx >= 0;
+                   idx = next[idx]) {
+                ++joined;
+                size_t j = idx / 6;
+                int v = idx % 6;
+                bool passes = true;
+                for (size_t k = 4; k < tests.size(); ++k) {
+                  auto &test = tests[k];
+                  if (!test.allowed[test.residues[i]]
+                                   [test.orbit[test.residues[j]][v]]) {
+                    passes = false;
+                    break;
+                  }
+                }
+                if (passes) {
+                  ++survivors;
+                  cout << "survivor " << values[i].first << "/"
+                       << values[i].second << " " << values[j].first << "/"
+                       << values[j].second << " symmetry " << v << "\n";
                 }
               }
-              if (passes) {
-                ++survivors;
-                cout << "survivor " << values[i].first << "/"
-                     << values[i].second << " " << values[j].first << "/"
-                     << values[j].second << " symmetry " << v << "\n";
-              }
-            }
+    }
+    cout << "support " << cutoff << " offsets 0 1 " << n2 << "/" << den << " "
+         << n3 << "/" << den << " input " << n << " candidate_slots "
+         << 6 * n * n << " active_first " << active << " four_prime_join "
+         << joined << " survivors " << survivors << " sieve_primes "
+         << tests.size() << "\n";
+    cout.flush();
   }
-  cout << "support " << cutoff << " offsets 0 1 " << n2 << "/" << den << " "
-       << n3 << "/" << den << " input " << n << " candidate_slots " << 6 * n * n
-       << " active_first " << active << " four_prime_join " << joined
-       << " survivors " << survivors << " sieve_primes " << tests.size()
-       << "\n";
 }
