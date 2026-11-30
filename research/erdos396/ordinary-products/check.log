@@ -1,0 +1,5 @@
+seed, valuation and Legendre comparisons 11088
+small shell probabilities agree with exact binomial arithmetic
+r 1000 b 476 giant-failure mean 0.94027442 zero probability 0.39034795
+r 10000 b 4903 giant-failure mean 1.01796244 zero probability 0.3613117
+r 100000 b 49628 giant-failure mean 0.99929785 zero probability 0.368136
