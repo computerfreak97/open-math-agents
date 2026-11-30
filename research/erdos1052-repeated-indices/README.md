@@ -348,3 +348,5 @@ For v₂(n)≤1500 in the same family, fourteen divisors of the odd part of v₃
 [Tight paths from ternary cubes](CubicRecipients.md) classifies positive-charge equality and assigns the next nonterminal boundary to the unique physical supplier of five.
 
 [The 811 and 827 collision chains](FiveToThree.md) reduce the five counts in epowell40’s proposed small branch to 877, 953 and 983.
+
+[The two even exponents leave at least 28 after charging](EvenChargedCofactors.md), with matching modular residues from separate FLINT and NTL implementations.
