@@ -13,13 +13,16 @@ def table(m, scale):
     rho = np.array([lo[k*step]*scale//prior.unit for k in range(length)], dtype=np.int64)
     weights = np.array([scale//(j+1) if j>=m else 0 for j in range(length)],dtype=np.int64)
     # Each product is nonnegative; this bound prevents finite-width overflow.
-    assert length*scale**2 < 2**63
-    convolution = np.convolve(rho,weights)[:length]
+    assert scale*sum(map(int,weights)) < 2**63
+    convolution = np.convolve(rho,weights)[:length] - rho[0]*weights
+    # The right endpoint contributes no cell to the integral ending at k/m.
+    for k in (0, m, m+1, 2*m-1, 3*m, length-1):
+        assert int(convolution[k]) == sum(int(rho[k-j])*int(weights[j]) for j in range(m,k))
     return [max(0,scale-int(r)-int(c)//scale) for r,c in zip(rho,convolution)]
 
 
 def main():
-    scale, m, rad = 10**7, 12000, 500
+    scale, m, rad = 10**8, 24000, 2500
     rank = table(rad,scale)
     # Integral in s of 1_(all <=1/2) with a selected atom, plus harmonic upper sum.
     count = [0]*(m//2+1)
