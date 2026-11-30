@@ -6,6 +6,8 @@ There is an explicit unbounded Pell subsequence on that original progression on 
 
 A separate degree-eight polynomial family corresponds to $r=8027/5813$ on CurioSAI's elliptic equation. It gives $\gg X^{1/8}$ endpoints up to $X$ for which the original four rows pay above $C N^{1/4}$. On more than **97.6537%** of the new parameters the same four also pay all primes through $N^{1/8}$, or on more than **94.4694%** all nineteen pass that lower range. The upper and lower guarantees are on one population. The two polynomial families have **no common rational $t$** in the orientations displayed below. The obstruction is over $\mathbb Q_7$.
 
+Mark Andrews #379607 previously put two other quadratic factors under a linear prime ceiling on a particular Pell orbit inside a different four-row family. His #379658 proved the density-one fixed-prime digit transfer, and #380447 already derived the displayed full Stewart cutoff with denominator 53, using the order of the Pell unit and the same permutation of its free digits. #380485 obtained the subsequent stretched-exponential radical range and the entropy estimate for shallow lifts; #380873/#381294 cover moving widths on his orbit. The application here uses those results on the explicit Curio family and keeps the entire primary powers of one prescribed half below its sharper ceiling. [Andrews’s primary project notes](https://lefttosolve.com/api/desk/board?problem=Erdos396.erdos_396&since=379606)
+
 ## Splitting one half at a second square
 
 Write $D=73$, $h=t-c$ with $c=6$ or $-6$. Suppose positive rationals $u\ne v$ and two rational coordinates $X,Y$ of fixed denominators satisfy

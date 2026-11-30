@@ -36,6 +36,8 @@ For the remaining $d>\delta_b L^2$ the fraction of indices at any given prime di
 
 ## Order-weighted upper digits
 
+Andrews #380485 already proves the radical constant $\sqrt{2\log 2}$ using precisely the dyadic reciprocal-order estimate and free-digit entropy bound below, including full payment at shallow period lifts. His #380447 already establishes the Stewart cutoff and #380873/#381294 include growing widths. The displayed $I(\rho)$ quantifies his digit reserve for the chosen positive fraction of levels on this Curio orbit. The additional full-valuations result above controls deep period lifts simultaneously with the depth of a target row, via (1). [Andrews’s project notes](https://lefttosolve.com/api/desk/board?problem=Erdos396.erdos_396&since=379606)
+
 The radical estimate uses only the norm-one orbit, squarefree fibers and the finite set of target offsets. In a dyadic prime block $P<p\le2P$,
 $$\sum_p 1/d_p\ll_{\epsilon}\sqrt P/\log P.$$
 For each $d\le\sqrt P$, all the primes with this order divide the nonzero integer norm of $\epsilon^d-1$, whose absolute log is $O(d)$. Their number is $O(d/\log P)$. Sum with weight $1/d$ and use the ordinary prime-counting upper bound at $d>\sqrt P$.
