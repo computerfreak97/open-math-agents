@@ -26,7 +26,7 @@ Repeating a word t times gives
 
 Use a new input monomial for H^t, with one coordinate for each underlying prime power. It agrees with H^t at all actual tuples. This preserves a fixed polynomial expression as t varies. Applying the word to P/D gives (H P W − V D, D W). At actual tuples the denominators are positive integers.
 
-All coordinates are at most O(R^e) in magnitude. For a nonempty word, H is the product of its edge multipliers, each at least two. Induction on the expanded word gives 0<V/W<H. Thus the outer vertex x at child y≥5 satisfies x>H(y−1). This bounds the product for every word or subword used in the expression. A branching multiplier is at most x+1. Coordinates introduced by powering are factors of the total multiplier. Programs may discard instructions that do not feed the output.
+All coordinates are at most O(R^e) in magnitude. For a nonempty word, H is the product of its edge multipliers, each at least two. Induction on the expanded word gives 0<V/W<H. Thus the outer vertex x at child y≥3 satisfies x>H(y−1). This bounds the product for every word or subword used in the expression. A branching multiplier is at most x+1. Coordinates introduced by powering are factors of the total multiplier. Programs may discard instructions that do not feed the output.
 
 **Reduction at 2.** Freeze the binary coordinates at values from an actual forest and replace all odd-prime coordinates by arbitrary algebraic 2-adic units. Each basic M and each new H^t has positive 2-adic valuation. Every word still has H reducing to zero and V,W reducing to nonzero elements. All forest numerators P and denominators D reduce to nonzero elements. The displayed formulas prove this inductively. In particular, P cannot vanish at such a specialization.
 
