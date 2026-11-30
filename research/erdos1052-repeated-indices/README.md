@@ -1,5 +1,7 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+At binary exponent 1268, seven prime factors of the odd ternary exponent imply a seventh power, exactly 750 threes from the binary seed and 11 and 127 in the ternary forest. [Theorem and the two independent checks](SevenFactorsAt1268.md). [Exact computational replay](seven-factors-at-1268.zip).
+
 The arbitrary-prime bounds from the sizes of the other primary components, the elementary alternative, and the kernel-checked sole-3 transfer for both parities appear in [Divisors from the other primary components](DivisorsFromTheOtherPrimaryComponents.md) and [the all-parity replay](all-parity-and-elementary-divisor-transfers.zip).
 
 ## Five exceptional configurations through 898 terminal threes
