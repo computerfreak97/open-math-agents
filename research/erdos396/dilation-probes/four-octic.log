@@ -1,0 +1,16 @@
+1 copies; four-row lower 0.9765371894169604 nineteen-row lower 0.9446948036256926
+2 copies; four-row lower 0.7927686636972785 nineteen-row lower 0.5115261358578708
+3 copies; four-row lower 0.14666047913766267 nineteen-row lower no positive bound
+row 1 73*s**2 - 9433 signed [Fraction(1, 1), Fraction(2, 3), Fraction(1, 3), Fraction(1, 6)] upper incidence 0.48973866483825357
+row 1 73*s**2 - 8353 signed [Fraction(1, 1), Fraction(1, 3), Fraction(1, 6), Fraction(1, 18)] upper incidence 0.2258736471561793
+row 1 73*s**2 - 5833 signed [Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)] upper incidence 0.0
+row 1 73*s**2 - 4753 signed [Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)] upper incidence 0.0
+row 3 73*s**2 - 1314*s + 5813 signed [Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)] upper incidence 0.2257791073961345
+row 3 73*s**2 - 146*s - 8027 signed [Fraction(1, 1), Fraction(1, 2), Fraction(1, 4), Fraction(1, 6)] upper incidence 0.4002492139745249
+row 3 73*s**2 + 146*s - 8027 signed [Fraction(1, 1), Fraction(0, 1), Fraction(0, 1), Fraction(0, 1)] upper incidence 0.2257791073961345
+row 3 73*s**2 + 1314*s + 5813 signed [Fraction(1, 1), Fraction(1, 2), Fraction(1, 4), Fraction(563, 4500)] upper incidence 0.3763396372863102
+row 3, one prescribed possible exception 0.11679695154711332
+row 1 full; one complete fourth-row quadratic 0.0033033842351251745
+row 1 at most one prescribed; row 3 at most one 0.10474762344296118
+row 1 full 0.22908249163125968
+row 3 at most one 0.3306212705991405
