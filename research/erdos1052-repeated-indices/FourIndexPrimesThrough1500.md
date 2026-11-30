@@ -6,7 +6,7 @@ Let \(n\) be unitary perfect, let \(3\) be its only repeated odd prime, and let 
  a\le1500\quad\Longrightarrow\quad \tau(e)\le31,\quad\omega(e)\le4 .
 \]
 
-At \(a\le10^4\) we obtain \(\tau(e)\le35\). A second certificate gives \(\tau(e)\le119,405,739,1131\) at \(a\le10^{12},10^{50},10^{100},10^{150}\), respectively. All the displayed finite inequalities have two exact arithmetic replays. The complete application in this note is a written deduction. The earlier all-divisor-budget archive verifies the ordinary-forest decomposition, Möbius inversion, the three-terminal minimum, and the restrictions on small index primes in Lean.
+At \(a\le10^4\) we obtain \(\tau(e)\le35\). A second certificate gives \(\tau(e)\le119,405,739,1131\) at \(a\le10^{12},10^{50},10^{100},10^{150}\), respectively. All the displayed finite inequalities have two exact arithmetic replays. The complete application at a≤1500 now also has a standard-axiom Lean proof in the accompanying kernel replay. The other finite cutoffs below have a written deduction and independent computational checks. The earlier all-divisor-budget archive verifies the ordinary-forest decomposition, Möbius inversion, the three-terminal minimum, and the restrictions on small index primes in Lean.
 
 ## The possible small terms
 
