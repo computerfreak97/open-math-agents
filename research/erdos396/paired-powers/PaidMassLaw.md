@@ -44,3 +44,5 @@ The model paid mass has an exact coupling with the ordinary Dickman mass. Start 
 The Dickman upper tail at $z$ has logarithm $-(1+o(1))z\log z$. Shifts of size $h=o(1/\log z)$ change it by a factor $1+o(1)$. Indeed Hildebrand–Tenenbaum Corollary 2.4 compares $\rho(t+h)$ and $\rho(t)$ uniformly for $z\le t\le2z$ at this precision, and the contribution above $2z$ is negligible by the standard Dickman estimate. Our shift satisfies $(z\Delta+L^{-2})\log z=o(1)$ by $L=o(b^{1/3})$. The exceptional probability is negligible even relative to a product of the fixed number of tails when $C_2$ is chosen large enough. This proves the relative moderate-deviation assertion. [Hildebrand–Tenenbaum, Corollary 2.4](https://www.numdam.org/item/JTNB_1993__5_2_411_0.pdf)
 
 [Exact truncated jump-moment replay](paid_mass_check.py) · [Output](paid_mass_check.log)
+
+The [relative macroscopic tail formula](MacroscopicTail.md) supplies the Dickman tail, the finite-power carry correction and the overshoot law up to any fixed total paid log fraction strictly below $1/16$.
