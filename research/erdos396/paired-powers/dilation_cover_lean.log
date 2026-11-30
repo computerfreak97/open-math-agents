@@ -1,0 +1,3 @@
+'WindowDilation.cut_cover' depends on axioms: [propext, Quot.sound]
+'WindowDilation.valuation_cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowDilation.centralBinom_dvd_dyadic_product' depends on axioms: [propext, Classical.choice, Quot.sound]

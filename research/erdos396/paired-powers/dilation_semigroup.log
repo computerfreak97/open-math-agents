@@ -1,0 +1,5 @@
+supply at 1,2,4: (0, 0, 0) demand at both 3 and 5: 1 zero mass, locked, degree coefficients: (Fraction(1, 8), (3,), [])
+supply at 1,2,4: (0, 0, 1) demand at both 3 and 5: 1 zero mass, locked, degree coefficients: (Fraction(1, 8), (3,), [(1, Fraction(2, 3))])
+supply at 1,2,4: (0, 0, 2) demand at both 3 and 5: 1 zero mass, locked, degree coefficients: (Fraction(1, 8), (3,), [(2, Fraction(4, 9))])
+finite multinomial comparisons 70
+valuation cover checks 50400
