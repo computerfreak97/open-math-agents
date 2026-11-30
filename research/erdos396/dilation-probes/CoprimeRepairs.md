@@ -1,0 +1,51 @@
+# Five complete rows after dividing out a common large factor
+
+Write $W_w(n)=\prod_{i=0}^{w-1}(n-i)$, $B(n)=\binom{2n}{n}$ and $J=\{0,3,6,10,15\}$. Fix a width $w\ge19$, integers $b\ge1$ and $s\ge5$, and any incoming $A\ge w$. Take $X$ large with $A=X^{o(1)}$, write $m_j=(A-j)d$ for $0\le j<w$, and put $V=d^w W_w(A)$. For many $X<d\le2X$, at **each** of the $w$ distinct centers $m_j$ there are at least $cX^{\theta_w}$ different output integers $N$ in $[m_j,m_j+X^{1-\epsilon}]$ with the properties below. Here $c,\epsilon>0$ depend on $w,b,s$, and
+$$
+ \theta_{19}=77/400=.1925,\quad
+ \theta_w=1/(4K_w)\quad(w>19),\qquad
+ K_w=\lceil \log_2 w-\log_2\log_2 w+20\rceil.
+$$
+In particular $\theta_w\sim(\log 2)/(4\log w)$ as $w\to\infty$ with height taken first for each width. All the outputs from all the centers may be selected together so that:
+
+1. $V^b\mid B(N)$. In the **remaining quotient** $B(N)/V^b$, the product $\prod_{i\in J}(N-i)$ still divides in full, and every prime $p\le N^{\theta_w}$ pays its full valuation in $W_w(N)$.
+2. $W_w(A)^s\mid N-3$, with cofactor coprime to $W_w(A)$. In addition $\gcd(W_w(N),d)=1$ and $\gcd(W_w(N),V)=W_w(A)$.
+3. The least missing factors $W_w(N)/\gcd(W_w(N), B(N)/V^b)$ are **pairwise coprime** over the entire selection. In fact any prime larger than $X^{\theta_w}$ dividing an earlier window is absent from every later selected window.
+
+The proportions of acceptable $d$ are bounded below by a positive constant on one prescribed class of subpower modulus. The uniform subpower result also gives a polynomial size bound in the input: there is $C_{w,b,s}$ such that a scale $X$ and the outputs can be bounded by a fixed polynomial in $A$ for all sufficiently large $A$. No initial divisibility hypothesis is required, so this includes every seed already paying width $w-1$. There are still $w-5$ positions with larger primes to pay at a single output. The earlier five-row theorem already places the old $W_w(A)^s$ when $w=19$. The common scale factor $d^{wb}$ has size at least $X^{wb}$, is coprime to every new window, and remains in the binomials after all the stated payments. [Five-row quartic proof and prior constructions](../growing-five/README.md) · [Power-neighborhood divisibility](PowerRadius.md)
+
+## Choosing the scale
+
+For concreteness impose $d\equiv1$ modulo the product of $\operatorname{rad}W_w(A)$ and the primes up to $y=\log\log X$, or their least common multiple. This is a subpower modulus. In this class the average of $\sum_{p\mid d}1/p$ is $o(1)$. Primes up to $y$ and primes of the modulus cost zero. At every other prime the divisibility probability is at most $1/p+O(D/X)$; summing $1/p^2$ above $y$ and the endpoint errors $(D/X)\sum_{p\le2X}1/p$ proves the assertion. Thus this sum is $o(1)$ on a relative density-one subset, for instance by keeping it below the square root of its expectation.
+
+Choose $1-\epsilon$ sufficiently close to one as specified below. The [full stretched-product theorem](PowerRadius.md) puts $V^{b+s+1}$ in **every** $B(m_j+h)$, $|h|\le X^{1-\epsilon}$, on a relative lower proportion bounded away from zero even with these changing $A,D$. Intersect with the preceding density-one subset. This supplies the simultaneous reservoir at all sites. We next choose actual consecutive windows inside those intervals.
+
+## Source data and the extra rows at general width
+
+Use the signed triangular quartic in its integer parameter $z$,
+$$
+ t=11+3200z,\qquad x=(t^2-221)/20,\qquad P(z)=(x^2-1)/8.
+$$
+At $z=0$ it takes value 3. The previous source CRT assigns $\nu_p(P(z)-3)=s\nu_p W_w(A)$ at each $p\mid W_w(A)$, on a parameter class of step $S\le W_w(A)^{s+1}$. The same Taylor proof applies when the source product is larger: the width contains nineteen consecutive integers, so every small-derivative valuation bound in that construction still holds. The only primes in $S$ divide the source. On such a prime the assigned valuation exceeds every $\nu_p(j-3)$ for $j\ne3$, $0\le j<w$, since $w!\mid W_w(A)$. Thus
+$$
+ \nu_p W_w(P(z))=s\nu_p W_w(A)+\nu_p(3!\,(w-4)!)\le(s+1)\nu_p W_w(A).
+$$
+All source primes are paid in the enlarged reservoir, including the extra $b$ copies. All primes in the five-row proof at width 19 that divide this enlarged source progression have exactly the same row-3 prescription. The previous exceptional estimates at its other primes use only its size and coprimality. Consequently its relative lower proportion above .00277 for five entire rows and the nineteen-row cutoff $77/400$ remains valid, with $w,s$ fixed, on the same sufficiently long power-short intervals. [Growing-source proof](../growing-five/README.md)
+
+For $w>19$ retain those five complete rows and test the additional $w-19$ rows through $N^{1/(4K_w)}$. We detail an elementary lower-digit estimate. On the relevant parameter dyad $T\asymp z\asymp N^{1/4}$ the physical parameter interval can have length $H\ge T^{1-\eta}$ for any sufficiently small fixed $\eta>0$, while $S=T^{o(1)}$. Every integral fiber $P-i$ is separable: at a complex critical point $t=0$ or $t^2=221$ its value is respectively $(221^2-20^2)/(8\cdot20^2)$ or $-1/8$, both nonintegral. Outside a fixed finite prime set (depending on $w$), all roots of the $w$ fibers are simple and different fibers have disjoint roots. Each has at most four roots. A non-source $p$ dividing an additional row thus has a specified root class mod $p$. Above any fixed sufficiently large lower bound $P_0$, the chance of a repeated prime in these rows through $CT^{1/K_w}$ is $O_w(\sum_{p>P_0}p^{-2}+\pi(CT^{1/K_w})S/H)$. This vanishes after the height limit and $P_0\to\infty$. For each fixed non-source prime, arbitrarily high demands have vanishing tail since a nonzero polynomial has finitely many zeros in $\mathbb Z_p$. Conditional on any fixed low class at which the derivative is nonzero in $\mathbb Q_p$, its polynomial image eventually gives free upper digits up to a finite frozen prefix, by Taylor expansion after refining the class. The finitely many derivative zeros have measure zero. Consequently the supply tends to infinity in probability for each such fixed prime, also if it is a bad reduction prime. When a fixed prime is in the source it has the explicit bound just proved and the reservoir covers it.
+
+For the other primes and a simple hit at an additional row, it suffices to obtain one upper carry. Conditional on a root $z_0\bmod p$, the map $(P(z_0+pv)-P(z_0))/p$ is bijective modulo every power of $p$, by its unit linear derivative and the higher Taylor coefficients divisible by $p$. The available levels through $p^l\le T^{1-2\eta}$ therefore supply $l-1$ free upper digits. The chance of no carry is at most $((p+1)/(2p))^{l-1}$, with relative residue-counting error $O(Sp^l/H)=O(T^{-\eta+o(1)})$ on each root. After multiplication by its $1/p+O(S/H)$ incidence, these errors sum to $o(1)$. On each compact range $\log p/\log T=x>0$, the probability bound tends to $2^{1-\lfloor(1-2\eta)/x\rfloor}$ away from its jump boundaries. As $x\downarrow0$ the exponential tail is summable against $dx/x$, uniformly for sufficiently large $P_0$, by Mertens on reciprocal-index bins (or dyadic bins in $\log_pT$). The small fixed primes and the repeated-prime costs were handled above. Thus as $\eta\downarrow0$ the total added loss is at most
+$$ 4w\int_0^{1/K_w} 2^{1-\lfloor1/x\rfloor}\,{dx\over x}
+ \le {16w\over K_w2^{K_w}}\le {32\over 2^{20}}<.000031 .
+$$
+The first inequality uses $\log(1+1/k)\le1/k$ on the reciprocal intervals, the second $K_w\ge(\log_2 w)/2$. This leaves a fixed strict positive margin from .00277. The earlier nineteen positions are already paid up to the larger original cutoff, and the finitely many row collisions at $p\le w$ were included in the small-base argument. This proves the required local output population. [Finite source and constant checks](quartic-transport.log)
+
+## Many outputs with coprime least repairs
+
+For each center, choose the quartic parameter interval mapping inside $[m_j,m_j+X^{1-\epsilon}]$. Its length is $X^{1/4-\epsilon+o(1)}$ by the derivative of the fixed positive-leading quartic. The magnitude of its parameter is $X^{1/4+o(1)}$. Choose $\epsilon>0$ sufficiently small for the preceding local proof and also with $1/4-\epsilon>\theta_w$. There are $M=X^{1/4-\epsilon+o(1)}$ admissible parameters on the source class, of which a fixed positive proportion have the stated local payments. The $w$ physical neighborhoods are disjoint since their centers differ by at least $d\ge X$.
+
+Discard outputs $N=P(z)$ with a prime of $d$ dividing $W_w(N)$. All these primes exceed $y$, avoid the parameter step $S$ and eventually avoid the finitely many bad reduction primes. The proportion discarded is at most $4w\sum_{p\mid d}(1/p+1/M)=o(1)$. This proves the two gcd statements using the exact source valuations. At $p\nmid V$ dividing out $V^b$ changes no supply. At $p\mid d$ the new window has no demand. At $p\mid W_w(A)$ the supply from $V^{b+s+1}$ leaves at least $(s+1)\nu_p W_w(A)$ after the division. This proves the full five-row and low-prime statements in the quotient.
+
+Finally each selected $W_w(N)$ has at most $O_w(1)$ distinct prime factors above $X^{\theta_w}$, by its size $X^{w+o(1)}$. None of those primes divides $S$ for large $X$, since the source primes are at most $A=X^{o(1)}$. For any such prime, at most $4w(1/p+1/M)=O_w(X^{-\theta_w})$ of the original parameter class gives it in the new window. Make choices greedily, excluding every such prime from all previously selected windows and excluding already selected parameters. Up to $cwX^{\theta_w}$ choices total, the removed fraction is smaller than the strict local margin for sufficiently small $c>0$. This gives $\lfloor cX^{\theta_w}\rfloor$ choices at each center and disjoint remaining prime supports as asserted. A least repair may equal one; in that case its whole output window already divides the quotient.
+
+All estimates used for the existence and count are uniform across sequences $A=X^{o(1)}$. With the displayed strict margins and a slightly smaller $c$ they hold for $A\le X^{\eta_0}$ at all sufficiently large $X$ for some $\eta_0>0$ depending on the fixed data: otherwise choose failing heights with $\eta_0\downarrow0$ to contradict subpower uniformity. This supplies the claimed polynomial scale.
