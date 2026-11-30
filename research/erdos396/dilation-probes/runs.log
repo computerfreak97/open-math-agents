@@ -1,0 +1,20 @@
+Shared-coordinate covariance pairs checked 1176
+H 1 exact top mark b=1,2,3 1/2 1/4 1/8
+H 2 exact top mark b=1,2,3 1/4 1/16 1/64
+H 3 exact top mark b=1,2,3 1/6 1/36 1/216
+H 4 exact top mark b=1,2,3 1/8 1/64 1/512
+H 5 exact top mark b=1,2,3 1/10 1/100 1/1000
+H 6 exact top mark b=1,2,3 1/12 1/144 1/1728
+H 7 exact top mark b=1,2,3 1/14 1/196 1/2744
+b 1 constant relative to exp(gamma) 1/2
+b 2 constant relative to exp(gamma) 27/512
+b 3 constant relative to exp(gamma) 17/13824
+b 4 constant relative to exp(gamma) 11875/1811939328
+b 5 constant relative to exp(gamma) 2187/268435456000
+b 6 constant relative to exp(gamma) 982486799/410390516044136448000
+b 7 constant relative to exp(gamma) 184553/1099718335962021888000
+Compound runs [(2, 12), (3, 9)] () common top-phase measure 1/54
+Compound runs [(4, 20), (6, 15)] (1,) common top-phase measure 1/180
+Compound runs [(6, 12), (18, 8)] (1, 2, 3) common top-phase measure 1/288
+Compound runs [(7, 20)] (2, 4) common top-phase measure 1/140
+Compound runs [(14, 23)] (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14) common top-phase measure 1/644
