@@ -52,6 +52,8 @@ For $r\ge3$ the physical counts of rank-greater-than-$r$ faults at two distinct 
 
 Markov and Chebyshev now prove the two opposite threshold assertions. If $wJ_{r,b}\to\lambda\in(0,\infty)$ the same argument bounds the limiting zero probability between $\max(0,1-\lambda)$ and $1/(1+\lambda)$ using Cantelli. The ratio of consecutive asymptotics in (1) is $(I/r)(1+o(1))$. Therefore $wJ_{k_w,b}\to0$ and $wJ_{k_w-2,b}\to\infty$, proving the two-integer assertion. Stirling and the derivative $\log(r/I)$ of $r\log(r/(eI))$ give the real crossing above. These conclusions use no three-site spectrum law.
 
+[Lean proofs of the general signed rank inversion, the finite prime-size cap, and the cubic minorant](RankInversion.lean) · [Lean axiom report](rank_inversion_lean.log)
+
 [Finite inversion identities, independent simplex quadrature and numerical series](rank_tail_check.py) · [Replay output](rank_tail_check.log)
 
 The two-point threshold persists after requiring **two prescribed rows to pay completely** to any fixed powers. The [complete pair bound](ComplementarySplits.md) gives a positive lower proportion independent of the fixed gap, by choosing its two smoothness thresholds based only on the powers. The unconditioned exceptional probabilities at $k_w$ and $k_w-2$ tend to zero, hence so do the conditional exceptions. One may also impose the whole-window $b$-power test through any moving exponent $u_w$ with $w\int_0^{u_w}f_b(t)dt/t\to0$, by the ordinary union bound. For example $u_w=(1-\epsilon)\log 2/\log w$ works at each fixed $b$ and $\epsilon>0$.

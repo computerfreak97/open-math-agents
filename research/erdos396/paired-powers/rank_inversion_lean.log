@@ -1,0 +1,3 @@
+'WindowRank.rank_power_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowRank.rankWeight_eq_indicator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WindowRank.cubic_minorant' depends on axioms: [propext, Classical.choice, Quot.sound]

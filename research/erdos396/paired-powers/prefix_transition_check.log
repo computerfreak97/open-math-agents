@@ -1,0 +1,11 @@
+b 1 signed cutoff risk 0.3225206651769315 sqrt(b) scaled 0.3225206651769315 inversion ratios [0.29402287, 0.16447821, 0.09044195]
+b 9 signed cutoff risk 0.17673397566087343 sqrt(b) scaled 0.5302019269826203 inversion ratios [0.86499796, 0.7954077, 0.7259896]
+b 100 signed cutoff risk 0.05611314787581266 sqrt(b) scaled 0.5611314787581266 inversion ratios [0.98751626, 0.98039547, 0.97270492]
+b 1000 signed cutoff risk 0.017831576446240272 sqrt(b) scaled 0.5638839584153027 inversion ratios [0.99875015, 0.99803205, 0.99725199]
+b 10000 signed cutoff risk 0.005641590230536328 sqrt(b) scaled 0.5641590230536329 inversion ratios [0.999875, 0.99980313, 0.99972502]
+pattern size 2 (2b) scale constant 0.5000000000000001
+pattern size 3 (2b) scale constant 0.37612638903183754
+pattern size 4 (2b) scale constant 0.25000000000000006
+pattern size 5 (2b) scale constant 0.15045055561273504
+pattern size 6 (2b) scale constant 0.08333333333333333
+pattern size 7 (2b) scale constant 0.042985873032210006
