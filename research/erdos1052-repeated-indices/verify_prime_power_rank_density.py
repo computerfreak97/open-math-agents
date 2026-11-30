@@ -12,8 +12,7 @@ def valuation(n, prime):
     return count
 
 
-def trace(z, residue):
-    binary = Fraction(1)
+def trace(z, residue, binary=Fraction(1)):
     binary_cost = ternary_cost = 0
     for step in range(1, 30):
         binary_shift = binary + 1
@@ -41,6 +40,12 @@ def check():
         result = trace(ternary, residue)
         assert result == expected
         print(ternary, residue, result)
+    for binary, residue, expected in [(Fraction(1, 3), 2, (3, 5, 3)), (Fraction(3), 3, (5, 8, 2))]:
+        result = trace(Fraction(1), residue, binary)
+        assert result == expected
+        print(binary, residue, result)
+    assert Fraction(2) / Fraction(4, 3)**4 == Fraction(81, 128)
+    assert 2**4 * 14**50 < 15**50
     for h in range(1, 128):
         D = 3**h
         a = 1 if h % 2 else (7 if h == 2 else 11)
@@ -60,7 +65,7 @@ def check():
         H = 4 * (N + 1)
         guard = (N + 2) * (3**H + 3) * (2 + 2 * H)
         assert 5**(20 * (N + 1)) >= guard + 2 * H + 5
-    print("All four traces and the numerical inequalities passed.")
+    print("All six traces and the numerical inequalities passed.")
 
 
 if __name__ == "__main__":
