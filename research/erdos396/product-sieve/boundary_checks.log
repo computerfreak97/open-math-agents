@@ -1,0 +1,6 @@
+local character coefficients checked 6632
+exact waiting-time/binomial comparisons 595
+b=500, boundary coefficient=0.4064276, upper correction=0.2503745
+b=2000, boundary coefficient=0.4027886, upper correction=0.2500937
+b=8000, boundary coefficient=0.4008919, upper correction=0.2500234
+b=32000, boundary coefficient=0.3999238, upper correction=0.2500047
