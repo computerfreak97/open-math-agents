@@ -1,5 +1,7 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+Every divisor block transfers a non-target product strictly larger than its source prime. For sole 3, the full all-parity three-unit bound is kernel-checked. At binary exponent 1268 and supply 750, a kernel proof forces a residual terminal in {863,971,1151,2591}. [Divisor transfers](DiscreteDivisorTransfers.md). [Four terminal candidates](FourBinaryLeavesAt750.md). [Lean replay](discrete-divisor-and-four-binary-leaves.zip).
+
 At binary exponent 1268, four prime factors of the odd ternary exponent including 5 imply e=5p³ and a binary supply of 750 or 762. The latter forces 71 in the binary forest. The seventh-power family also forces 31 in the ternary forest. [Statements and computational verification](FourFactorsIncludingFiveAt1268.md). [Finite replay](four-factors-including-five-at-1268.zip).
 
 At binary exponent 1268, seven prime factors of the odd ternary exponent imply a seventh power, exactly 750 threes from the binary seed and 11 and 127 in the ternary forest. [Theorem and the two independent checks](SevenFactorsAt1268.md). [Exact computational replay](seven-factors-at-1268.zip).
