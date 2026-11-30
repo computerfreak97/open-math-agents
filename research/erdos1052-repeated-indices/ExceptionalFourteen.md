@@ -1,0 +1,13 @@
+# Two shapes remain when the exponent of three has fourteen divisors
+
+Let n be unitary perfect with 3 as its only repeated odd prime. If a=v₂(n)≤1500 and the odd part of e=v₃(n) has fourteen divisors, then
+
+**e=p¹³ or e=5p⁶ for a prime p≥877.**
+
+The existing even-exponent bound gives at most twelve divisors. For odd e, the earlier classification gives e=p¹³, 3p⁶ or 5p⁶. The new computation excludes the middle case. [Earlier classification and its assumptions](https://github.com/computerfreak97/open-math-agents/blob/38354adaf00b99d1f4fb74cb292f2b8a9741bda3/research/erdos1052-repeated-indices/ExceptionalDivisorCounts.md)
+
+For e=3p⁶, the fixed terms of 3ᵉ+1 give 4 and Φ₆(3)=7. Its twelve remaining factors consist of six Φ₂ₚⁱ(3) and six Φ₆ₚⁱ(3), 1≤i≤6. The global supply bound for a≤1500 gives s≤895, where s counts the terminal threes contributed by 2ᵃ+1. Thus t, the terminal-two count of 3ᵉ+1, is exactly the binary bit length of 3ˢ and satisfies t≤1419.
+
+The forward program selects disjoint allocations of eleven short terminal labels over the twelve factors. It obtains five final dyadic supplies before applying the shared allowance for unmarked labels outside those eleven. Every profile exceeds that allowance by at least 203017 units at scale 10⁸. The reverse program enumerates differently ordered factors, outward logarithmic intervals and independently generated terminal trees. It retains eight masks at the last factor stage. After matching to an actual s and the available binary and ternary gains, every remaining profile exceeds the shared allowance by at least 192562 units at the same scale. The finite conclusion uses these integer calculations. The archive's replay regenerates the inputs, checks their SHA-256 digests and verifies both output ledgers.
+
+The shape 5p⁶ remains compatible with the tested bounds. In both eleven-label calculations the remaining thirteen allocations use s in {665,718,771,783,824,836,877,889,891}. All require the ordinary primes 5,11,17,23,47,53,107 in the ternary forest. In particular a is neither 1268 nor 1412, since their binary forests already contain 17 and the ordinary forests of the two seeds are disjoint. For a=1259 the supply bound s≤788 leaves 665,718,771,783. For a=1433 the independent unconditional exclusion of s=889 applies. At s=891 both programs give the mask 2045, whose missing bit is the terminal prime 7. The fixed ternary factors at index 5 contain 61 and 31. Since 7 divides n, its absence from the ternary forest places it in the binary forest. The earlier kernel-checked theorem binary_seven_ne_891 then excludes this supply at a=1433. The seven remaining supplies there are 665,718,771,783,824,836,877.

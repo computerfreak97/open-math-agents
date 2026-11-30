@@ -316,3 +316,11 @@ With a varying sole repeated odd prime p, the [uniform divisor-count estimate](U
 [Six Farey units per divisor](SixFareyUnitsPerDivisor.md) gives the kernel-checked unrestricted bounds 19s+6τ(m)≤12t+100 and 306τ(m)≤s+5712 for even ternary exponent. The separate [two-program finite theorem](TwelveEvenAndSevenAt1268.md) gives τ(m)≤12 through binary exponent 1500 and τ(m)≤7 at 1268. Both complete replay archives are included.
 
 The [all-parity divisor theorem](AllParityDivisorBound.md) gives 38s+9τ(m)≤24t+252 and 459τ(m)≤2s+14076 with no binary exponent restriction. The separate [classification above twelve](ExceptionalDivisorCounts.md) excludes τ(m)=15 throughout a≤1500, classifies fourteen, and excludes four distinct index primes including five at a=1412. The [rank-thirteen Lean proof](rank-thirteen-supply-789.zip) now establishes s≥789 for Ω(e)≥13 at every odd e, hence Ω(e)≤12 at a=1259. The 34-class cover uses the earlier s≥771 theorem for 22 classes and complete finite proofs on the remaining twelve. Both applications have standard-axiom logs.
+
+## A collective abundance bound for all exponents
+
+For a unitary-perfect n whose only repeated odd prime is 3, let m be the odd part of v₃(n), and let s count terminal threes from the binary seed. Without bounds on a or e, the five coefficients (2300,4500,5500,5950,7293) of τ(m) give upper bounds s+(103018,202521,247750,268103,473795), respectively. The 955-module source archive includes all finite dyadic comparisons, a common budget on the union of unmarked forests and the final standard-axiom theorem. [Argument](CollectiveDivisorDeficits.md) · [Lean replay](collective-variable-divisor-deficits-replay.zip)
+
+## Two exponent shapes with fourteen divisors
+
+For v₂(n)≤1500 in the same family, fourteen divisors of the odd part of v₃(n) require v₃(n)=p¹³ or 5p⁶ with p≥877 prime. Two exact finite allocations exclude 3p⁶. In the 5p⁶ case seven ternary labels are compulsory. This also excludes a=1268 and 1412, and makes the existing binary-seven obstruction applicable at a=1433, s=891. The archive reproduces these finite allocations in two orders with independently generated rational enclosures. [Argument and remaining supplies](ExceptionalFourteen.md) · [Integer computation](exceptional-fourteen-shapes-replay.zip)
