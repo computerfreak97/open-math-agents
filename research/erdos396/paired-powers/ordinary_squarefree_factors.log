@@ -1,0 +1,8 @@
+factors 2 long fraction 1/2 cutoff 199/1000 limiting reserve 0.0010540954763233776
+factors 3 long fraction 1/3 cutoff 113/500 limiting reserve 0.006102309280590456
+factors 4 long fraction 1/4 cutoff 243/1000 limiting reserve 0.010811771455931297
+factors 5 long fraction 251/1000 cutoff 1/4 limiting reserve 0.02608731714960427
+factors 6 long fraction 127/500 cutoff 253/1000 limiting reserve 0.00726921170905589
+factors 7 long fraction 51/200 cutoff 127/500 limiting reserve 0.004393060854166912
+factors 12 long fraction 51/200 cutoff 509/2000 limiting reserve 0.00518232536343578
+modular bilinear and isolated second-level identities 10800
