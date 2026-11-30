@@ -1,0 +1,12 @@
+z class 23 prefix miss weights ['8', '5', '7/2', '2'] two high miss fractions ['0', '0'] baseline 0.11220016011829224
+z class 3415 prefix miss weights ['8', '8/3', '4/3', '17/18'] two high miss fractions ['0', '1'] baseline 0.477818688495675
+Andrews class 19 prefix weights ['4', '3', '2', '3/2'] upper (Fraction(0, 1), Fraction(0, 1)) baseline 0.22265822559514828
+Andrews class 365 prefix weights ['4', '1', '1/2', '1/2'] upper (Fraction(1, 1), Fraction(0, 1)) baseline 0.5498542228667274
+Andrews class 19 lower 1/4 upper 181/500 margin 0.0030284935807351233
+Andrews class 19 lower 251/1000 upper 73/200 margin 0.023859127531238065
+class 23 low 1/4 high 1473/4000 all nineteen 0 margin 0.001174740257774697
+class 23 low 501/2000 high 37/100 all nineteen 9/100 margin 0.01173134743753421
+class 23 low 1/4 high 3/8 all nineteen 3/20 margin 0.011746482166018896
+class 3415 low 1/4 high 1/2 all nineteen 1/5 margin 0.09830035567874615
+class 3415 low 1/4 high 9/20 all nineteen 23/200 margin 0.012066157652877914
+class 3415 low 1/4 high 47/100 all nineteen 33/200 margin 0.06510784826481394
