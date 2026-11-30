@@ -2,16 +2,19 @@
 
 from array import array
 from fractions import Fraction
+from math import comb
 
 
-def density_bounds(mesh, depth):
+def density_bounds(mesh, depth, dilation=1, power=1):
     """Enclose the stick-breaking survival probability by its delay equation."""
     unit = 10**16
     denomin = 2**depth
     low = array('Q', [unit])
     high = array('Q', [unit])
-    delays = [(mesh // (j+1), -(-mesh // (j+1)), 2**(depth-j))
-              for j in range(1,depth+1)]
+    argument = mesh*dilation
+    delays = [(argument // (j+1), -(-argument // (j+1)),
+               2**(depth-j)*comb(j-1,power-1))
+              for j in range(power,depth+1) if argument//(j+1) < mesh]
     for index in range(mesh):
         upper_loss = 0
         lower_loss = 0
@@ -24,7 +27,11 @@ def density_bounds(mesh, depth):
         lower_step = lower_loss // (denomin * (index+1))
         low.append(max(0, low[-1]-upper_step))
         high.append(high[-1]-lower_step)
-    tail = Fraction(depth+3, 2**depth)
+    if power == 1:
+        tail = Fraction(depth+3, dilation*2**depth)
+    else:
+        assert depth >= 4*power+5
+        tail = Fraction(4*(depth+2)*comb(depth,power-1), dilation*2**(depth+1))
     return Fraction(low[-1], unit)-tail, Fraction(high[-1], unit)
 
 
