@@ -4,7 +4,7 @@ For e=1132 or 1172, consider any ordinary-prime path from 3ᵉ to q. Let J be th
 
 **J+2j+28≤e.**
 
-The path may belong to any integer forest satisfying the divisor-chain condition. The conclusion needs no unitary-perfect assumption. It also applies to the tail from the same first ordinary prime at any odd multiple of this source exponent, by reattaching the tail at the smaller seed. The consequent bound in that case uses the smaller exponent on its right. [Integer products, independent coverage and replay](charged-cofactor-27-1132-1172.zip) · [Cofactor reduction and earlier compositeness certificates in Lean](1052-charged-cofactor-window.zip) · [Root reattachment theorem](ChargedRankAndTwelve.md)
+The path may belong to any integer forest satisfying the divisor-chain condition. The conclusion needs no unitary-perfect assumption. At any odd multiple of this source exponent, it also applies to a tail whose first ordinary prime divides the smaller seed. Reattach that tail at this prime. The consequent bound in that case uses the smaller exponent on its right. [Integer products, independent coverage and replay](charged-cofactor-27-1132-1172.zip) · [Cofactor reduction and earlier compositeness certificates in Lean](1052-charged-cofactor-window.zip) · [Root reattachment theorem](ChargedRankAndTwelve.md)
 
 Write h=e−J−2j and N=j+h. The standard-axiom cofactor_multiplier_window theorem refines the earlier joint integer test. If pᵉ+1=FC for a known positive divisor F with Fpᴺ≤pᵉ+1, the first ordinary prime r exceeds F. Indeed Mr=pᵉ+1 and M<pᴺ. It follows that F divides M and hence Fu divides the same endpoint integer H=pᴺ+k. Here u is the even multiplier in q+1=upʲ. The same witness satisfies pʰ<uk, k(upʲ−2)<2pᴺ and
 

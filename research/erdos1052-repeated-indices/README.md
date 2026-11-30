@@ -350,3 +350,5 @@ For v₂(n)≤1500 in the same family, fourteen divisors of the odd part of v₃
 [The 811 and 827 collision chains](FiveToThree.md) reduce the five counts in epowell40’s proposed small branch to 877, 953 and 983.
 
 [The two even exponents leave at least 28 after charging](EvenChargedCofactors.md), with matching modular residues from separate FLINT and NTL implementations.
+
+[Six odd exponents leave at least 25 on a charged path](SixOddChargedCofactors.md), with independent arithmetic and coverage checks.
