@@ -1,0 +1,6 @@
+Greedy-weight identity: actual subsets 4096 distinct selected sets 51
+Exact Haar grid regressions 30
+Quotient multiplier sets (1, 2) (1,) cutoff 161/2000 strict normalized margin exceeds 0.000373191
+Quotient multiplier sets (1, 2) (1, 3) cutoff 3/500 strict normalized margin exceeds 0.000220410
+Quotient multiplier sets (1, 2, 4) (1,) cutoff 3/250 strict normalized margin exceeds 0.001609282
+Quotient multiplier sets (1,) (1,) cutoff 589/4000 strict normalized margin exceeds 0.000173483
