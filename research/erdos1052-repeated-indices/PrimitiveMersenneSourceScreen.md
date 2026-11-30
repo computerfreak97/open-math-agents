@@ -1,0 +1,13 @@
+# Clean halving chains for ternary prime-power sources
+
+Let r be a prime greater than 3 dividing 3^e+1. Follow successive ordinary primes x,y with x+1=2y, ending at an ordinary prime z=2^A−1. The results below concern the existence of this entire path, including a path of length zero. They apply independently of unitary perfection. A factor r at e=p^h is primitive here if it does not divide 3^(p^(h−1))+1.
+
+* For every prime p≥5 with p≡3 mod 4 and lcm(2,ord_p(2))=p−1, no such prime r exists at e=p. In particular, the prime exponents 983, 1063 and 5351 have no such root. For every positive even h, primitive roots at e=983^h and 5351^h also have no such path.
+* Assume the GIMPS Mersenne-prime index list is complete for A<84,267,107. For every prime 5<p<84,267,107 with lcm(2,ord_p(2))=p−1, no such prime r exists at e=p.
+* Under the same completeness assumption, take a prime p≥5 and h≥2, with lcm(2,ord_(p^h)(2))=φ(p^h). If φ(p^h)+1<84,267,107, no primitive root at e=p^h has this path.
+
+The infinite p≡3 mod 4 assertion uses the equality A=p from the primitive-order theorem. At any Mersenne terminal of that class, the second predecessor has the factor 5 and the first predecessor cannot divide 3^e+1 at any e. At the terminal itself, the p-th roots of unity modulo 2^p−1 are the powers of 2. None equals −3 for p≥5. For p≡1 mod 4 the finite screen leaves eight Mersenne indices after the low-index table and order tests. Short predecessor factors and small gcds at the first predecessor close these eight cases.
+
+At higher prime-power indices the forced equality A=φ(p^h)+1 leaves just A=4423, p=67 and h=2 among the published Mersenne entries below the cutoff. The signed first-predecessor argument forces r=2^4423−1. A direct residue excludes it from 3^4489+1. The arithmetic tables, modular tests, infinite statements and deductions from the explicit GIMPS premise were checked by Lean 4.33.1 with the standard axioms. GIMPS supplies the exhaustive Mersenne-index input. [GIMPS verification status](https://www.mersenne.org/report_milestones/) · [published index list](https://www.mersenne.org/primes/).
+
+The archive includes the local imported sources, topologically ordered replay instructions and axiom logs. Main entry points are Temp1052GimpsPrimeSources.no_prime_root_gimps, Temp1052GimpsPrimePowers.no_primitive_prime_power_gimps and Temp1052ConcretePrimitiveTerminal in namespace Erdos1052.ConcreteForest.CrossSupply. Prior components, the six small signed periods and the predecessor-factor provenance appear in SixHalvingProgressions.md, PrimitiveTernaryTerminal.md and EvenMersenneIndexFrontier.md. [Lean packet](1052-primitive-mersenne-source-screen.zip)
