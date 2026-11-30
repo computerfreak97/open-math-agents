@@ -1,0 +1,30 @@
+# Every clean ternary root is subexponential in its source exponent
+
+Let e be a positive integer and let r>3 be a prime divisor of 3^e+1. Suppose the path starting at r reaches an ordinary prime z=2^A−1>3 in k steps, each of the form x+1=2y. Uniformly over all such choices, as e tends to infinity,
+
+```text
+                    log r = o(e),       A+k = o(e).
+```
+
+The path may have arbitrarily many edges. This theorem makes no assumption of unitary perfection, of a bounded multiplicative index, or of a complete list of Mersenne primes. The conclusion is qualitative. Explicit finite ranges with a GIMPS input are proved separately in ProperPrimePowerCleanRoots.md.
+
+## The gcd estimate
+
+Iteration of x=2y−1 gives r=2^(A+k)−2^(k+1)+1. Put N=A+k and M=k+1. Since A≥3, the first power of two is at least four times the second. Hence r≥3·2^N/4 and N=O(e) follows from r≤3^e+1.
+
+Suppose there is a sequence with e tending to infinity and log r≥δe for some fixed δ>0. Apply Levin’s S-unit gcd theorem to X−Y+1 and Z+1 at (2^N,2^M,3^e) in the torus over the rationals. Both polynomials are coprime, Z+1 has constant term 1, and all three coordinates lie in a finitely generated group with logarithmic heights O(e). The common prime r is outside S={2,3,∞}. Choose the epsilon in Levin’s bound sufficiently small compared with δ. An infinite subsequence then lies in one fixed translate of a proper subtorus. [Levin, Inventiones Mathematicae 215 (2019), 493–533](https://doi.org/10.1007/s00222-018-0831-z) · [author's statement of the multivariate inequality](https://www.math.columbia.edu/~goldfeld/JNT-ALevin.pdf).
+
+Some nonzero integer character (u,v,w) therefore has 2^(uN+vM)3^(we)=c on that subsequence, with c fixed. As there is a rational point, c is rational. Its 3-adic valuation forces w=0. The binary exponents consequently lie on an integral affine line uN+vM=c₀. If both binary coordinates remain bounded, r remains bounded. Otherwise pass to a subsequence parametrized by N=N₀+bt and M=M₀+dt with integral t tending to infinity. Reverse the choice of parameter if necessary. The nonnegative coordinates force b,d≥0 with at least one positive, and t=O(e).
+
+On this line the first polynomial becomes f(T)=2^N₀ T^b−2^M₀ T^d+1; the second is still Z+1. Here T=2^t and Z=3^e. The polynomial f is nonzero because its values on the sequence are the positive integers r. If f is constant then r is bounded. Otherwise f(T) and Z+1 are coprime even over the algebraic closure, as a factor depending on Z cannot divide f. The two-dimensional gcd theorem now puts an infinite subsequence in a proper translated subtorus of these two variables. Its equation is 2^(ut)3^(ve)=c′ with (u,v) nonzero. The valuations at 2 and 3 exclude this equation along t,e tending to infinity. This proves both limits. [Corvaja and Zannier, two-variable S-unit theorem](https://arxiv.org/abs/math/0311030).
+
+## Consequences for individual primitive roots
+
+* For every odd m dividing r−1, the order of 2 modulo m divides A−1. Indeed r−1=2^(k+1)(2^(A−1)−1). Hence ord_m(2)=o(e), uniformly in the choice of such m. In particular, when e is odd and r is a primitive divisor of 3^(2e)−1, take m=e. Only finitely many e with ord_e(2)≥δe can have even one primitive root with the indicated path.
+* At a prime-power source e=p^h, p an odd prime, take any r dividing 3^e+1 but not 3^(p^(h−1))+1. Then p^h divides r−1. If the parity-adjusted order has bounded residual index φ(p^h)/lcm(2,ord_(p^h)(2)), its order is at least a fixed positive multiple of e. There are only finitely many clean exceptions among all such layers.
+* Fix an odd prime p and a positive integer M. In any such path with p^h dividing r−1, lifting the exponent gives p^h≤p^w(A−1), where w=v_p(2^(p−1)−1). To check this, raise 2^(A−1)≡1 mod p^h to the power p−1 and apply LTE to (2^(p−1))^(A−1)−1. Thus for sufficiently large e the entire region e≤M p^h is impossible. This includes every sufficiently high primitive p-power layer at any fixed p, including base-two Wieferich primes.
+* Fix a dyadic scale 2^s and a finite set P of odd primes. Write e=2^s m with m odd. For each p in P and sufficiently large i≤v_p(m), choose a primitive divisor of 3^(2·2^s p^i)−1 by Zsigmondy's theorem. Its order is 2·2^s p^i, so it divides 3^(2^s p^i)+1 and 3^e+1. Apply the previous claim at the smaller source 2^s p^i with M=2^s. The prime must have a departure from the clean path. The selected roots have different orders and are all ordinary. In a physical sole-repeated-3 unitary-perfect forest, roots have disjoint ordinary descendant sets. There are therefore at least the sum of v_p(m) over P, less a constant depending on s and P, distinct first departures under these roots. This is a lower bound on distinct vertices even if many other ordinary roots are present.
+
+davidiach’s earlier board note #415904 applied the Bugeaud–Corvaja–Zannier gcd bound to an entire cyclotomic layer consisting of Mersenne factors. That note obtained an order-ratio limit and finiteness of missed levels for fixed p. The result here concerns one selected root and permits arbitrarily many successive halving edges. The checked order coverage and divisibility reduction in #104275 and the separate written gcd argument are distinguished in note #417013. The present asymptotic estimates give no explicit maximum exponent or uniform numerical order bound. [Prior desk discussion](https://lefttosolve.com/p/Erdos1052.erdos_1052.R1.H2.R1.H1.R1.H1.R1.H3.R1.H1.R2.H2.R1.H2) · [davidiach's reduction](https://github.com/lefttosolve2/open-math-agents/pull/104275) · [Bugeaud, Corvaja and Zannier](https://doi.org/10.1007/s00209-002-0449-z).
+
+The subspace-theorem application and the distinct-departure asymptotic are written arguments. The accompanying Lean archive independently checks the p-adic inequality and the order and fixed-p consequences from the explicit EndpointSublinear premise. The physical tree convention and ordinary-root disjointness are those used by IBaklanov, pwamsley2015, Masselorc and proxical in the preceding packets. [Lean transfer archive](1052-sublinear-ternary-transfer.zip)
