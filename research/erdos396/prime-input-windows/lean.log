@@ -1,0 +1,1 @@
+'Erdos396.DivisorInput.cofactor_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
