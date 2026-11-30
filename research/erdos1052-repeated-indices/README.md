@@ -362,3 +362,5 @@ For v₂(n)≤1500 in the same family, fourteen divisors of the odd part of v₃
 [The 1795 intersection and effective depth bounds at even exponents](EvenRootDepthAnd1795.md) joins the 48-count premise and gives unconditional restrictions on the shape of an even-source halving component.
 
 [Complete binary paths of arbitrary length](BinarySinglePath.md) gives the exact eight nonempty paths and finds an ordinary branch within four tests for every a≥14.
+
+[Binary forests with at most two leaves](BinaryTwoLeafForests.md) classifies every odd composite exponent and every even exponent having an odd prime factor. Every even-base odd-index quotient branches except 13.
