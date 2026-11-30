@@ -27,3 +27,5 @@ For odd m≡2 mod 3 the small exceptions and the finite 1/4 test already handle 
 Here the precision available is m itself. On an interval of length L whose least m is at least L/2, take J=⌊log₃L−4 log₃(2+log₃L)⌋−C with an absolute C. The binary digit cost O((J+2)^2 3^J) and archimedean size loss are then small enough at every m in that interval. The number of possible single paths is O(L^(1−log₃(58/57)) (log(2L))^C′) for an absolute C′. Since log₃(58/57)>1/64, this is O(L^(63/64)). Any interval starting below half its length can be bounded by a dyadic decomposition of a prefix ending at O(L); the power estimates sum geometrically. This proves the third result without information on the distribution of primes.
 
 The density and first-escape estimates are written proofs. The [Lean archive](binary-three-index-census.zip) includes the exact finite mass inequalities and the census.
+
+The [mixed cyclotomic extension](MixedCyclotomicRankDensity.md) applies the payment estimate to individual Φ_(Nq)(2) for every fixed N≥2 and a varying new prime q.
