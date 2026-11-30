@@ -1,0 +1,4 @@
+'NineteenSlots.checkedBoundary' does not depend on any axioms
+'NineteenSlots.largeStepSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NineteenSlots.nineGeometricSpan' depends on axioms: [propext, Classical.choice, Quot.sound]
+'NineteenSlots.traceRatio' depends on axioms: [propext, Classical.choice, Quot.sound]
