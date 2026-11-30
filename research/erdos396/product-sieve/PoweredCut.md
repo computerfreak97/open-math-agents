@@ -47,7 +47,7 @@ For the incoming primes use the [sieved cofactor-mark proof](SparseCharacters.md
 
 ## Which extra exterior row can be smoothed while fixing the seed?
 
-For $c=70020105129170771310930252$, $j=18$, there is a binomial preserving the exact prime valuations in all eighteen old rows, every old Kummer carry, and the preceding conclusions. In addition **all primary divisors of $N-12$ are smaller than $N^\epsilon$** for any prescribed $\epsilon>0$. Use
+The [earlier seed note](../seed-preserving-propagation/README.md) already isolated offset 12 for pure-power coefficient alignment of arbitrarily large index. The stronger result below rules out every factorization at the other seventeen sites, for every degree and coefficient. For $c=70020105129170771310930252$, $j=18$, there is a binomial preserving the exact prime valuations in all eighteen old rows, every old Kummer carry, and the preceding conclusions. In addition **all primary divisors of $N-12$ are smaller than $N^\epsilon$** for any prescribed $\epsilon>0$. Use
 $$N=18+6Z^D,\qquad N-12=6(Z^D+1).$$
 **For every positive rational $A$, every positive integer $D$, and every binomial $N=18+AZ^D$ having even one rational input specialization that preserves the old row valuations, all seventeen polynomials $AZ^D+18-i$ for $i\ne12,18$ are irreducible over $\mathbb Q$.** Consequently the extra site 12 is the only one that can admit lower-degree smoothness factors anywhere in this exact-seed monomial model.
 

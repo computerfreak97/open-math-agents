@@ -1,0 +1,8 @@
+upward d 1 excluded exponents/old primes: [(2, 5), (3, 7), (5, 11), (7, 29), (11, 23), (13, 79), (17, 137), (19, 191), (23, 47), (29, 230203)]
+upward d 17 excluded exponents/old primes: [(2, 3), (3, 19), (5, 11), (7, 29), (11, 89), (13, 79), (17, 137), (19, 191), (23, 47)]
+downward d=6 excluded odd exponents/old primes: [(3, 7), (5, 11), (7, 29), (11, 23), (13, 79), (17, 137), (19, 191), (23, 47), (29, 230203)]
+least upward degree, coefficient exponent: 899 465
+least downward degree: 31
+CRT input period bits: 10040 base bits: 10037
+base SHA-256: 07fe14cc0de1411d203fa3f4551fd175a3c82ccac5249781c0f3c29f4002868c
+period SHA-256: 352b94e24a2b74d7de1b0b63e192307632398522b92807b7c49e8ff6e3125900

@@ -1,0 +1,4 @@
+local alternatives over both directions: 20056
+old rows C -1*d: rigid through 18, eligible distances [2, 3, 5, 7, 11, 13] [1, 17]
+old rows C +1*d: rigid through 18, eligible distances [2, 3, 5, 7, 11, 13, 17] [6]
+upward local residues (mod 289,8,9): 68 5 4
