@@ -332,3 +332,5 @@ For a unitary-perfect n whose only repeated odd prime is 3, let m be the odd par
 ## Two exponent shapes with fourteen divisors
 
 For v₂(n)≤1500 in the same family, fourteen divisors of the odd part of v₃(n) require v₃(n)=p¹³ or 5p⁶ with p≥877 prime. Two exact finite allocations exclude 3p⁶. In the 5p⁶ case seven ternary labels are compulsory. This also excludes a=1268 and 1412, and makes the existing binary-seven obstruction applicable at a=1433, s=891. The archive reproduces these finite allocations in two orders with independently generated rational enclosures. [Argument and remaining supplies](ExceptionalFourteen.md) · [Integer computation](exceptional-fourteen-shapes-replay.zip)
+
+[Bounds on ternary-tree leaves and distinct return valuations](TransferTreesAndValuationLevels.md) includes finite and uniform standard-axiom bounds and a separate written generalization to other repeated primes.
