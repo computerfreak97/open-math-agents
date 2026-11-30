@@ -1,0 +1,15 @@
+# Two bounds on all divisors of the odd part of the exponent of three
+
+Let n be unitary perfect, with 3 as its sole repeated odd prime. Write e=v₃(n)=dm with d the largest power of two dividing e, and put a=v₂(n). Let s count the terminal threes arising from 2ᵃ+1 in the ordinary-prime expansion. For every a and every e the Lean kernel proves
+
+**10000 τ(m) ≤ s+693442** and **40000 τ(m) ≤ s+4508400**.
+
+The smaller coefficient uses a lower price on divisors with unfavorable Möbius sign at scale two and a compensating larger price on the opposite sign. The sum of μ over the divisors of m is zero for m>1. The case m=1 is immediate. For odd e the first inequality was already proved in the fifteen-center calculation. [Odd-exponent estimates](AllOddDivisorDeficits.md)
+
+For the second inequality, write Wᵢ=Φ₂ᵢ(3ᵈ) for i dividing m, Aᵢ for the ordinary abundance of its forest, and bᵢ=dφ(i)−vᵢ where vᵢ counts its terminal threes. We reuse positivity and Σbᵢ=s. Among all divisor blocks at most twenty contain one of the marked terminal labels. The others satisfy Σ(Aᵢ−1)≤123/100000. For a block of price B the finite check is B≤bᵢ+M(Aᵢ−1), with the same M=2600000000 in every case.
+
+For odd e, the kernel verifies price L=17600 in all fifteen normalization intervals. When every prime divisor of i is at least 877, only the three intervals with centers 1,4/3,3/4 are needed, and the verified price rises to H=62400. If F is the number of these rough divisors after removing the unit divisor, an earlier checked count gives 2F+2≥τ(e). Thus the total promised price on nonunit divisors is at least 40000 τ(e)−62400. Subtracting at most 20·62400 for marked blocks and 123M/100000 for excess proves the bound.
+
+At scale two, every nonunit divisor of m is at least 181. At scale four, it is at least 191. Indeed, the imported odd-multiple tables forbid every d·p for odd prime p below the corresponding threshold. If p divided m, then e would be an odd multiple of d·p. For a nonunit i|m apply this observation to its least prime factor. After the index-one Möbius term, these minimum indices leave a relative error smaller than 10⁻³⁰. The kernel verifies price 40000 throughout the resulting intervals with centers (1+3⁻ᵈ)^μ(i). Scale eight was already excluded. For d≥16 the symmetric interval centered at one with relative radius 1/(3¹⁶−1) suffices. In every even case the price applies to all τ(m) divisors.
+
+The scan splits its integer inequalities into consecutive pieces of at most 4096 denominators. Each piece independently certifies its initial neighboring power of two and its coverage. The kernel assembles the pieces and checks the original unrestricted statements using propext, Classical.choice and Quot.sound. The old adammcarter period tables supply the small-prime exclusions. Forest accounting credits Masselorc, IBaklanov, pwamsley2015 and proxical, truncation credits Futurum-dev and ZenithRains, and the shared abundance and terminal estimates credit the contributors listed in the earlier proof. [Complete Lean archive](1052-all-parity-forty-thousand.zip)
