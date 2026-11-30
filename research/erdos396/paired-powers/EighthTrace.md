@@ -37,3 +37,5 @@ For the displayed constants the expected absolute loss at one U-smooth row is bo
     L_b(U) = ∫₀^(1/U) f_b(floor(1/t)) ρ(U(1−t)) dt/t.
 
 Removing the selected size-t atom leaves the normalized cofactor spectrum at smoothness index U(1−t). Thus the total lower bound is ρ(U)² times the seventeen-row survival margin, minus 2ρ(U)L_b(U). To certify it, the checker encloses ρ on a rational mesh using its integral recurrence; on each reciprocal shell use its larger value at the left mesh endpoint for U(1−1/r). For r≥140, f_b(r+1)/f_b(r)≤r/[2(r−b+1)]<3/5 and log(1+1/r)≤1/r. This bounds the entire tail by a geometric series. The finite constants and trace exponent inequalities are checked by `python3 eighth.py`. The carry decorrelation and analytic asymptotics remain paper arguments.
+
+The [complementary divisor splits](ComplementarySplits.md) subsequently raise the total exponent for marked primes to $1/4$, extend the relative large-deviation law to that total fraction and give first-power payment throughout the nineteen-row window up to $N^{1/4}$ alongside two complete prescribed powers.

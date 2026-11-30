@@ -63,3 +63,5 @@ It remains to account for unobserved jumps below $\epsilon$. Their per-site soft
 Sandwich the complete arithmetic tail between visible tails at $z_i$ and $z_i-h$, allowing the preceding error; sandwich those visible model tails between full model tails using the same estimate. The model shift check after (3) makes all their ratios tend to one. Equations (3)–(5) establish (1), and applying the same calculation with $h_i=v_i/\xi(z_i)$ gives the joint overshoots for fixed nonnegative $v_i$. The order of limits also allows replacement of $\log H$ by $\log N$ with the same arbitrarily small shifts.
 
 [Finite saddle and two-color inversion replay](macroscopic_check.py) · [Output](macroscopic_check.log)
+
+The [complementary divisor splits](ComplementarySplits.md) subsequently raise the total exponent for marked primes to $1/4$, extend the relative large-deviation law to that total fraction and give first-power payment throughout the nineteen-row window up to $N^{1/4}$ alongside two complete prescribed powers.
