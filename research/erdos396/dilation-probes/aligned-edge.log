@@ -1,0 +1,2 @@
+'Erdos396.AlignedEdge.removeAlignedPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396.AlignedEdge.diagonalNeighbor' depends on axioms: [propext, Classical.choice, Quot.sound]
