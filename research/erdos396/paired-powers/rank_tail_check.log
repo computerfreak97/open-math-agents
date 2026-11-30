@@ -1,0 +1,11 @@
+I 0.37867104306108797673 tilted mean 1.9049450272544670552 first-power constant 0.74818997724899886724
+rank beyond 1 factorial moment 0.205731993694 failure mean 0.181883026648 zero-mode leading ratio 1.28395022
+rank beyond 2 factorial moment 0.0261457176408 failure mean 0.0217175977967 zero-mode leading ratio 1.214582329
+rank beyond 3 factorial moment 0.00247275465632 failure mean 0.00197605504192 zero-mode leading ratio 1.167379615
+rank beyond 4 factorial moment 0.000187209060521 failure mean 0.00014577703096 zero-mode leading ratio 1.137129894
+rank beyond 5 factorial moment 1.18151299394e-5 failure mean 9.03177072559e-6 zero-mode leading ratio 1.116305424
+rank beyond 8 factorial moment 1.27291791678e-9 failure mean 9.41228949154e-10 zero-mode leading ratio 1.079815745
+rank beyond 15 factorial moment 2.46478178455e-20 failure mean 1.76543916622e-20 zero-mode leading ratio 1.045993597
+rank beyond 30 factorial moment 2.96010924811e-47 failure mean 2.07580744133e-47 zero-mode leading ratio 1.024080435
+rank beyond 75 factorial moment 1.35737082126e-143 failure mean 9.38697035964e-144 zero-mode leading ratio 1.009907696
+630 finite inversion identities, 480 beta factorial identities

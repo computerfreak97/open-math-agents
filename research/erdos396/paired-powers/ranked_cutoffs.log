@@ -1,0 +1,11 @@
+cutoff 1/4 rank tail upper 0.0726402206553589 joint cubic lower 0.3060745797937513
+cutoff 13/50 rank tail upper 0.0475410918740837 joint cubic lower 0.24733862646822807
+cutoff 27/100 rank tail upper 0.029486411649834 joint cubic lower 0.20011775782181157
+cutoff 7/25 rank tail upper 0.016996479277338 joint cubic lower 0.15569283055663466
+cutoff 29/100 rank tail upper 0.0088210951045812 joint cubic lower 0.11207516336831884
+cutoff 3/10 rank tail upper 0.0038944428692514 joint cubic lower 0.0676781763945427
+cutoff 31/100 rank tail upper 0.0012990346942116 joint cubic lower 0.02124652778315423
+cutoff 1/4 old source lower 0.11604 joint lower 0.0433997793446411
+cutoff 13/50 old source lower 0.0504 joint lower 0.0028589081259163
+cutoff 159/500 old source lower 0.00122384 joint lower 0.0008624972321896
+cutoff 319/1000 old source lower 0.00073209 joint lower 0.0004376096298258
