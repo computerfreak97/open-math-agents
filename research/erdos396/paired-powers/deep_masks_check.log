@@ -1,0 +1,5 @@
+dyadic finite mask tables 247
+tested dilations 1 exterior cutoff 1/4 surviving fraction 0.1862509188316311
+tested dilations 2 exterior cutoff 1/5 surviving fraction 0.3208619307486537
+tested dilations 3 exterior cutoff 19/100 surviving fraction 0.14479027198329786
+tested dilations 4 exterior cutoff 9/50 surviving fraction 0.08950605304306916
