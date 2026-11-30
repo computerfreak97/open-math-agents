@@ -49,3 +49,7 @@ For changing moduli D=X^o(1) there is also an [exact complete one-row law and a 
 The [two designated positions calculation](Prescribed.md) gives the entire two chosen rows together with all nineteen through n^.14725 on arbitrary subpower moduli, and one designated complete row together with the power n^.2548.
 
 A [re-evaluation of the five-bin minorant and the single-row triple integral](Residual.md) further pays all nineteen through n^.319 with at most two primes above that cutoff in every row, on relative fraction >.0000483. At the larger .31932 cutoff every row's missing factor has at most two primes on >.00002194.
+
+[Divisor averaging on the changing progression](DivisorAveraging.md) extends the smooth-center cutoff to .2615 and allows arbitrary fixed powers at the completely paid site. It also extends the stronger .3155 threshold on the at-most-two large factors per row to every subpower-modulus class.
+
+[Counting actual failed primes row by row](DefectCounts.md) gives a simultaneous cutoff .18 with all nineteen repairs squarefree, at most two primes per row and at most two rows requiring that second prime. The relative lower proportion exceeds .0088.
