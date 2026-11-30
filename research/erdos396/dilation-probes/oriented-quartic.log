@@ -1,0 +1,8 @@
+radius 0 cutoff 0 lower proportion 0.0035725339781918957
+radius 0 cutoff 3/10 lower proportion 0.0015722760078703765
+radius 4/5 cutoff 0 lower proportion 0.002852900648226407
+radius 9/10 cutoff 0 lower proportion 0.0017474055717341566
+radius 19/20 cutoff 0 lower proportion 0.0008131539757949505
+radius 49/50 cutoff 0 lower proportion 0.000258027666733127
+radius 9/10 cutoff 1/5 lower proportion 0.0016223295241865718
+integer incidence identities 4098

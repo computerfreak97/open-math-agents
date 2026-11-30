@@ -1,0 +1,2 @@
+'Erdos396.OrientedQuartic.vertexFactor' depends on axioms: [propext, Quot.sound]
+'Erdos396.OrientedQuartic.incidenceSurplus' depends on axioms: [propext, Quot.sound]
