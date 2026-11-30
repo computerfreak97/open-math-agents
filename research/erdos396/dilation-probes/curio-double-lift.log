@@ -1,0 +1,7 @@
+alternative lift 9050841 6582140 8027/5813 input root 30038335906984021 modulus 34314567885930240
+fibers 4 degrees [(2, 12), (4, 2)]
+all seven jet tests at each label passed
+fibers 19 degrees [(2, 12), (4, 10), (8, 11)]
+all seven jet tests at each label passed
+one-branch conic seed 456503 77453/90 1027099/114122 square class 20827265
+comparison conic modulo 49 has no primitive zero [39, 9, 14]
