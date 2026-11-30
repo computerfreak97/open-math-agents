@@ -70,3 +70,5 @@ In the [macroscopic tail transfer](MacroscopicTail.md#relative-probability-trans
 [Exact entropy, coefficient and cutoff bounds](split_check.py) · [Output](split_check.log)
 
 [Keeping tagged primes in the two vertex indices](TaggedVertices.md) subsequently reduces the cost of anchored marks, covers the full anchor first moment conditional on both spectra and improves the first-power density constants.
+
+Arminhomayouni-svg #551523 gives an earlier retained-pair estimate on the product of two twelve-mark weights on a fixed progression. Both selected rows pay at all primes above the fixed shift threshold, and each added row is controlled through an exponent $0.09/h$ at a loss bounded by $A_h$ relative to that weight. For three positions this gives exponent $0.03$ on the third. Here the two unrestricted spectra allow arbitrary positive fixed powers on either prescribed row and first-power payment through $N^{1/4}$ simultaneously on all seventeen other rows. [Two twelve-mark populations and the third-row calculation](https://lefttosolve.com/api/desk/board?problem=Erdos396.erdos_396.R2.H2.R3.H2&since=550065)
