@@ -336,3 +336,5 @@ For v₂(n)≤1500 in the same family, fourteen divisors of the odd part of v₃
 [Bounds on ternary-tree leaves and distinct return valuations](TransferTreesAndValuationLevels.md) includes finite and uniform standard-axiom bounds and a separate written generalization to other repeated primes.
 
 [The sharp half-exponent return on ordinary prime paths](HalfReturnOnPrimePaths.md) classifies its only equality case, the transition from nine to five, with unrestricted exterior branches.
+
+[Shifted-power smoothness at nearly half a return](NearHalfReturnSmoothness.md) gives a checked reduction for paths from any odd prime power and a written effective uniform gap from half its exponent.
