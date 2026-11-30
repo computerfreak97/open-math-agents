@@ -1,0 +1,2 @@
+'Erdos396.SharedNorm.normBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396.SharedNorm.pairedBound' depends on axioms: [propext, Classical.choice, Quot.sound]

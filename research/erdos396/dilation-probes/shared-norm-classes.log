@@ -1,0 +1,7 @@
+shift 6 shared s = 17 mod 3456 content 216
+shift 6 shared s = 3421 mod 3456 content 1152
+shift 2 shared s = 17 mod 384 content 24
+shift 2 shared s = 367 mod 384 content 24
+shift 2 shared s = 29 mod 3456 content 768
+shift 2 shared s = 3409 mod 3456 content 24
+Both symbolic quartic identities and all selected sieve classes pass
