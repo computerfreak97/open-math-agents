@@ -1,5 +1,9 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+Every repeated odd prime p in any unitary perfect integer has e = vₚ(n) < 2s·pˢ, where s counts outside contributions to p after closing its ordinary descendants. The small-supply inventory gives exact possibilities through denominator 27. [Odd component cuts](OddCutDenominators.md).
+
+For the sole repeated odd prime 3, every parity of its exponent satisfies τ(m) ≤ 78 at s≤10⁶ and τ(m) ≤ 1132 through s≤10¹⁵⁰, where m is the odd part of that exponent. [Six finite supply bounds](AllParitySupplyHeights.md).
+
 For every binary exponent and every parity of the ternary exponent, 40000 times the number of divisors of its odd part is at most the binary supply of threes plus 4508400. [Proof and Lean source](FortyThousandPerDivisor.md).
 
 For every odd ternary exponent, four pointwise bounds on its divisor count use every nonunit divisor and fifteen explicit rational centers. A separate kernel search excludes binary supply 783 at a=1259 for every ternary exponent. [Divisor inequalities](AllOddDivisorDeficits.md) and [finite supply exclusion](ExceptionalFourteen.md).
