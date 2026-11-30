@@ -1,5 +1,7 @@
 # Prime multiplicity and ternary component abundance in Erdős 1052
 
+The arbitrary-prime bounds from the sizes of the other primary components, the elementary alternative, and the kernel-checked sole-3 transfer for both parities appear in [Divisors from the other primary components](DivisorsFromTheOtherPrimaryComponents.md) and [the all-parity replay](all-parity-and-elementary-divisor-transfers.zip).
+
 ## Five exceptional configurations through 898 terminal threes
 
 Suppose n is unitary perfect and 3 is its sole repeated odd prime. Write a = v₂(n), e = v₃(n) and s for the number of terminal threes supplied by the binary seed 2ᵃ+1. If e is odd, s ≤ 898, and e has at least fourteen prime factors counted with multiplicity, then **e = p¹⁴ for a prime 3881 ≤ p < 15468**.
