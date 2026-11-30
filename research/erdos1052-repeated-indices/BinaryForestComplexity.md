@@ -1,0 +1,33 @@
+# Binary forest complexity from a prime divisor of the seed
+
+Fix a set S of primes containing 2. Expand the ordinary factors of 2^a+1 into trees by factoring x+1, stopping at primes in S. Let l be the number of terminal vertices and b the number of unary edges x+1=My with M≠2, y ordinary. Put N=1+l+b. For every odd prime ℓ dividing 2^a+1,
+
+    log(a+2) ≪_S N [log(N+1)+log log(a+3)+log(1+log ℓ)].               (1)
+
+The constants are effective and uniform in ℓ. In particular, writing t=v₂(a), choose any prime factor of 2^{2^t}+1. Then
+
+    N ≫_S log(a+2)/(t+1+log log(a+3)).
+
+For fixed t this gives N ≫_{S,t} log(a+2)/log log(a+3). In the sole-repeated-3 case, every odd binary exponent has ℓ=3 available without changing the stopping set. At t=23 the known factor 167772161 is one fixed choice. The estimate permits arbitrary side branches and arbitrarily long pure halving segments. This is a statement about the entire binary donor. It uses no assumptions on which odd source supplies any other tree.
+
+**Enlarge the stopping set to S₁=S∪{ℓ}.** Every ordinary root in the resulting forest is now an ℓ-unit. Its nonempty leaf and exceptional-edge counts l₁,b₁ satisfy l₁≤l and b₁≤b+l. Indeed, a newly terminal vertex lost a descendant subtree, and the subtrees of different newly terminal vertices are disjoint. Surviving old leaves and these lost subtrees give an injection into the old leaves. A newly exceptional unary vertex must have been a fork before the pruning. The number of old forks is at most l. If ℓ is already in S there is no pruning.
+
+Describe the pruned forest by its forks, leaves, exceptional unary edges and intervening runs of x+1=2y. Each pure run is a positive power of the fixed letter y ↦2y−1. The resulting expression tree has K=O(N) instructions. In the integer-polynomial expression P/D for the ordinary root product one can take D=1 throughout: for a run of k pure edges above y, its top equals 2^k(y−1)+1. This remains a polynomial in the introduced power coordinate.
+
+**The binary exponent span.** Use the proof of (1) in the odd-donor paper with donor prime R=2. Freeze all other prime coordinates. Within a minimal vanishing subsum, differences of binary exponent forms are bounded by the logarithms of these fixed coefficients, exactly as in that proof. To show the a-coordinate belongs to the row span, suppose it does not. Choose an integer kernel direction w with w_a≠0 and interpolate all binary inputs by multiplying the s-th by T^{w_s}. The identity persists. Choose an algebraic root of T^{w_a}=−2^{-a} that reduces to 1 at ℓ. Such a root exists because −2^{-a} is an ℓ-adic unit with residue 1: all roots are integral units, and reducing the monic polynomial over an algebraic closure displays 1 among the roots of its reduction. For negative w_a first invert the equation.
+
+Every input then has the same residue as at the original solution. The integer P at the original point is a product of ordinary primes outside S₁, so it is an ℓ-unit. At T the source vanishes and P remains an ℓ-unit, contradicting the interpolated identity −CP=0 in characteristic zero. This replaces the odd-donor use of evaluation at 2. If a more general compressed program has denominators coprime to ℓ at its actual input, the same argument works with P/D, since P is then also an ℓ-unit.
+
+The elementary exponent-gap and determinant estimates now yield a≤exp(O_S(K log(K+1)))(1+log U'), with U' the odd part of the full smooth numerator U for the pruned forest. No factor in this determinant bound depends on the size of ℓ. The Euler approximation and Matveev argument of the odd-donor paper apply with the base 2 and the fixed primes in S₁. The real logarithms of the fixed primes in S contribute a constant. Adding ℓ increases the product of modified heights by at most max(1,log ℓ), with the number of logarithms increased by at most one. The integral coefficient sizes are O(a+K), since log U=a log2+O(K) for an expression tree. Each sorted-parameter transfer therefore introduces at most a factor O_S((K+1)(1+log(K+1))(1+log(a+2)) max(1,log ℓ)). At most 2K transfers are needed. Taking logarithms gives (1). If N<log(a+2) one may absorb log(N+1) into O(log log(a+3)); the other case already satisfies the displayed lower bound for N. Finally, log(1+log ℓ)≪t+1 for ℓ dividing 2^{2^t}+1.
+
+The F23 work uses the factor 167772161 and has separate, much more specific size, return and order restrictions in its own 19423 branch. The general Matveev sorting method also occurs in that team's ordinary-prime height bounds. The estimate here controls the topology of the complete binary forest along each fixed dyadic progression. [Odd-donor height proof](EffectiveCompressedForest.md), [registered project and prior methods](https://lefttosolve.com/p/Erdos1052.erdos_1052).
+
+## Counting multiplier changes at fixed dyadic level
+
+For fixed t let d count the changes of multiplier between consecutive unary edges in the original forest. Then also
+
+    1+l+d ≫_{S,t} log(a+2)/log log(a+3).
+
+To see this, use the same fixed ℓ. After pruning at ℓ, old unary paths can be shortened. A former fork that becomes unary can introduce at most two new adjacent multiplier changes, so d₁≤d+2l. Compress every constant run. If ℓ does not divide M−1, its run denominator M−1 is an ℓ-unit and the proof above applies to it. If ℓ divides M−1 then the vertices in that run, in the upward direction, have residues y,y−1,…,y−k modulo ℓ. None is zero. Consequently its length k is at most ℓ−2, and we can write its k ordinary vertices individually. This yields an expression of size O_ℓ(1+l+d) with every denominator an ℓ-unit.
+
+For variable ℓ one can keep each such run compressed and impose the auxiliary linear relation j'=k j on the direction in the binary-exponent span proof, where j,j' are the binary exponents of M and M^k. This row vanishes on the evaluated exponent vector. It has coefficients of absolute value ≤ℓ. Along the interpolated curve the powered multiplier equals the k-th power of the single multiplier, since all its other prime parts were frozen at their actual values. Thus the resulting root expression agrees, as a rational function in T, with the one obtained by expanding that run into k steps. The expanded expression has no denominator from this run, agrees at T=1, and has the same residue there as at the chosen T≡1. This gives the required contradiction. In a determinant of order O(K), the new rows cost at most O(K log ℓ) in its logarithm. All other estimates are unchanged and K=O(1+l+d). In particular the counterpart of (1) for multiplier changes holds with log ℓ in place of log(1+log ℓ).
