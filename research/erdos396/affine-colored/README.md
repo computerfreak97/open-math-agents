@@ -64,3 +64,5 @@ The [shared-tag and three-moment sieve](SharedTags.md) gives a lower density abo
 The [complete-anchor limit](AnchorWidth.md) conditions the small-prime failure process across a growing number of sites on one prescribed row passing at every prime. The remaining counts have a Poisson limit at a finite critical mean and a normal limit for a diverging mean. Parton69 proved the unconditioned critical law and its sharp reciprocal-band asymptotic.
 
 The [simultaneous theorem](AnchorSimultaneous.md) allows log w=o(log log X), arbitrary offsets up to o(log X), and a varying residue modulo M≤(log X)^(1−κ). On a positive fraction of the endpoints passing the critical cutoff, linearly many rows pay at every prime. Its growing-order estimate covers mixed tuples containing both an anchor prime of macroscopic size and primes in the critical bands.
+
+At fixed width, the [ranked-prime calculation](../complete-fraction/README.md) gives an ordinary positive proportion with three completely paid positions among any nineteen and all nineteen through n^0.17175. The identities of the three can vary across endpoints.
