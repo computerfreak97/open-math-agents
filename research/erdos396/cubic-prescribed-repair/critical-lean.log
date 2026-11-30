@@ -1,0 +1,6 @@
+'CubicCriticalValues.discriminant_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicCriticalValues.critical_product' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicCriticalValues.normalized_shape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicCriticalValues.two_poles' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicCriticalValues.one_pole' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CubicCriticalValues.primitive_collision' depends on axioms: [propext]
