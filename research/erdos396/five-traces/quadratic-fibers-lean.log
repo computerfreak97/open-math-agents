@@ -1,0 +1,5 @@
+'QuadraticFibers.extreme_fibers' depends on axioms: [propext, Quot.sound]
+'QuadraticFibers.fifth_root_trace' depends on axioms: [propext, Quot.sound]
+'QuadraticFibers.tenth_root_factor' depends on axioms: [propext, Quot.sound]
+'QuadraticFibers.nonreal_product' depends on axioms: [propext]
+'QuadraticFibers.nonreal_sum_square' depends on axioms: [propext, Quot.sound]
