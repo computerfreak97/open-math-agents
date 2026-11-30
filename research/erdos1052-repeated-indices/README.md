@@ -355,4 +355,6 @@ For v₂(n)≤1500 in the same family, fourteen divisors of the odd part of v₃
 
 [First returning roots under exponent multiplication](FirstReturningRootForests.md) proves weighted subforest invariance, full prime-power order for sufficiently charged paths and an injection for cubic recipients.
 
-[Complete halving components of the ternary seed](PureHalvingTernaryRoots.md) classifies the three possible roots at a≤2047 and 3∤e and resolves every exponent at a=1268.
+[Complete halving components of the ternary seed](PureHalvingTernaryRoots.md) classifies the three possible roots at a≤2047 and 3∤e and classifies these components for every exponent at a=1268.
+
+[The combined 47-count list through 2000](FortySevenCounts.md) applies the checked 1009 residue exclusion to epowell40’s 48-count theorem.
