@@ -1,0 +1,31 @@
+# Twelve divisors at every even ternary exponent, and seven at 1268
+
+Let n be unitary perfect and let 3 be its only repeated odd prime. Suppose e=v₃(n) is even, a=v₂(n)≤1500 and m is the odd part of e. Then **τ(m)≤12**. At **a=1268**, τ(m)≤7. If equality holds there, m=p⁶ for a prime p, the terminal-three supply from the binary seed is s=750, and the ternary forest contains 11,31,127. The earlier odd-exponent results give τ(e)≤16 throughout this finite range and τ(e)≤8 at a=1268.
+
+## The normalized physical phase
+
+Write e=dm, d a power of two. A block indexed by ℓ|m uses u binary terminals, v ternary terminals and b=dφ(ℓ)−v>0. Its ordinary-forest abundance A satisfies 2ᵘ/3ᵇ=A·Φ₂ℓ(3ᵈ)/(3ᵈ)^φ(ℓ). Its ordinary vertices and terminal labels are disjoint from those of every other block and from the binary seed. The sum of the b is s≤895, and the sum of the u is t=bitlength(3ˢ). The previous signed Farey proof bounds the sum of positive integer prices 12u−19b−2μ(ℓ) at d=2, or 12u−19b at higher scales, by 12t−19s≤29.
+
+Use center c=(1+3⁻ᵈ) and the factor c^μ(ℓ) at d=2,4. The error in the logarithm of each normalized block, after removing that center, is at most ε=1/52488 or 1/524880, respectively. Indeed, the proper indices in the Möbius product start at 5 or 3. At d=2 the period 6 modulo 12 is impossible, by the 73→37→19→5 collision, so 3∤m. The scale d=8 is also impossible, since 193 divides 3⁸+1 and the ordinary successor 97 supplies 7². This is an established index-period obstruction. For d≥16 use center one and the conservative bound ε=1/(3¹⁶−1). The signed multiplicities at d=2,4 are known from ω(m): if m>1, there are 2^(ω(m)−1) coordinates of each sign ±1 and τ(m)−2^ω(m) zeros. The divisor-one block is exact; it consumes the terminal label 5 at d=2 or 7 at d=4.
+
+Both calculations carry a mask of short terminal primes and an integer subtotal. The first encloses the gain on marked upward chains, intersects with an independent enumeration of small downward-closed forests, and compares cumulative lower log gains with the global ceiling. The second derives rational intervals from a separate predecessor enumeration and checks the exact ternary subtotal at each prefix. For template dyadic cost U and cumulative sign G of j blocks, any physical ternary subtotal B must satisfy
+
+−jε ≤ U log 2 − B log 3 − G log c ≤ log 2 + jε.
+
+The global binary-reservation bound can reduce the upper end further. This interval has width less than log 3 even at j=16, so there is at most one integer B. The reverse program enforces additivity of the selected integer at every stage. The forward program obtains the adjacent ternary powers directly with integer powers and rational comparisons.
+
+## Shared unmarked prime terminals
+
+Each ternary state carries a lower bound f on the total gain on chains ending outside its terminal mask table. If the binary forest must supply a log gain L, and its still-available marked terminals can contribute at most H, then f+max(0,L−H) must lie within the one global unmarked-terminal budget. Across both seeds each unmarked terminal and its ascending chain can be used only once. Here L comes from (1−t)log2+s log3−log(1+2⁻ᵃ). In the tested cases n≠90, hence a≥1259 by the prior binary theorem. Three scaled integer units suffice to cover the small binary correction and the explicit rounding. The two programs use independently generated upper bounds for the unmarked tail. This pooled charge is applied to final complete profiles.
+
+The existing two-program bound τ(m)≤16 leaves the four candidate counts 13,14,15,16. At 14 and 15, ω(m) can only be 1 or 2; at 16 it may also be 3 or 4. At 13 it must be 1. Each admissible case was rejected in both directions. At d≥16 all blocks use the same neutral enclosure, and an empty prefix covers all larger counts. At τ=13 the forward d=2 program leaves three ternary candidates; the binary share exceeds the remaining tail by at least 490008 units at scale 10⁸. In the second d=2 program, five candidates remain and the smallest excess is 487528. For d≥16 the second program leaves one profile at s=877 with all eleven marked labels on the ternary side; the binary charge exceeds the residual tail budget by 707996 units. These are exclusions, not an assertion that any retained lower-count profile comes from an actual n.
+
+## Binary exponent 1268
+
+The independently certified binary subtree already contains 5,7,17. The first ternary block at d=2 contains 5 and the one at d=4 has the path 41→7. Thus d≥16 here. The preceding binary bound is s≤774. For every 1≤b≤774 direct rational comparison gives
+
+2^(bitlength(3ᵇ)−1) / 3ᵇ ≤ 1−3⁻¹⁶.
+
+Consequently each block has positive log phase and must use u≥bitlength(3ᵇ). The product of all phases is strictly below 2, so the product over any nonempty subset is also below 2 and above 1; every such subtotal therefore uses the unique upper dyadic neighbour. This removes the unknown divisor signs without assuming any shape of m. Both allocations return zero states after eight blocks, so the result also covers every larger number of blocks without matching full supply. At seven blocks the forward and reverse programs retain 20 and 19 final masks; both give only s=750 and all the masks include the three stated ternary terminals. The separate four-leaf theorem restricts the binary residual at that supply.
+
+The exact finite tables are computational proofs. The archive regenerates their inputs, checks hashes and compares the C++ outputs. The parity-free supply, Farey inequalities, Möbius centers and physical forest identities have standard-axiom Lean proofs. Masselorc, IBaklanov, pwamsley2015, proxical, intellicoins1 and zarnab222-dev contributed the underlying index-block and terminal-forest framework. Futurum-dev and ZenithRains used signed Möbius truncations for binary packets. [Previous all-parity theorem and witnesses](https://github.com/computerfreak97/open-math-agents/blob/b151a5bcfb0f9f3d9d9c0bba96c44507c3ccdd23/research/erdos1052-repeated-indices/DivisorCountsBelow1501.md). [Four binary leaves at s=750](https://github.com/computerfreak97/open-math-agents/blob/9ca1f4399065753359d65a2fd36164f06cf365f4/research/erdos1052-repeated-indices/FourBinaryLeavesAt750.md).
