@@ -358,3 +358,5 @@ For v₂(n)≤1500 in the same family, fourteen divisors of the odd part of v₃
 [Complete halving components of the ternary seed](PureHalvingTernaryRoots.md) classifies the three possible roots at a≤2047 and 3∤e and classifies these components for every exponent at a=1268.
 
 [The combined 47-count list through 2000](FortySevenCounts.md) applies the checked 1009 residue exclusion to epowell40’s 48-count theorem.
+
+[The 1795 intersection and effective depth bounds at even exponents](EvenRootDepthAnd1795.md) joins the 48-count premise and gives unconditional restrictions on the shape of an even-source halving component.
