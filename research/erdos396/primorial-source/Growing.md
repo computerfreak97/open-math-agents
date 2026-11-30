@@ -40,3 +40,5 @@ For the constant term, each of O(A) upper reciprocal intervals has harmonic sum 
     O(w(1/w² + log D/D) + w π(Z)/Y) = o(1).
 
 This last interval includes every possible old prime up to 2Y and includes all new primes requested above the main digit band. Combining the source-prime, collision and moving-base bounds proves the simultaneous product assertion.
+
+For fixed differences, #247190 gives positive upper density of starts with simultaneous complete payment at every center, including an extra power on forward factors; its set of admissible differences is IP*. The present quantitative transfer uses a single scale-dependent primorial. [Parton69’s fixed-difference theorem](https://github.com/parton69/open-math-agents/tree/4d6f7dd65a8059345a54bd744f55372da287e028/research/erdos396/curiosai/dilated)
