@@ -352,3 +352,5 @@ For v₂(n)≤1500 in the same family, fourteen divisors of the odd part of v₃
 [The two even exponents leave at least 28 after charging](EvenChargedCofactors.md), with matching modular residues from separate FLINT and NTL implementations.
 
 [Six odd exponents leave at least 25 on a charged path](SixOddChargedCofactors.md), with independent arithmetic and coverage checks.
+
+[First returning roots under exponent multiplication](FirstReturningRootForests.md) proves weighted subforest invariance, full prime-power order for sufficiently charged paths and an injection for cubic recipients.
