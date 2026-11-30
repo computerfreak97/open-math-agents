@@ -59,3 +59,5 @@ For this upper bound it is enough to truncate the count away from exponent zero 
     [19(c₁−18I(e))−2(1−q+q²/2−q³/6+q⁴/24)]/17.
 
 The replay bounds the right side downwards. The polynomial is decreasing at all the q used here. Distinct sites hit by the same fixed small prime pay their joint demand outside an event of density zero; at every larger prime at most one of the fixed rows is hit. Thus all products stated in the theorem are simultaneously paid. Multiplicative-width boundary strips for the cutoff contribute zero limiting mass, and dyadic decomposition gives the claimed ordinary lower density. [Simplex moments and repeated-prime input](../affine-colored/AnchorWidth.md)
+
+A [guarded translation count](Edge.md) can prescribe the endpoint m itself among the three successes, together with all nineteen through m^.1545. At m^.15 the ordinary lower density exceeds .00182. It also gives two consecutive centers sharing three complete integers.
