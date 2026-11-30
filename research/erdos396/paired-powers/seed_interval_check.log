@@ -1,0 +1,10 @@
+exact finite tail maxima 3/80 width 19 reserve 23/80
+critical shell row loss 0.03125000096236666
+new cutoff relative to seed 1 reserve 0.02673164889810463
+new cutoff relative to seed 201/200 reserve 0.014886237809386828
+new cutoff relative to seed 101/100 reserve 0.0030996131218304327
+true 18 to 19 cutoff relative to seed 3/5 reserve 0.057972675396659346
+true 18 to 19 cutoff relative to seed 303/500 reserve 0.03434063962038515
+true 18 to 19 cutoff relative to seed 153/250 reserve 0.010941435568232526
+complete progression digital laws 480
+seed/cofactor and factorial-valuation checks 2926
