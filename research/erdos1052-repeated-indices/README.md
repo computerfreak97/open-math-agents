@@ -344,3 +344,5 @@ For v₂(n)≤1500 in the same family, fourteen divisors of the odd part of v₃
 [Eight exact exponents and a charged deficit of 23](EightChargedPrimePaths.md) includes independent integer coverage and a reproducible modular product over 4,440,203,426 positions.
 
 [A square-root bound on supply outside any ternary path](TriangularOffPath.md) gives the checked inequalities d<b² and 82d≤b(65b+39).
+
+[Tight paths from ternary cubes](CubicRecipients.md) classifies positive-charge equality and assigns the next nonterminal boundary to the unique physical supplier of five.
