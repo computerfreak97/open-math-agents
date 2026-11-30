@@ -1,0 +1,2 @@
+'SiftedProduct.irreducible_of_signed_valuation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SiftedProduct.seed_fiber_irreducible' depends on axioms: [propext, Classical.choice, Quot.sound]
