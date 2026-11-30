@@ -1,0 +1,4 @@
+'TwoSplitCubicFibers.split_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSplitCubicFibers.opposite_sums' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSplitCubicFibers.unique_last_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'TwoSplitCubicFibers.sparse_control' depends on axioms: [propext, Quot.sound]

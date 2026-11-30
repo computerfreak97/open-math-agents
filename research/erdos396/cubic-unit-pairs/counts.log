@@ -1,0 +1,23 @@
+support 53 offsets 0 1 2/1 3/1 input 1663449 candidate_slots 16602375453606 active_first 26 four_prime_join 1881 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 4/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 5/1 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 237 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 6/1 input 1663449 candidate_slots 16602375453606 active_first 2 four_prime_join 309 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 7/1 input 1663449 candidate_slots 16602375453606 active_first 11 four_prime_join 1119 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 8/1 input 1663449 candidate_slots 16602375453606 active_first 27 four_prime_join 3372 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 9/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 10/1 input 1663449 candidate_slots 16602375453606 active_first 12 four_prime_join 1962 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 11/1 input 1663449 candidate_slots 16602375453606 active_first 1 four_prime_join 159 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 12/1 input 1663449 candidate_slots 16602375453606 active_first 9 four_prime_join 684 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 13/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 39 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 14/1 input 1663449 candidate_slots 16602375453606 active_first 3 four_prime_join 84 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 15/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 16/1 input 1663449 candidate_slots 16602375453606 active_first 6 four_prime_join 387 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 17/1 input 1663449 candidate_slots 16602375453606 active_first 0 four_prime_join 0 survivors 0 sieve_primes 32
+support 53 offsets 0 1 2/1 18/1 input 1663449 candidate_slots 16602375453606 active_first 4 four_prime_join 630 survivors 0 sieve_primes 32
+survivor 1/8 1/6 symmetry 5
+survivor 1/8 1/6 symmetry 2
+survivor 1/8 1/6 symmetry 1
+survivor 1/6 1/8 symmetry 5
+survivor 1/6 1/8 symmetry 1
+survivor 1/6 1/8 symmetry 2
+support 7 offsets 0 1 11/2 13/2 input 63 candidate_slots 23814 active_first 2 four_prime_join 9 survivors 6 sieve_primes 44
