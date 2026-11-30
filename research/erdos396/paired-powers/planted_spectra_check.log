@@ -1,0 +1,27 @@
+one-row complete, lower bound for three complete at unspecified sites 0.010014667647058823
+deletions 2 cutoff 0 all nineteen 0.5859921864478741 chosen complete and 18 others -0.27799427862832987
+deletions 2 cutoff 3/25 all nineteen 0.5797408444075336 chosen complete and 18 others -0.28391660266654717
+deletions 2 cutoff 3/20 all nineteen 0.5538208200284849 chosen complete and 18 others -0.30847241523617225
+deletions 2 cutoff 4/25 all nineteen 0.5380036999735848 chosen complete and 18 others -0.3234570552881828
+deletions 2 cutoff 17/100 all nineteen 0.5160824805628524 chosen complete and 18 others -0.3442245263088767
+deletions 2 cutoff 9/50 all nineteen 0.4820941181373729 chosen complete and 18 others -0.3764240275540678
+deletions 2 cutoff 19/100 all nineteen 0.4468785575872438 chosen complete and 18 others -0.4097861375489269
+deletions 2 cutoff 1/5 all nineteen 0.4104597159004697 chosen complete and 18 others -0.4442881980942919
+deletions 3 cutoff 0 all nineteen 0.9616098720854999 chosen complete and 18 others 0.07785405513363147
+deletions 3 cutoff 3/25 all nineteen 0.9439550176765513 chosen complete and 18 others 0.06112840358831178
+deletions 3 cutoff 3/20 all nineteen 0.8820190176622806 chosen complete and 18 others 0.0024521930484764152
+deletions 3 cutoff 4/25 all nineteen 0.8478166332980047 chosen complete and 18 others -0.029950065822942948
+deletions 3 cutoff 17/100 all nineteen 0.8036729647119844 chosen complete and 18 others -0.07177038343075165
+deletions 3 cutoff 9/50 all nineteen 0.7394346848982487 chosen complete and 18 others -0.13262770114902758
+deletions 3 cutoff 19/100 all nineteen 0.6774638104951347 chosen complete and 18 others -0.19133695058355654
+deletions 3 cutoff 1/5 all nineteen 0.6178367047819794 chosen complete and 18 others -0.24782578757496693
+deletions 4 cutoff 0 all nineteen 0.9967820320800784 chosen complete and 18 others 0.11117504881270593
+deletions 4 cutoff 3/25 all nineteen 0.9726489623771355 chosen complete and 18 others 0.08831214067307576
+deletions 4 cutoff 3/20 all nineteen 0.8989679528083273 chosen complete and 18 others 0.018509078976310107
+deletions 4 cutoff 4/25 all nineteen 0.8608065416741424 chosen complete and 18 others -0.01764383683502298
+deletions 4 cutoff 17/100 all nineteen 0.813148775372697 chosen complete and 18 others -0.0627932996469186
+deletions 4 cutoff 9/50 all nineteen 0.7453577599430745 chosen complete and 18 others -0.1270163668960347
+deletions 4 cutoff 19/100 all nineteen 0.6812140392655678 chosen complete and 18 others -0.18778410227472522
+deletions 4 cutoff 1/5 all nineteen 0.6203561721590426 chosen complete and 18 others -0.24543892374406492
+near-cubic 319/1000 rank loss upper 0.0003231650800082782 remaining lower 0.0004089249199917218
+near-cubic 159/500 rank loss upper 0.0003993771780173381 remaining lower 0.0008244628219826619
