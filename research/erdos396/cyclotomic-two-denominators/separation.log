@@ -1,0 +1,4 @@
+G=105, top label, all separating proper orders: [3, 5, 7, 15, 21, 35]
+X^315+1, label 105, exact proper orders separating exponents 6,5,4: [3, 5, 7, 9, 15, 21, 35, 45, 63, 315]
+chosen order = 7 split primes = [631, 2521, 6301]
+nonconstant finite-field Fourier combinations: 728
