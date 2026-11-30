@@ -1,0 +1,2 @@
+'Erdos396.CyclotomicSeparation.exists_common_separating_root' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Erdos396.CyclotomicSeparation.one_coordinate_detects' depends on axioms: [propext, Classical.choice, Quot.sound]
